@@ -15,8 +15,9 @@ Informally, the main function of any reconciliation service is to find good cand
 
 A standard reconciliation service is a HTTP-based RESTful JSON-formatted API. It consists of various endpoints, each of which fulfills a specific function. Only the first one is mandatory.
 * The root URL. This is the URL that users will need to add the service to OpenRefine. For instance, the Wikidata reconciliation interface in English has the following URL: https://tools.wmflabs.org/openrefine-wikidata/en/api
-* //Optional.// The suggest API, which enables autocompletion at various places in OpenRefine
-* //Optional.// The preview API, which lets users preview the reconciled items directly from OpenRefine.
+* //Optional.// The suggest API, which enables autocompletion at various places in OpenRefine;
+* //Optional.// The preview API, which lets users preview the reconciled items directly from OpenRefine;
+* //Optional.// The data extension API, which lets users add columns from reconciled values based on the properties of the items in the reconciliation service.
 
 The specification of each of these endpoints is given in the following sections.
 
@@ -226,7 +227,7 @@ The Freebase Suggest widgets embedded in OpenRefine will concatenate {{{_url}}} 
 
 =Data Extension=
 
-From OpenRefine 2.7.2 it will be possible to fetch values from reconcilied sources natively. This is only possible for the reconciliation endpoints that support this additional feature, described at [[Data Extension API]].
+From OpenRefine 2.8 it is possible to fetch values from reconcilied sources natively. This is only possible for the reconciliation endpoints that support this additional feature, described at [[Data Extension API]].
 
 =OpenRefine Integration & Testing=
 
