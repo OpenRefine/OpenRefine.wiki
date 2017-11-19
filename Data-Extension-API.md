@@ -1,12 +1,4 @@
-This page proposes a new optional API for reconciliation services, allowing clients to pull properties of reconciled records. It is a **draft**. A candidate client implementation is available in the development version of OpenRefine, and a candidate server implementation is available in the [Wikidata reconciliation interface](https://tools.wmflabs.org/openrefine-wikidata/).
-
-# Background
-
-The Freebase extension enabled users to pull data from Freebase, as shown in [this video](https://youtu.be/5tsyz3ibYzk).
-This feature queried Freebase with MQL (Metaweb Query Language), a JSON-based query format. A dialog enabled the user to pick a few properties to fetch from Freebase, and the OpenRefine extension generated an MQL query based on this selection, fetching the
-data by batch and filling new columns based on the results.
-
-This document proposes to follow the second approach and fleshes out a protocol specification that integrates data extension in the standard reconciliation API, making the feature available to a wider range of data sources.
+This page describes a new optional API for reconciliation services, allowing clients to pull properties of reconciled records. It is supported from OpenRefine 2.8 onwards. A sample server implementation is available in the [Wikidata reconciliation interface](https://tools.wmflabs.org/openrefine-wikidata/).
 
 # Overview of the workflow
 
