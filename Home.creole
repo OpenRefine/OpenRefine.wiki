@@ -29,6 +29,7 @@
 
 === If You Are a Developer, see
 * [[Documentation|Documentation For Developers]] for Developers
+* [[Developer Mailing List|http://groups.google.com/group/openrefine-dev/]]
 
 === Sponsorship
 * OpenRefine is currently funded by [[Google Inc. News Lab|https://newslab.withgoogle.com/|]]
