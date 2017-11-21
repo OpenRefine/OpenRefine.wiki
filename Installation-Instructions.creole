@@ -67,7 +67,7 @@ If you use Yosemite you will need to install [[Java for OS X 2014-001|http://sup
 **Install / Run:** Once you have downloaded the {{{tar.gz}}} file, open a shell and type
 
 {{{
-  tar xzf openrefine-2.7.tar.gz
+  tar xzf openrefine-linux-2.7.tar.gz
   cd openrefine-2.7
   ./refine
 }}}
