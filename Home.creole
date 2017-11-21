@@ -32,3 +32,4 @@
 
 === Sponsorship
 * OpenRefine is currently funded by [[Google Inc. News Lab|https://newslab.withgoogle.com/|]]
+* [[Financials|https://docs.google.com/spreadsheets/d/17hldPOw8W_TGM2DuKWbkFX-rexkQiE5esluZ8buadao/edit?usp=sharing]] 
