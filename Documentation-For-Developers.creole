@@ -25,14 +25,15 @@
 * [[Suggest API|Suggest Api]]
 
 ==Known Client libraries for Refine==
-Those libraries are using the [[OpenRefine API|OpenRefine-API]]
-* https://github.com/PaulMakepeace/refine-client-py/
-** fork with extended CLI: https://github.com/felixlohmeier/openrefine-client
-* https://github.com/maxogden/refine-python
-* https://github.com/maxogden/refine-ruby
-* https://github.com/pm5/node-openrefine
-* https://cran.r-project.org/web/packages/rrefine/index.html
-* https://github.com/keboola/openrefine-php-client
+Those libraries are using the [[OpenRefine API|OpenRefine-API]]:
+
+* [[python|https://github.com/PaulMakepeace/refine-client-py/]]
+** [[fork with extended CLI|https://github.com/felixlohmeier/openrefine-client]]
+* An other [[python|https://github.com/maxogden/refine-python]] library
+* [[ruby|https://github.com/maxogden/refine-ruby]]
+* [[javascript - nodejs|https://github.com/pm5/node-openrefine]]
+* [[R|https://cran.r-project.org/web/packages/rrefine/index.html]]
+* [[php|https://github.com/keboola/openrefine-php-client]]
 
 ==Miscellaneous==
 
