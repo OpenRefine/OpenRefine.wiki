@@ -138,22 +138,13 @@ However, disjunctions of unique identifiers can be still used: for instance, sup
 
 == Fetching values from the reconciled database ==
 
-One reason to reconcile a dataset to some database is that it allows you to pull data from the database into OpenRefine. There is currently no standard way for reconciliation interfaces to expose this functionality to OpenRefine, but [[the feature is being discussed|https://github.com/OpenRefine/OpenRefine/issues/1179]].
+One reason to reconcile a dataset to some database is that it allows you to pull data from the database into OpenRefine. There are essentially two ways to do this.
 
-For the particular case of Wikidata, there is a workaround. You can create a column by fetching URLs, using the following endpoint:
-
-https://tools.wmflabs.org/openrefine-wikidata/en/fetch_values?item=Q3068626&prop=P463&label=true
-
-with the following parameters:
-* {{{item=}}}: the Wikidata identifier of the reconciled item (should be replaced by `cell.recon.match.id` in OpenRefine)
-* {{{prop=}}}: the identifier of the property to fetch. This can also be replaced by a property path as above.
-* {{{label=false}}} or {{{label=true}}} depending on whether you want to fetch the Wikidata identifiers or the labels of the retrieved values (the language of the labels is controlled by the language code in the URL).
-* {{{flat=true}}} if you want to return only the first value as plain text instead of the default JSON payload
-
-For instance, a typical GREL URL expression would look like this:
-
-{{{"https://tools.wmflabs.org/openrefine-wikidata/en/fetch_values?item="+cell.recon.match.id+"&prop=P463&label=true&flat=true"}}}
-
+* If the reconciliation service supports the [[Data Extension API]], then you can use the "Add columns from reconciled values" action to augment your OpenRefine project with new columns:
+{{https://camo.githubusercontent.com/50b7b519f055af6a8d81951f7a7f652c49e704e6/687474703a2f2f70696e746f63682e756c6d696e666f2e66722f393264636464323066332f7265636f726465642e676966|Screencast of the data extension workflow}}
+* If the reconciliation service does not support this feature, look out for a generic web API for that data source. You can use the "Add column by fetching URLs" operation to call this API with the ids obtained from the reconciliation process. For instance, if you have used the OpenCorporates service, you can use [[their API|https://api.opencorporates.com/documentation/API-Reference]] to fetch JSON-formatted data about the reconciled companies.
+The GREL expression {{{"https://api.opencorporates.com/companies/"+cell.recon.match.id}}} will be translated to URLs like
+https://api.opencorporates.com/companies/17087985, whose content can then be parsed in OpenRefine.
 
 == Keep all the suggestions made ==
 
