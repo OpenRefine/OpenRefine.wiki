@@ -73,4 +73,4 @@ Examples:
 |{{{isError("abc")}}}|{{{false}}}|
 |{{{isError(1 / 0)}}}|{{{true}}}|
 
-Remember that these are controls and not functions. So you can **not** use the {{{value.isX()}}} syntax
+Remember that these are controls and not functions. So you can **not** use the {{{e.isX()}}} syntax.
