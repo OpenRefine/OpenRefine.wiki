@@ -7,6 +7,25 @@ This page collects OpenRefine recipes, small workflows and code fragments that s
 
 Here are some examples of possible types of common string manipulation operations that you might encounter and how they can be achieved with the [[Refine Expression Language (GREL)|GREL-Functions]]. See also [[GREL String Functions]].
 
+=== Extract out the first value in a multi-valued cell ===
+
+So if the cell was:
+{{{
+Doe, J; Smith, JD; Andersen SL
+}}}
+And you want your new cell to be:
+{{{
+Doe, J
+}}}
+You can use the GREL function 'split'. Because you want this in a new column, you need to use the 'Column->Add column based on this column' menu option.
+And use the GREL:
+
+{{{
+value.split(";")[0]
+}}}
+
+The first part (value.split(";")) will split the value into an array (list) using semicolon as the character to split it up.  The [0] directs OpenRefine to take the first item from the list created by the 'split' command. (and you can guess, using [1] instead would take the second value, [2] the third, etc.)
+
 === Change "2010-05-31T01:10:0Z" to "05/31/2010" ===
 
 One way to do this is use GREL's slice function.
