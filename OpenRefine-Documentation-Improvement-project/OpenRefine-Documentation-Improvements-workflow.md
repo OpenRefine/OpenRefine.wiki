@@ -15,7 +15,7 @@ There are two stages to the workflow currently. These are discrete and can be ca
 
 ## Stage 2: Update a wiki page
 
-- Open the tracker spreadsheet and pick a page which has already been reviewed i.e. has values in Column E “Review Decision” and Column F “Location in new navigation”, but has not yet been actioned 
+- Open the [tracker spreadsheet](https://docs.google.com/a/ostephens.com/spreadsheets/d/1VpU0g9jhyzqOV_6_bybozNH28syfbfTnUMTSBXfE9Ec/edit?usp=sharing) and pick a page which has already been reviewed i.e. has values in Column E “Review Decision” and Column F “Location in new navigation”, but has not yet been actioned 
 - Add your initials against the row in Column H “Initials of Actioner”
 - Create a new version of the page using Markdown syntax. The page should be added under the folder /Documentation-review-2017 in the appropriate place in the folder hierarchy, based on the value in Column F  “Location in new navigation”
 - If the Column E “Review Decision” is Update, review the content of the page and update it to make sure it is current and relevant
