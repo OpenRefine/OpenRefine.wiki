@@ -1,6 +1,6 @@
 There are two stages to the workflow currently. These are discrete and can be carried out separately by different people.
 
-Stage 1: Review a wiki page
+## Stage 1: Review a wiki page
 
 - Open the [tracker spreadsheet](https://docs.google.com/a/ostephens.com/spreadsheets/d/1VpU0g9jhyzqOV_6_bybozNH28syfbfTnUMTSBXfE9Ec/edit?usp=sharing) and pick a page to work on (that hasn’t already been reviewed)
 - Add your initials against the row in Column D “Initials of Reviewer”
@@ -13,7 +13,7 @@ Stage 1: Review a wiki page
 - If the decision is to Leave or Update, indicate where the page will live in the new navigation in Column F “Location in new navigation” (see the navigation and structure document to understand the new structure of the documentation) 
 - Feel free to add notes in Column G “Review notes” indicating anything specific that may need attention when the page is updated
 
-Stage 2: Update a wiki page
+## Stage 2: Update a wiki page
 
 - Open the tracker spreadsheet and pick a page which has already been reviewed i.e. has values in Column E “Review Decision” and Column F “Location in new navigation”, but has not yet been actioned 
 - Add your initials against the row in Column H “Initials of Actioner”
