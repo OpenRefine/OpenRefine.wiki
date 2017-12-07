@@ -1,0 +1,10 @@
+[**HOME**](Home) > [**Developers**](Developer-Documentation)
+
+* [Architecture](Architecture)
+ * [Technology Stack](Technology-Stack)
+ * [Server Side Architecture](Server-Side-Architecture)
+ * [Client Side Architecture](Client-Side-Architecture)
+ * [Importing Architecture](Importing-Architecture)
+ * [Faceted Browsing Architecture](Faceted-Browsing-Architecture)
+* APIs (Coming soon)
+* [Contributing](https://github.com/OpenRefine/OpenRefine/blob/master/CONTRIBUTING.md)
