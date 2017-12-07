@@ -6,6 +6,7 @@ This architecture provides a good separation of concerns (data vs. UI); allows t
 - [Technology Stack](Technology-Stack): What languages, libraries and frameworks are used in the OpenRefine application
 - [Server Side Architecture](Server-Side-Architecture): how the data is modeled, stored, changed, etc.
 - [Client Side Architecture](Client-Side-Architecture): how the UI is built
+- [Importing Architecture](Importing-Architecture): how OpenRefine supports the import of data to create projects
 - [Faceted Browsing Architecture](Faceted-Browsing-Architecture): how faceted browsing is implemented (this straddles the client and the server)
 
 
