@@ -1,4 +1,4 @@
-# Welcome to the **OpenRefine** - a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data. 
+Welcome to the **OpenRefine** - a powerful tool for working with messy data: cleaning it; transforming it from one format into another; and extending it with web services and external data. 
 
 This wiki provides the official documentation for both **users** and **developers** of the OpenRefine. For a more general overview of OpenRefine and links to key resources, visit the [OpenRefine website](http://openrefine.org).
 
