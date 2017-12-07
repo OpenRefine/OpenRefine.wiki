@@ -15,7 +15,7 @@ This wiki provides the official documentation for both **users** and **developer
 
 ## Questions or need help?
 
-For general support or information queries, visit the [OpenRefine Google Group](https://groups.google.com/forum/#!forum/openrefine).
+For general support or information queries, visit the [OpenRefine Mailing ](https://groups.google.com/group/openrefine/).
 To submit a bug or make a feature requeset, [raise an issue on the OpenRefine Github](https://github.com/OpenRefine/OpenRefine/issues).
 
 ### Sponsorship
