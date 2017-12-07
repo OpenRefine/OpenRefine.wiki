@@ -6,3 +6,5 @@ will lose them). " This is a common step in converting from Rows to Records.
 
 Records & Rows: http://kb.refinepro.com/2012/03/difference-between-record-and-row.html
 
+General Refine Expression Language (GREL): previously known as "Google Refine Expression Language", this is the language used to write data transformations in OpenRefine
+Google Refine Expression Language (GREL): Obsolete name for General Refine Expression Language
