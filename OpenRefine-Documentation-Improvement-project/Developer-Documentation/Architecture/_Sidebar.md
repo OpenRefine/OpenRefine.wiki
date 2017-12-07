@@ -1,4 +1,4 @@
-[**HOME**](Home) > [**Developers**](Developer-Documentation)
+[**HOME**](Home) > [**Developers**](Documentation-For-Developers)
 
 * [Architecture](Architecture)
     * [Technology Stack](Technology-Stack)
