@@ -29,7 +29,7 @@ To build the OpenRefine application from source type:
 Since OpenRefine is composed of two parts, a server and a in-browser UI, the testing system reflects that:
 
 * on the server side, it's powered by [TestNG](http://testng.org/) and the unit tests are written in Java;
-* on the client side, it's powered by [Windmill](http://www.getwindmill.com/) and the [functional+tests+are+written+in+Javascript](http:wiki.github.com/windmill/windmill/javascript-tests);
+* on the client side, it's powered by [Windmill](http://www.getwindmill.com/) and the [functional tests are written in Javascript](http:wiki.github.com/windmill/windmill/javascript-tests);
 
 To run the all tests requires you to have [Python](http://www.python.org/) and [Curl](http:curl.haxx.se/) installed on your machine and available in the path. Note that you don't need to have Windmill installed, the script will install it for you and build a proper Python [virtualenv](http://pypi.python.org/pypi/virtualenv) so that you don't have to worry about version collisions or polluting your existing Python installation.
 
@@ -99,7 +99,7 @@ Locate the directory where you've checked out Google Refine. Eclipse should dete
 
 Locate the directory where you've checked out OpenRefine. Eclipse should detect the sub-projects "grefine", "grefine-server", etc.
 
-Note that the above steps are already packaged for you if you look for the <tt>Refine.launch</tt> file in the <tt>server/IDEs/eclipse</tt> folder inside the OpenRefine source code. To execute, right click on that file, select "Run As...", then click on "Refine", this should run OpenRefine with the above parameters already set. After the first execution, this command should be updated automatically to your list of Run launches so you can find it there.
+Note that the above steps are already packaged for you if you look for the <tt>Refine.launch</tt> file in the <tt>server/IDEs/eclipse</tt> folder inside the OpenRefine source code.
 
 ### Testing in Eclipse
 
@@ -110,3 +110,7 @@ http://beust.com/eclipse
 ```
 
 Once the TestNG launching plugin is installed in your Eclipse, right click on the source folder ![](main/tests/server/src), select "Run As -> TestNG Test". This should open a new tab with the TestNG launcher running the OpenRefine tests.
+
+### Running from Eclipse
+
+To execute, right click on that file, select "Run As...", then click on "Refine", this should run OpenRefine with the above parameters already set. After the first execution, this command should be updated automatically to your list of Run launches so you can find it there.
