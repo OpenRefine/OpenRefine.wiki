@@ -2,7 +2,7 @@ The server-side part of OpenRefine is implemented in Java as one single servlet 
 
 OpenRefine has no database using its own in-memory data-store that is built up-front to be optimized for the operations required by faceted browsing and infinite undo.
 
-The client-side part of OpenRefine is implemented in Javascript and uses the following libraries:
+The client-side part of OpenRefine is implemented in HTML, CSS and Javascript and uses the following libraries:
 * [jQuery](http://jquery.com/)
 * [jQueryUI](http:jqueryui.com/)
 * [Recurser jquery-i18n](https://github.com/recurser/jquery-i18n)
