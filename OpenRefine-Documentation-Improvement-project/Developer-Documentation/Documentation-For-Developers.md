@@ -17,7 +17,7 @@
 
 ### Get started
 * [Contributing](https://github.com/OpenRefine/OpenRefine/blob/master/CONTRIBUTING.md)
-* [How to check out the code, build, test and run](Building-OpenRefine-From-Source)
+* [How to build, test and run OpenRefine from the source code](Building-OpenRefine-From-Source)
 * [Reporting issues](Issues)
 * [Internationalization (I18N) / Localization](Translate-OpenRefine)
 * [Releasing a new Version](Releaseing-Version)
