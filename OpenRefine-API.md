@@ -1,5 +1,4 @@
-# Refine API
-This is a generic API reference for interacting with Refine's HTTP API.
+This is a generic API reference for interacting with OpenRefine's HTTP API.
 
 ## Create project:
 
@@ -131,3 +130,14 @@ The result array will hold up to ten results, depending on how many rows there a
   "message": "[error message]"
 }
 ```
+
+## Third-part software libraries 
+Libraries using the [OpenRefine API](OpenRefine-API):
+
+* [python](https://github.com/PaulMakepeace/refine-client-py/)
+** [fork with extended CLI](https://github.com/felixlohmeier/openrefine-client)
+* An other [python](https://github.com/maxogden/refine-python) library
+* [ruby](https://github.com/maxogden/refine-ruby)
+* [javascript - nodejs](https://github.com/pm5/node-openrefine)
+* [R](https://cran.r-project.org/web/packages/rrefine/index.html)
+* [php](https://github.com/keboola/openrefine-php-client)
