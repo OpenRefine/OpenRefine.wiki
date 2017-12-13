@@ -14,5 +14,7 @@ Step 4. Download the extension .zip file and unzip it to a sub-directory under t
 
 Step 5. Start OpenRefine up again.
 
+Step 6. Read the documentation in the extension's folder to determine if the extension is supposed to appear in the upper right of your working window next to the "Extensions:" lable, or if it works through the use of drop-downs or added functions within GREL. Some extensions are more //visible //than others upon installation.
+
 Note: In Windows the `extensions` directory is part of the directory in which you have installed refine itself.
  
