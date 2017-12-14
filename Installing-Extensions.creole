@@ -14,7 +14,7 @@ Step 4. Download the extension .zip file and unzip it to a sub-directory under t
 
 Step 5. Start OpenRefine up again.
 
-Note: Read the documentation in the extension's folder to determine if the extension is supposed to appear in the upper right of your working window next to the "Extensions:" label, or if it works through the use of drop-downs or added functions within GREL. Some extensions are more //visible //than others upon installation.
+**Note**: Read the documentation in the extension's folder to determine if the extension is supposed to appear in the upper right of your working window next to the "Extensions:" label, or if it works through the use of drop-downs or added functions within GREL. Some extensions are more //visible //than others upon installation.
 
-Note: In Windows you can choose to install extensions within the directory in which you have installed Refine itself. {{{OpenRefine/webapp/extensions}}}. This may be easier to find, but may not keep extensions installed if you add a different version of OpenRefine to your system.
+**Note**: In Windows you can choose to install extensions within the directory in which you have installed Refine itself. {{{../OpenRefine/webapp/extensions}}}. This may be easier to find, but may not keep extensions installed if you add a different version of OpenRefine to your system.
  
