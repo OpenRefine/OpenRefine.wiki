@@ -225,7 +225,7 @@ From OpenRefine 2.8 it is possible to fetch values from reconcilied sources nati
 
 We've cloned a number of the Refine reconciliation services as a way of providing them visibility. They can be found at [https://github.com/OpenRefine](https://github.com/OpenRefine)
 
-Some of them include:
+Some examples of reconciliation services which have made code available include:
 
 * [https://github.com/dergachev/redmine-reconcile](https://github.com/dergachev/redmine-reconcile) - Python & Flask implementation that just returns the given name/number with a base url prepended
 * [https://github.com/okfn/helmut](https://github.com/okfn/helmut) - A generic Refine reconciliation API implementation using Python & Flask
@@ -234,15 +234,11 @@ Some of them include:
 * [https://github.com/rdmpage/phyloinformatics/tree/master/services](https://github.com/rdmpage/phyloinformatics/tree/master/services) - PHP examples (reconciliation\_\*.php)
 * [https://github.com/granoproject/grano-reconcile](https://github.com/granoproject/grano-reconcile) - python example
 * [https://github.com/codeforkjeff/conciliator](https://github.com/codeforkjeff/conciliator) - a Java framework for creating reconciliation services over the top of existing data sources. The code includes reconciliation services layered over [the Virtual International Authority File (VIAF)](http://viaf.org), [ORCID](http://orcid.org), [the Open Library](http://openlibrary.org) and [Apache Solr](http://lucene.apache.org/solr/).
-
-The open-reconcile project provides a complete Java based reconciliation service which queries a SQL database. [https://code.google.com/p/open-reconcile](https://code.google.com/p/open-reconcile)
-
-The [RDF Extension](http://refine.deri.ie) incorporates, among other things, reconciliation support with different approaches:
-
-* a service to reconciliate against querying a SPARQL endpoint
-* reconcile against a provided RDF file
-* based on Apache Stanbol ( [implemenation details](https://github.com/fadmaa/grefine-rdf-extension/pull/59) )
-
-[Sunlight Labs](https://github.com/sunlightlabs) implemented a reconciliation service using Piston on Django for their [Influence Explorer](http://influenceexplorer.com/) [https://github.com/sunlightlabs/datacommons/blob/master/dcapi/reconcile/handlers.py](https://github.com/sunlightlabs/datacommons/blob/master/dcapi/reconcile/handlers.py)
+* The open-reconcile project provides a complete Java based reconciliation service which queries a SQL database. [https://code.google.com/p/open-reconcile](https://code.google.com/p/open-reconcile)
+* The [RDF Extension](http://refine.deri.ie) incorporates, among other things, reconciliation support with different approaches:
+  * a service to reconciliate against querying a SPARQL endpoint
+  * reconcile against a provided RDF file
+  * based on Apache Stanbol ([implementation details](https://github.com/fadmaa/grefine-rdf-extension/pull/59))
+* [Sunlight Labs](https://github.com/sunlightlabs) implemented a reconciliation service using Piston on Django for their [Influence Explorer](https://sunlightlabs.github.io/datacommons/). [The code is available](https://github.com/sunlightlabs/datacommons/blob/master/dcapi/reconcile/handlers.py)
 
 Also look at the [Reconcilable Data Sources](Reconcilable-Data-Sources) page for other examples of available reconciliation services that are compatible with Refine. Not all of them are open source, but they might spark some ideas.
