@@ -31,4 +31,5 @@
 
 ## In Development
 * [Broker Protocol](Broker-Protocol)
+* [Ideas](Ideas)
 
