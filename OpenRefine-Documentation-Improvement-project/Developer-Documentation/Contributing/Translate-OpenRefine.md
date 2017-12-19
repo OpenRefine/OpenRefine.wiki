@@ -1,0 +1,57 @@
+You can help translating OpenRefine into your language with [Weblate](https://hosted.weblate.org/engage/openrefine/?utm_source=widget).
+
+Currently supported languages include English, Spanish, Chinese, French, Hebrew, Italian and Japanese.
+
+![Translation status](https://hosted.weblate.org/widgets/openrefine/-/287x66-grey.png)
+
+## Front End 
+
+The OpenRefine front end has been localized using [the recurser jquery-i18n plugin](https://github.com/recurser/jquery-i18n). The localized text is stored in a JSON dictionary on the server and retrieved with a new OpenRefine command.
+
+[A piece of work has been started to replace this with the Wikidata jquery.i18n library](https://github.com/OpenRefine/OpenRefine/pull/1285)
+
+### Adding a new string
+
+There should be no hard-coded language strings in the HTML or JSON used for the front end.  If you need a new string, first check the existing strings to make sure there isn't an equivalent that you can reuse.  This cuts down on the amount of text which needs to be translated.
+
+If there's no string you can reuse, allocate an available key in the appropriate translation dictionary and add the default string, e.g.
+
+```
+...,
+"dictionaryname":{
+  "newkey":"new default string for this key",
+},
+...
+```
+
+and then set the text (or HTML) of your HTML element using i18n helper method. So given an HTML fragment like:
+```
+<label id="new-element-id">[untranslated text would have appeared here before]</label>
+```
+we could set it's text using:
+```
+$('#new-html-element-id').text($.i18n._('dictionaryname')["newkey"]);
+```
+or, if you need to embed HTML tags:
+```
+$('#new-html-element-id').html($.i18n._('dictionaryname')["newkey"]);
+```
+
+### Adding a new language
+
+The language dictionaries are stored in the `langs` subdirectory for the module e.g.
+
+* https://github.com/OpenRefine/OpenRefine/tree/master/main/webapp/modules/langs/ for the main interface
+* https://github.com/OpenRefine/OpenRefine/tree/extensions/gdata/module/langs/ for google spreadsheet connection
+
+To add support for a new language, copy `translation-en.json` to `translation-<locale>.json` and have your translator translate all the value strings (ie right hand side). This is best done [with Weblate](https://hosted.weblate.org/engage/openrefine/?utm_source=widget).
+
+By default, the system tries to load the language file corresponding to the currently in-use browser language. To override this setting a new menu item ("Language Settings") has been added at the index page.
+To support a new language file, the developer should add a corresponding entry to the dropdown menu in this file: `/OpenRefine/main/webapp/modules/core/scripts/index/lang-settings-ui.html`. The entry should look like:
+```javascript
+<option value="<locale>">[Language Label]</option>
+```
+
+## Server / Back end
+
+Currently no back end functions are translated, so things like error messages, undo history, etc may appear in English form.
