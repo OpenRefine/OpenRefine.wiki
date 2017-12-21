@@ -28,7 +28,7 @@ Open a "command prompt", 'cd' to the folder where OpenRefine is installed, then 
 
 where "2048m" is the maximum amount of memory (in Mb) that you want OpenRefine to use.  To change your default, you can edit refine.ini to specify the memory.  Note that this file is only read, if you use refine.bat, not openrefine.exe directly.
 
-If you decide to use the google-refine.exe directly, then set your parameters in the openrefine.l4j.ini file found in the same folder.
+If you decide to use the openrefine.exe directly, then set your parameters in the openrefine.l4j.ini file found in the same folder.
 {{{
 # Launch4j runtime config
 
