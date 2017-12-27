@@ -39,7 +39,7 @@ This is a collection of frequently asked questions on OpenRefine. Feel free to a
 
 {{{-Drefine.data_dir=<your data dir>}}}
 
-(Of course, replace <your data dir> with your actual directory, for instance C:\Sorage\Mydata)
+(Of course, replace <your data dir> with your actual directory, for instance C:\Storage\Mydata)
 
 ==== How do I change the IP address that OpenRefine uses? ====
 
