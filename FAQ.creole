@@ -22,7 +22,7 @@ This is a collection of frequently asked questions on OpenRefine. Feel free to a
 
 ==== How do I change the workspace directory that I want Refine to use for its project storage ? ====
 
-  * On Linux, If you run Refine from the terminal, you can point to the workspace directory through the -d parameter, e.g.,
+  * On **Linux**, If you run Refine from the terminal, you can point to the workspace directory through the -d parameter, e.g.,
 
 {{{
   ./refine -p 3333 -i 0.0.0.0 -m 6000M -d /where/you/want/the/workspace
@@ -35,7 +35,7 @@ This is a collection of frequently asked questions on OpenRefine. Feel free to a
   VALUE = T:\MyOpenRefineDataFolder
 }}}
 
-- On **Windows**, add this line to the file openrefinel4j.ini, then save : 
+- On **Windows**, add this line to the file openrefine.l4j.ini, then save : 
 
 {{{-Drefine.data_dir=<your data dir>}}}
 
