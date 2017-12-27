@@ -37,9 +37,9 @@ This is a collection of frequently asked questions on OpenRefine. Feel free to a
 
 - On **Windows**, add this line to the file openrefine.l4j.ini, then save : 
 
-{{{-Drefine.data_dir=<your data dir>}}}
+{{{-Drefine.data_dir=T:\MyOpenRefineDataFolder}}}
 
-(Of course, replace <your data dir> with your actual directory, for instance C:\Storage\Mydata)
+(Of course, replace T:\MyOpenRefineDataFolder with your actual directory)
 
 ==== How do I change the IP address that OpenRefine uses? ====
 
