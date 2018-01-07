@@ -138,11 +138,11 @@ Here is an example of a full query parameter:
 {
     "query" : "Ford Taurus",
     "limit" : 3,
-    "type" : "/automotive/model",
+    "type" : "Q3231690",
     "type_strict" : "any",
     "properties" : [
-      { "p" : "year", "v" : 2009 },
-      { "pid" : "/automotive/model/make" , "v" : { "id" : "/en/ford" } }
+      { "p" : "P571", "v" : 2009 },
+      { "pid" : "P176" , "v" : { "id" : "Q20827633" } }
     ]
   }
 ```
@@ -161,7 +161,7 @@ For multiple queries, the response is a JSON literal object with the same keys a
   }
 ```
 
-Each result consists of a JSON literal object with the strucutre
+Each result consists of a JSON literal object with the structure
 
 ```
 {
