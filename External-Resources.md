@@ -8,10 +8,9 @@ This page list tutorials and resources developed outside the OpenRefine wiki. It
 + [Help me, I’m covered in bees -or- using OpenRefine to clean specimen data](http://practicaldatamanagement.wordpress.com/2014/05/16/help-me-im-covered-in-bees-or-using-openrefine-to-clean-specimen-data/)
 + [How to: combine multiple rows in a dataset where text is split across them (OpenRefine)](http://onlinejournalismblog.com/2014/05/30/how-to-combine-multiple-rows-in-a-dataset-where-text-is-split-across-them-open-refine/)
 + [Using Open Refine to Update, Clean up, and Link Your Metadata to the Wider World](http://www.youtube.com/watch?v=E-NbMR3_MRw&feature=share) - Video
-+ [How to Extract Data from Tables in PDFs with Tabula and OpenRefine]
-(http://computers.tutsplus.com/tutorials/how-to-extract-data-from-tables-in-pdfs-with-tabula-and-openrefine--cms-20843)
++ [How to Extract Data from Tables in PDFs with Tabula and OpenRefine](http://computers.tutsplus.com/tutorials/how-to-extract-data-from-tables-in-pdfs-with-tabula-and-openrefine--cms-20843)
 + [Analyzing Usage Logs with OpenRefine](http://acrl.ala.org/techconnect/?p=4253) for librarians using LCSH and RDF extension
-+ [Prepare SQL query in OpenRefine part1] (http://googlerefine.blogspot.ca/2014/04/prepare-sql-query-using-openrefine.html) - [part 2](http://googlerefine.blogspot.ca/2014/04/prepare-sql-update-query-in-openrefine.html)
++ [Prepare SQL query in OpenRefine part1] (http://googlerefine.blogspot.ca/2014/04/prepare-sql-query-using-openrefine.html) - \[part 2\]](http://googlerefine.blogspot.ca/2014/04/prepare-sql-update-query-in-openrefine.html)
 + [CLEAN UP: DATES AND OPENREFINE](http://icantiemyownshoes.wordpress.com/2014/04/24/clean-up-dates-and-openrefine/)
 + [OPENREFINE AND MESSY LEGACY ACCESS POINTS IN AN ARCHIVISTS’ TOOLKIT DATABASE](http://icantiemyownshoes.wordpress.com/2014/04/15/openrefine-and-messy-legacy-access-points-in-an-archivists-toolkit-database/)
 + [OpenRefine Cheat Sheets](http://t.co/pu7iz4xRHg)
@@ -19,7 +18,7 @@ This page list tutorials and resources developed outside the OpenRefine wiki. It
 + [SOCIAL NETWORK ANALYSIS AND VISUALISATION FOR #RDAPLENARY 3](http://hujo.deri.ie/rdaplenarysn/)
 + [Harvesting and Analyzing Tweets](http://schoolofdata.org/harvesting-and-analyzing-tweets)
 + [How to: clean up spreadsheet headings that run across multiple rows using Open Refine](http://onlinejournalismblog.com/2013/11/13/how-to-clean-up-spreadsheet-headings-that-run-across-multiple-rows-using-open-refine/)
-+ [http://blog.ouseful.info/2013/12/18/creating-data-from-text-regular-expressions-in-openrefine/](Creating Data from Text – Regular Expressions in OpenRefine)
++ [Creating Data from Text – Regular Expressions in OpenRefine](http://blog.ouseful.info/2013/12/18/creating-data-from-text-regular-expressions-in-openrefine/)
 + [Open Refine & AdWords](http://www.samlaw.co.nz/adwords/using-google-open-refine-for-adwords/)
 + [An Introduction to Mapping Company Networks Using Gephi and OpenCorporates, via OpenRefine](http://schoolofdata.org/2013/11/15/an-introduction-to-mapping-company-networks-using-gephi-and-opencorporates-via-openrefine)
 + [Calling REST services and parsing JSON with OpenRefine](https://github.com/DruidSmith/OpenRefine-Recipes/blob/master/URLs_and_JSON.md)
@@ -37,10 +36,8 @@ This page list tutorials and resources developed outside the OpenRefine wiki. It
 + [Using OpenRefine to Clean Multiple Documents in the Same Way](http://schoolofdata.org/2013/07/26/using-openrefine-to-clean-multiple-documents-in-the-same-way)
 + [Generating Sankey Diagrams from rCharts](http://blog.ouseful.info/2013/07/23/generating-sankey-diagrams-from-rcharts/)
 + [OpenRefine/LODRefine – A Power Tool for Cleaning Data](http://schoolofdata.org/2013/07/15/openrefinelodrefine-a-power-tool-for-cleaning-data)
-+ [Cleaning Data with OpenRefine - a lesson from the Programming Historian]
-(http://programminghistorian.org/lessons/cleaning-data-with-openrefine)
-+ [Using OpenRefine to explore Tenders awarded in Bosnia and Herzegovina]
-(https://docs.google.com/document/d/1B1Scr3xEsvEHiBA43GkuGBrUDNYL0sag6H5pfbHnwxo/edit#)
++ [Cleaning Data with OpenRefine - a lesson from the Programming Historian](http://programminghistorian.org/lessons/cleaning-data-with-openrefine)
++ [Using OpenRefine to explore Tenders awarded in Bosnia and Herzegovina](https://docs.google.com/document/d/1B1Scr3xEsvEHiBA43GkuGBrUDNYL0sag6H5pfbHnwxo/edit#)
 + [Using OpenRefine to explore information about UK Schools - LinkedUp DevTalk](http://data.linkededucation.org/linkedup/devtalk/?p=73)
 + [Cleaning up data in Google Refine | Back That Thing Up](http://backthatthingup.wordpress.com/2013/05/06/cleaning-up-data-in-google-refine/)
 + [Ordnance Survey Linked Data and the Reconciliation API | John's Weblog](http://johngoodwin225.wordpress.com/2013/04/25/ordnance-survey-linked-data-and-the-reconciliation-api/)
@@ -66,7 +63,7 @@ This page list tutorials and resources developed outside the OpenRefine wiki. It
 + [Generate ADMS asset descriptions from a spreadsheet with Refine RDF | Joinup](https://joinup.ec.europa.eu/asset/adms/document/generate-adms-asset-descriptions-spreadsheet-refine-rdf)
 + [Xenu/ScreamingFrog/Scrutiny + Google Refine + SharedCount API = free social data for a complete domain](http://monchito.com/blog/bulk-social-counts)
 + [First Dabblings with the Gateway to Research API Using OpenRefine | OUseful.Info, the blog...](http://blog.ouseful.info/2013/03/14/first-dabblings-with-the-gateway-to-research-api-using-openrefine/)
-+ [Appropriating IT: Glue Steps](|http://blog.ouseful.info/2012/10/03/appropriating-it-glue-steps/) Reflexion on OpenRefine used as a glue steps between systems. 
++ [Appropriating IT: Glue Steps](http://blog.ouseful.info/2012/10/03/appropriating-it-glue-steps/) Reflexion on OpenRefine used as a glue steps between systems. 
 + [A look at a fantastic tool for data clean-up: Google Refine](http://gardenandalibrary.blogspot.ca/p/presentations.html) A presentation for librarians on data cleaning using OpenRefine.
 + [Google Refine, Shawn Simister, Google (Atelier Open Data Google / Dataconnexions)](http://www.youtube.com/watch?feature=player_embedded&v=J_Oz1E857R4) A talk in Shawn Simister, developer advocate at Google. This talk was recorded during the "Atelier Open Data" hackathon held in Paris on March 14, 2012. Shawn Simister demos Google Refine, a tool for easy data cleaning and analysis.
 + [How to use Google Refine for data clean up and enhancement](http://gardenandalibrary.blogspot.ca/p/presentations.html) (freebase, reconcile), Description: This is a walk-through of a sample project using Google Refine - standardizing the names of cities of publication for books.
