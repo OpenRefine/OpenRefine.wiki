@@ -119,13 +119,20 @@ More info on [[Regex|Understanding-Regular-Expressions]]
 And a nice online learning & testing tool for Regex: [[RegExr|http://regexr.com/]]
 
 ===NEW : find(string s, regexp p)===
-Attempts to find the next subsequence of the string {{{s}}} that matches the pattern {{{p}}}. 
+Attempts to find the next subsequence of the string {{{s}}} that matches the pattern {{{p}}}. Unlike {{{match}}}, the new {{{find}}} function allows to return several occurrences of the same pattern in a string. 
 
-Example: 
+Example of use: 
 
 value = abeadsabmoloei
 
 {{{value.find(/[aeio]+/)}}} = ["a","ea","a","o","oei"]
+
+This is the equivalent of the following Python/Jython script:
+
+{{{
+import re
+return re.findall(r"[aeio]+", value)
+}}}
 
 Note (January 15, 2018): The {{{find}}} function is currently available only in the [[development version|Get-Development-Version]] of Open Refine.
 
