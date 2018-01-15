@@ -127,7 +127,7 @@ value = abeadsabmoloei
 
 {{{value.find(/[aeio]+/)}}} = ["a","ea","a","o","oei"]
 
-Note (January 15, 2018): The {{{find}}} function is currently available only in the [[https://github.com/OpenRefine/OpenRefine/wiki/Get-Development-Version|development version]] of Open Refine.
+Note (January 15, 2018): The {{{find}}} function is currently available only in the [[development version|Get-Development-Version]] of Open Refine.
 
 =String Parsing and Splitting=
 
