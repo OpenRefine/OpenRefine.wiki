@@ -20,4 +20,4 @@
         * [Write an Extension](Write-An-Extension)
         * [Extension Points](Extension-Points)
         * [Sample Extension](Sample-Extension)
-    * [Translate the OpenRefine into other languages](Translate-OpenRefine)
+    * [Translate the OpenRefine interface into other languages](Translate-OpenRefine)
