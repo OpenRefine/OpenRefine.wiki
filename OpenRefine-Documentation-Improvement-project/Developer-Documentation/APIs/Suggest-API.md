@@ -47,7 +47,7 @@ The Suggest API should return results as JSON (JSONP must also be supported). Th
 * `name` (required) a short string which labels or names the entity being suggested by the Suggest API
 * `n:type` (optiona) is a whole JSON object literal that describes the most notable type of the entity. It is rendered in addition to the entity's name to provide more disambiguation details.
 
-Here is an example of a minimal request and response using the Suggest API layered over [https://www.wikidata.org](Wikidata) with only the required fields in each case:
+Here is an example of a minimal request and response using the Suggest API layered over [Wikidata](https://www.wikidata.org) with only the required fields in each case:
 
 URL: https://tools.wmflabs.org/openrefine-wikidata/en/suggest/entity?prefix=A5
 JSON response:
@@ -76,7 +76,7 @@ JSON response:
 
 The `flyout` entry point takes a single URL parameter: `id`, which is the identifier of the entity to render, as a string. It also takes a `callback` parameter to support JSONP. It returns a JSON object literal with a single field: `html`, which is the rendered view of the given entity. 
 
-Here is an example of a minimal request and response using the Suggest API layered over [https://www.wikidata.org](Wikidata) with only the required fields in each case:
+Here is an example of a minimal request and response using the Suggest API layered over [[Wikidata](https://www.wikidata.org) with only the required fields in each case:
 
 URL: https://tools.wmflabs.org/openrefine-wikidata/en/flyout/entity?id=Q786288
 JSON response:
