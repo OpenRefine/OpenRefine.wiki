@@ -82,7 +82,10 @@ URL: https://tools.wmflabs.org/openrefine-wikidata/en/flyout/entity?id=Q786288
 JSON response:
 
 ```
-{"html": "<p style=\"font-size: 0.8em; color: black;\">national road in Latvia</p>", "id": "Q786288"}
+{
+  "html": "<p style=\"font-size: 0.8em; color: black;\">national road in Latvia</p>",
+  "id": "Q786288"
+}
 ```
 
 OpenRefine incorporates a set of `fbs-` CSS class names which can be used in the flyout HTML if desired to render the flyout information in a standard style. 
