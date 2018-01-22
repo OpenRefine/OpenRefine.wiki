@@ -10,26 +10,29 @@
 ## APIs
 
 * [OpenRefine API](OpenRefine-API)
-* [Reconciliation Service API](Reconciliation-Service-API)
+* [Data Extension API](Data-Extension-API)
+* [Reconciliation API](Reconcilation-Service-API)
 * [Suggest API](Suggest-API)
 
 ## Contributing
 
 ### Get started
+
 * [Contributing](https://github.com/OpenRefine/OpenRefine/blob/master/CONTRIBUTING.md)
-* [How to build, test and run OpenRefine from the source code](Building-OpenRefine-From-Source)
-* [Reporting issues](Issues)
-* [Internationalization (I18N) / Localization](Translate-OpenRefine)
-* [Releasing a new Version](Releaseing-Version)
-* [Roadmap](Roadmap)
+    * [Development Roadmap](Roadmap)
+    * [How to build, test and run OpenRefine from the source code](Building-OpenRefine-From-Source)
+    * [Reporting issues](Issues)
+    * [How to do an OpenRefine version release](Releasing-Version)
+    * [Maintaining OpenRefine's Homebrew cask](Maintaining-OpenRefines-Homebrew-Cask)
 
 ### Extensions
-* [Write an Extension](Write-an-Extension)
-* [Sample Extension](Sample-Extension)
-* [Extension Points](Extension-Points)
-* [Extensions written by others](Extensions)
 
-## In Development
-* [Broker Protocol](Broker-Protocol)
-* [Ideas](Ideas)
+    * Writing Extensions
+        * [Write an Extension](Write-An-Extension)
+        * [Extension Points](Extension-Points)
+        * [Sample Extension](Sample-Extension)
+    * [Extensions already available](http://openrefine.org/download.html)
 
+### i8n/Localisation
+
+    * [Translate the OpenRefine interface into other languages](Translate-OpenRefine)
