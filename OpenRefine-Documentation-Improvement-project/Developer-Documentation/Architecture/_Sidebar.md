@@ -1,0 +1,23 @@
+[**HOME**](Home) > [**Developers**](Documentation-For-Developers)
+
+* [Architecture](Architecture)
+    * [Technology Stack](Technology-Stack)
+    * [Server Side Architecture](Server-Side-Architecture)
+    * [Client Side Architecture](Client-Side-Architecture)
+    * [Importing Architecture](Importing-Architecture)
+    * [Faceted Browsing Architecture](Faceted-Browsing-Architecture)
+* APIs
+    * [OpenRefine API](OpenRefine-API)
+    * [Data Extension API](Data-Extension-API)
+    * [Reconciliation API](Reconcilation-Service-API)
+    * [Suggest API](Suggest-API)
+* [Contributing](https://github.com/OpenRefine/OpenRefine/blob/master/CONTRIBUTING.md)
+    * [Development Roadmap](Roadmap)
+    * [Building OpenRefine from source code](Building-OpenRefine-From-Source)
+    * [How to do an OpenRefine version release](Releasing-Version)
+    * [Maintaining OpenRefine's Homebrew cask](Maintaining-OpenRefines-Homebrew-Cask)
+    * Writing Extensions
+        * [Write an Extension](Write-An-Extension)
+        * [Extension Points](Extension-Points)
+        * [Sample Extension](Sample-Extension)
+    * [Translate the OpenRefine interface into other languages](Translate-OpenRefine)
