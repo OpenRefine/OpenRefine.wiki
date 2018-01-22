@@ -27,12 +27,12 @@
 
 ### Extensions
 
-    * Writing Extensions
-        * [Write an Extension](Write-An-Extension)
-        * [Extension Points](Extension-Points)
-        * [Sample Extension](Sample-Extension)
-    * [Extensions already available](http://openrefine.org/download.html)
+* Writing Extensions
+    * [Write an Extension](Write-An-Extension)
+    * [Extension Points](Extension-Points)
+    * [Sample Extension](Sample-Extension)
+* [Extensions already available](http://openrefine.org/download.html)
 
 ### i8n/Localisation
 
-    * [Translate the OpenRefine interface into other languages](Translate-OpenRefine)
+* [Translate the OpenRefine interface into other languages](Translate-OpenRefine)
