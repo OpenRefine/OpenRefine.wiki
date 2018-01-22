@@ -11,11 +11,13 @@ Similarly, for the <tt>flyout</tt> entry point, it is important to respond quick
 
 The <tt>suggest</tt> entry point takes the following URL parameters
 
-| "prefix" | a string the user has typed | required |
-| "type" | optional, a single string, or an array of strings, specifying the types of result e.g., person, product, ... The actual format of each type depends on the service | optional |
-| "type\_strict" | optional, a string, one of "any", "all", "should" | optional |
-| "limit" | optional, an integer to specify how many results to return | optional |
-| "start" | optional, an integer to specify the first result to return (thus in conjunction with <tt>limit</tt>, support pagination) | optional |
+Parameter | Description                 | Required/Optional
+----------|-----------------------------|------------------
+ "prefix" | a string the user has typed | required 
+ "type" | optional, a single string, or an array of strings, specifying the types of result e.g., person, product, ... The actual format of each type depends on the service | optional |
+ "type\_strict" | optional, a string, one of "any", "all", "should" | optional |
+ "limit" | optional, an integer to specify how many results to return | optional |
+ "start" | optional, an integer to specify the first result to return (thus in conjunction with <tt>limit</tt>, support pagination) | optional |
 
 The Suggest API should return results as JSON (JSONP must also be supported). The JSON should consist of a 'result' array containing objects with at least a 'name' and 'id'. The JSON response can optionally include other information as illustrated in this structure for a full JSON response:
 ```
