@@ -23,7 +23,7 @@
     * [How to build, test and run OpenRefine from the source code](Building-OpenRefine-From-Source)
     * [Reporting issues](Issues)
     * [How to do an OpenRefine version release](Releasing-Version)
-    * [Maintaining OpenRefine's Homebrew cask](Maintaining-OpenRefines-Homebrew-Cask)
+    * [Maintaining OpenRefine's Homebrew cask](Maintaining-OpenRefine's-Homebrew-Cask)
 
 ### Extensions
 
