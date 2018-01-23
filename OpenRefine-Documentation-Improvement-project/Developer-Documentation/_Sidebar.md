@@ -9,7 +9,7 @@
 * APIs
     * [OpenRefine API](OpenRefine-API)
     * [Data Extension API](Data-Extension-API)
-    * [Reconciliation API](Reconcilation-Service-API)
+    * [Reconciliation API](Reconciliation-Service-API)
     * [Suggest API](Suggest-API)
 * [Contributing](https://github.com/OpenRefine/OpenRefine/blob/master/CONTRIBUTING.md)
     * [Development Roadmap](Roadmap)
