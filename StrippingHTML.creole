@@ -26,14 +26,18 @@ Press OK, and you'll soon have a new column with the plain text extracted from *
 
 **Note**: Now included in 2.1 version are HTML functions (Thanks Iain Sproat!) built upon [[jsoup.org|http://jsoup.org]] which is a Java library built on [[BeautifulSoup|http://www.crummy.com/software/BeautifulSoup/]].
 
-**IMPORTANT TIP** For full documentation on using the integrated jsoup commands, you will probably want to refer back to jsoup's selector syntax itself http://jsoup.org/cookbook/extracting-data/selector-syntax . 
-
 Useful Common Examples:
 
   Extract all the {{{<table>}}} rows from a {{{<div ID=content>}}}:
 {{{
 value.parseHtml().select("div#content")[0].select("tr").toString()
 }}}
+  Extract text contained within a tag
+{{{
+value.parseHtml().select("span").htmlText()
+}}}
+
+**Full Documentation** on using the integrated jsoup commands, you can refer back to jsoup's selector syntax itself http://jsoup.org/cookbook/extracting-data/selector-syntax . 
 
   Simple Web Scraping (Web Scraper) can be made in OpenRefine with a pattern.  For example, you can add a new column based on an HTML page that has a bunch of links, where you need to Loop and Extract (using {{{forEach()}}}) all the {{{<a href=>}}} links based upon a regex pattern (such as those links containing a number digit \\d+) and join the array so that you can split and Fetch URLs on all those extracted links to scrape even more data off each HTML link with another Fetch URLs pass. :
 {{{
