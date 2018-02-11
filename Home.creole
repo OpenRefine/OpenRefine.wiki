@@ -27,6 +27,10 @@
 * [[Related Software|Related Software]] that might fit your use case better than OpenRefine.
 * [[Understand how to upgrade|Back Up OpenRefine Data]] from Google Refine 2.0 to Google Refine 2.1
 
+=== Contributing
+* [[Contributing|Documentation For Developers#contributing]]
+* [[Translate OpenRefine in your language|Translate OpenRefine]]
+
 === If You Are a Developer, see
 * [[Documentation|Documentation For Developers]] for Developers
 * [[Developer Mailing List|http://groups.google.com/group/openrefine-dev/]]
