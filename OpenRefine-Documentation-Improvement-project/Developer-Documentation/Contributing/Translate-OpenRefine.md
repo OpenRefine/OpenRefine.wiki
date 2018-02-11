@@ -1,8 +1,10 @@
-You can help translating OpenRefine into your language with [Weblate](https://hosted.weblate.org/engage/openrefine/?utm_source=widget).
-
 Currently supported languages include English, Spanish, Chinese, French, Hebrew, Italian and Japanese.
 
 ![Translation status](https://hosted.weblate.org/widgets/openrefine/-/287x66-grey.png)
+
+You can help translate OpenRefine into your language by visiting [Weblate](https://hosted.weblate.org/engage/openrefine/?utm_source=widget) which provides a web based UI to edit and add translations and sends automatic pull requests back to our project.
+
+Click to help translate --> [Weblate](https://hosted.weblate.org/engage/openrefine/?utm_source=widget)
 
 ## Front End 
 
