@@ -19,9 +19,9 @@ For example,
 
 {{{[1,2,3,4].get(2)}}} returns the value {{{3}}}
 
-{{{[0,1,2,3,4].get(1,4)}}} returns the value {{{[1, 2, 3]}}}
+{{{["A","B","C","D","E"].get(1,4)}}} returns the value {{{[ "B", "C", "D" ]}}}
 
-Note: 4 is not returned in the 2nd example because the optional {{{to}}} argument is not included in the returned output, this is the same as {{{slice()}}} handling.
+Note: "E" is not returned in the 2nd example because the optional {{{to}}} argument is not included in the returned output, this is the same as {{{slice()}}} handling.
 
 ===reverse(array a)===
 
