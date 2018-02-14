@@ -273,6 +273,11 @@ value.endsWith(get(value.match(/.*(PR\d+)/),0))
 }}}
 Here you have to wrap with {{{get()}}} in order to ask if it {{{endsWith}}} the string version of the returned array from {{{match}}}.  {{{endsWith}}} then returns a boolean of True or False if the string ends with your regex pattern, in this case, cells that end with reference numbers that begin with PR followed by any number of decimal digits.
 
+An alternative form would be using Regex syntax to find the ending pattern with $ , something like this, where if match() finds the Regex subpattern it outputs the array, otherwise it outputs {{{null}}}, and we then ask if the expression isNull() to get a boolean of true/false.
+{{{
+isNull("sometextPR12".match(/^.*(PR\d+)$/))
+}}}
+
 ===Remove the last word in a string===
 
 This uses {{{smartSplit}}} to find the last word {{{[-1]}}} and then wraps {{{partition}}} to keep only the first phrase or part of the string remaining with {{{[0]}}}.
