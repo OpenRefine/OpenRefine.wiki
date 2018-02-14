@@ -8,7 +8,9 @@ If there are features you would like to see that are not currently listed here o
 [Small fixes, enhancements and features](https://github.com/OpenRefine/OpenRefine/milestone/10)
 
 ### 3.0
-[Advanced UI enhancements that have been requested and generally thought to be a good idea by most of the community.](https://github.com/OpenRefine/OpenRefine/milestone/11)
+
+[Separation of the front and back end](https://github.com/OpenRefine/OpenRefine/projects/5) to allow 
+[advanced UI enhancements](https://github.com/OpenRefine/OpenRefine/milestone/11) that have been requested and generally thought to be a good idea by most of the community.
 
 ### 3.5
 [New backend storage option to allow using much bigger datasets at the expense of real-time feedback.](https://github.com/OpenRefine/OpenRefine/milestone/7)
