@@ -59,7 +59,6 @@ Many **tutorials and worked examples** that illustrate project flow and the logi
 
 ==Expressions==
 
-* [[Variables|Variables]]
 * [[Jython|Jython]]
 * [[General Refine Expression Language]] (GREL)
 ** [[Variables|Variables]]
