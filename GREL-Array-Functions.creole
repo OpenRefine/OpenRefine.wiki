@@ -10,6 +10,8 @@ Returns the length of array {{{a}}}.
 
 Returns the sub-array of {{{a}}} from its index {{{from}}} up to but not including index {{{to}}}. If {{{to}}} is omitted, it is understood to be the end of the array {{{a}}}. For example, {{{slice([ 0, 1, 2, 3, 4], 1, 3)}}} returns {{{[ 1, 2 ]}}}, and {{{slice([ 0, 1, 2, 3, 4], 1)}}} returns {{{[ 1, 2, 3, 4 ]}}}.
 
+slicing an array gives you another array.
+
 ===get(array a, number or string from, optional number to)===
 returns: Depends on actual arguments.
 
