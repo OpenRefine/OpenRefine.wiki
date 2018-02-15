@@ -62,6 +62,7 @@ Many **tutorials and worked examples** that illustrate project flow and the logi
 * [[Variables|Variables]]
 * [[Jython|Jython]]
 * [[General Refine Expression Language]] (GREL)
+** [[Variables|Variables]]
 ** [[Controls|GREL Controls]]
 ** [[Functions|GREL Functions]]
 *** [[Boolean functions|GREL Boolean Functions]]
