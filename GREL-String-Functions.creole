@@ -65,8 +65,12 @@ Character indexes start from zero. Negative character indexes are understood as 
 ===slice(s, number from, optional number to)===  
 See {{{substring}}} function above.
 
+For details see [[slice() array | https://github.com/OpenRefine/OpenRefine/wiki/GREL-Array-Functions#slicearray-a-number-from-optional-number-to]]
+
 === get(o, number or string from, optional number to)===
-See {{{substring}}} function above. 
+See {{{substring}}} function above.
+
+For details see [[get() array | https://github.com/OpenRefine/OpenRefine/wiki/GREL-Array-Functions#getarray-a-number-or-string-from-optional-number-to]]
 
 
 
