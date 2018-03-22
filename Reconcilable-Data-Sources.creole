@@ -25,9 +25,6 @@ any SPARQL endpoint or RDF dump file and publishing of the results in RDF. [[htt
 ===VIVO Scientific Collaboration Platform===
 VIVO is a U.S. national interdisciplinary open source scientific collaboration platform funded by the NIH with development led by Cornell.  Their reconciliation service allows reconciling against VIVO entities (faculty members, journals, etc) in any VIVO installation. [[Extending Google Refine for VIVO|https://wiki.duraspace.org/display/VIVO/Extending+Google+Refine+for+VIVO]]
 
-===FundRef===
-[[The FundRef Reconciliation Service|http://labs.crossref.org/fundref-reconciliation-service]] is designed to help publishers (or anybody) more easily clean-up their funder data and map it to the FundRef Registry. It is built on Open Refine and FundRef Metadata Search.
-
 ===JournalTOCs===
 Use [[JournalTOCs API|http://www.journaltocs.ac.uk/develop.php]] to create your own cool web applications that integrate content from freely available journal TOCs. Most of JournalTOCs API calls are free and don't require any registration process.
 
@@ -106,7 +103,7 @@ Taxonomic names from [[IPNI|http://www.ipni.org/]] via [[IPNI Names Reconciliati
 ==Deprecated==
 
 ===Freebase===
-The Freebase Reconciliation Service has been deprecated as of June 2015.  There are no guarantees of its future after that date according to Google.
+The Freebase Reconciliation Service has been deprecated in June 2015 and was shut down with the rest of Freebase later on.
 
 [[http://reconcile.freebaseapps.com/]]
 
@@ -125,6 +122,9 @@ The Kasabi reconciliation services provide reconciliation against any database p
 
 ===Talis Platform reconciliation services ===
 This project has been shut down. [[They suggest some alternatives|http://blog.kasabi.com/2012/07/30/so-long-and-thanks-for-all-the-data/]]
+
+===FundRef===
+[[The FundRef Reconciliation Service|http://labs.crossref.org/fundref-reconciliation-service]] was designed to help publishers (or anybody) more easily clean-up their funder data and map it to the FundRef Registry. It was built on  FundRef Metadata Search.
 
 ==Wish List==
 
