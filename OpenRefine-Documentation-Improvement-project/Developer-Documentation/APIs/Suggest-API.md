@@ -45,9 +45,10 @@ The Suggest API should return results as JSON (JSONP must also be supported). Th
 * `result` (required) array containing multiple results from the Suggest API consisting of at least an id and name.
 * `id` (required) the id of an entity being suggested by the Suggest API
 * `name` (required) a short string which labels or names the entity being suggested by the Suggest API
+* `description` (optional) a short description of the item, which will be displayed below the name
 * `n:type` (optiona) is a whole JSON object literal that describes the most notable type of the entity. It is rendered in addition to the entity's name to provide more disambiguation details.
 
-Here is an example of a minimal request and response using the Suggest API layered over [Wikidata](https://www.wikidata.org) with only the required fields in each case:
+Here is an example of a minimal request and response using the Suggest API layered over [Wikidata](https://www.wikidata.org):
 
 URL: https://tools.wmflabs.org/openrefine-wikidata/en/suggest/entity?prefix=A5
 JSON response:
@@ -57,14 +58,17 @@ JSON response:
   "result": [
     {
       "name": "A5",
+      "description": "road",
       "id": "Q429719"
     },
     {
       "name": "Apple A5",
+      "description": null,
       "id": "Q420764"
     },
     {
       "name": "A5 autoroute",
+      "description": "controlled-access highway from Paris's Francilienne to the A31 near Beauchemin",
       "id": "Q788832"
     },
     ...
