@@ -173,6 +173,10 @@ for example the string {{{HenryCTaylor}}} will be split as follow
 * {{{splitByCharType(value)[2]}}} will return CT
 * {{{splitByCharType(value)[3]}}} will return aylor
 
+Of course, you can also use it to separate letters and numbers.
+
+{{{splitByCharType("BE1A3E") = ['BE','1','A','3','E'}}} 
+
 ===partition(string s, string or regex frag, optional boolean omitFragment)===
 
 Returns an array of strings {{{[}}} {{{a}}}, {{{frag}}}, {{{b}}} {{{]}}} where {{{a}}} is the substring within {{{s}}} before the first occurrence of {{{frag}}} in {{{s}}}, and {{{b}}} is the substring after {{{frag}}} in {{{s}}}. For example, {{{partition("internationalization", "nation")}}} returns 3 strings: {{{inter}}}, {{{nation}}}, and {{{alization}}}. If {{{s}}} does not contain {{{frag}}}, it returns an array of {{{[}}} {{{s}}}, "", "" {{{]}}} (the first string is the original {{{s}}} and the second and third strings are empty).
