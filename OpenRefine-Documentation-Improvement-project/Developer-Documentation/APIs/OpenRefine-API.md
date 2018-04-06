@@ -141,3 +141,4 @@ Libraries using the [OpenRefine API](OpenRefine-API):
 * [javascript - nodejs](https://github.com/pm5/node-openrefine)
 * [R](https://cran.r-project.org/web/packages/rrefine/index.html)
 * [php](https://github.com/keboola/openrefine-php-client)
+* [java](https://github.com/dtap-gmbh/refine-java)
