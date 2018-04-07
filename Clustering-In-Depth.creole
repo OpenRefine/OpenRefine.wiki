@@ -38,7 +38,7 @@ There are several factors that play a role in this fingerprint:
 * because the string parts are sorted, the given order of tokens doesn't matter (so "Cruise, Tom" and "Tom Cruise" both end up with a fingerprint "cruise tom" and therefore end up in the same cluster)
 * normalizing extended western characters plays the role of reproducing data entry mistakes performed when entering extended characters with an ASCII-only keyboard. Note that this procedure can also lead to false positives, for example "gödel" and "godél" would both end up with "godel" as their fingerprint but they're likely to be different names, so this might work less effectively for datasets where extended characters play substantial differentiation role.
 
-== N-Gram Fingerprint ==
+=== N-Gram Fingerprint ===
 
 The [[n-gram|http://en.wikipedia.org/wiki/N-gram]] fingerprint method is similar to the fingerprint method described above but instead of using whitespace separated tokens, it uses n-grams, where the {{{n}}} (or the size in chars of the token) can be specified by the user.
 
