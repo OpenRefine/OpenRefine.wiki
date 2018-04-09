@@ -102,6 +102,8 @@ Pass some expression (GREL or otherwise) to the server where it will be executed
 ### Parameters:
 * **cellIndex**: _[column]_  
 The cell/column you wish to execute the expression on.
+* **rowIndices**: _[rows]_
+The rows to execute the expression on as JSON array. Example: "[0,1]"
 * **expression**: _[language]_:_[expression]_  
 The expression to execute. The language can either be grel, jython or clojure. Example: grel:value.toLowercase()
 * **project**: _[project_id]_  
