@@ -660,19 +660,19 @@ Or, do it all in one expression:
 Example: you want to remove from a text all stopwords contained in a file on your desktop. In this case, use Jython.
 
 {{{
-    with open(r"C:\Users\ettor\Desktop\stopwords.txt",'r') as f :
-        stopwords = [name.rstrip() for name in f]
+with open(r"C:\Users\YOURUSERNAME\Desktop\stopwords.txt",'r') as f :
+    stopwords = [name.rstrip().lower() for name in f]
 
-    return " ".join([x for x in value.split(' ') if x not in stopwords])
+return " ".join([x for x in value.split(' ') if x.lower() not in stopwords])
 }}}
 
 Obviously, you can use the same method to extract words from cells only if they match those contained in a file. Here is another example with a list of words contained in the first column of a CSV.
 
 {{{
-    import csv
-    with open(r"C:\Users\ettor\Desktop\list_of_words.csv",'r') as f:
-        reader = csv.reader(f)   
-        words_to_match = [col[0] for col in reader]
+import csv
+with open(r"C:\Users\ettor\Desktop\list_of_words.csv",'r') as f:
+    reader = csv.reader(f)   
+    words_to_match = [col[0] for col in reader]
 
-    return [x for x in value.split(' ') if x in words_to_match]
+return [x for x in value.split(' ') if x in words_to_match]
 }}}
