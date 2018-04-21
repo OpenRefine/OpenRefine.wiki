@@ -2,10 +2,16 @@
 
 
 With OpenRefine you can perform reconciliation against any web service supporting the [[Reconciliation Service API|Reconciliation Service Api]].
-Reconciliation against Wikidata is built in, but there are several other
-reconciliation services available as describe on this page. You can alternatively extend your data by [[calling web services|Extending-Data]].
+
+Reconciliation against [[Wikidata|https://www.wikidata.org]] is built in !
+
+You can alternatively extend your data by [[calling web services|Extending-Data]].
 
 ==General==
+
+===Wikidata===
+See our dedicated Wiki page:
+[[Reconciliation with Wikidata|https://github.com/OpenRefine/OpenRefine/wiki/Reconciliation]]
 
 ===Reconcile-csv===
 Reconcile-csv is a reconciliation service for OpenRefine running from a CSV file. It uses fuzzy matching to match entries in one dataset to entries in another dataset, helping to introduce unique IDs into the system - so they can be used to join your data painlessly.
