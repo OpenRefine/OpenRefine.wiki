@@ -29,10 +29,10 @@ The Suggest API should return results as JSON (JSONP must also be supported). Th
       {
         "id" : ... string, identifier of entity ...
         "name" : ... string, nameof entity ...
-        "n:type" : {
+        "notable" : [{
           "id" : ... string, identifier of type ...
           "name" : ... string, name of type ...
-        }
+        }, ...]
       },
       ... more results ...
     ],
@@ -46,7 +46,7 @@ The Suggest API should return results as JSON (JSONP must also be supported). Th
 * `id` (required) the id of an entity being suggested by the Suggest API
 * `name` (required) a short string which labels or names the entity being suggested by the Suggest API
 * `description` (optional) a short description of the item, which will be displayed below the name
-* `n:type` (optiona) is a whole JSON object literal that describes the most notable type of the entity. It is rendered in addition to the entity's name to provide more disambiguation details.
+* `notable` (optional) is a a list of JSON objects that describes the types of the entity. They are rendered in addition to the entity's name to provide more disambiguation details and stored in the reconciliation data of the cells. This list can also be supplied as a list of type identifiers (such as `["Q5"]` instead of `[{"id":"Q5","name":"human"}]`).
 
 Here is an example of a minimal request and response using the Suggest API layered over [Wikidata](https://www.wikidata.org):
 
