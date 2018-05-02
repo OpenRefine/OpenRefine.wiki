@@ -57,11 +57,9 @@ If you have downloaded the ".dmg" package and you start OpenRefine by double cli
 * "control-click" on the OpenRefine icon (opens the contextual menu)
 * click on "show package content" (a finder window opens)
 * open the "Contents" folder
-* double click on the "Info.plist" file (a Property List Editor app comes up)
-* expand the "java" section at the bottom
-* double click on the "VMOptions" content (the right end side)
-* change "${java.options}" with "-Xms256M -Xmx1024M"
-* save file
+* open the "Info.plist" file with any text editor (like Mac's default TextEdit)
+* simply change “-Xmx1024M” string into something else, eg “-Xmx2048M” or “-Xmx8G”.
+* save the file
 * start OpenRefine again
 
 ### Linux (or Mac)
