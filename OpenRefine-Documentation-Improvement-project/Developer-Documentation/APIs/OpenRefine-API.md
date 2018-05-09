@@ -137,7 +137,7 @@ The result array will hold up to ten results, depending on how many rows there a
 Libraries using the [OpenRefine API](OpenRefine-API):
 
 * [python](https://github.com/PaulMakepeace/refine-client-py/)
-** [fork with extended CLI](https://github.com/felixlohmeier/openrefine-client)
+* [python fork with extended CLI](https://github.com/felixlohmeier/openrefine-client)
 * An other [python](https://github.com/maxogden/refine-python) library
 * [ruby](https://github.com/maxogden/refine-ruby)
 * [javascript - nodejs](https://github.com/pm5/node-openrefine)
