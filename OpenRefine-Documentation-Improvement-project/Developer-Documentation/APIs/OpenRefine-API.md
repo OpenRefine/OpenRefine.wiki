@@ -31,6 +31,77 @@ If the project creation is successful, you will be redirected to a URL of the fo
 
 From the project parameter you can extract the project id for use in future API calls. The content of the response is the HTML for the OpenRefine interface for viewing the project.
 
+## Get project metadata:
+    
+> **Command:** _GET /command/core/get-models?_
+
+      'project' : project id
+
+Recovers the metadata for the specific project. This includes  columns, records, overlay models, scripting. In the columnModel a list of the columns is displayed, key index and name, and column groupings.
+    
+### Response:
+**On success:**
+```JSON
+{  
+   "columnModel":{  
+      "columns":[  
+         {  
+            "cellIndex":0,
+            "originalName":"email",
+            "name":"email"
+         },
+         {  
+            "cellIndex":1,
+            "originalName":"name",
+            "name":"name"
+         },
+         {  
+            "cellIndex":2,
+            "originalName":"state",
+            "name":"state"
+         },
+         {  
+            "cellIndex":3,
+            "originalName":"gender",
+            "name":"gender"
+         },
+         {  
+            "cellIndex":4,
+            "originalName":"purchase",
+            "name":"purchase"
+         }
+      ],
+      "keyCellIndex":0,
+      "keyColumnName":"email",
+      "columnGroups":[  
+
+      ]
+   },
+   "recordModel":{  
+      "hasRecords":false
+   },
+   "overlayModels":{  
+
+   },
+   "scripting":{  
+      "grel":{  
+         "name":"General Refine Expression Language (GREL)",
+         "defaultExpression":"value"
+      },
+      "jython":{  
+         "name":"Python / Jython",
+         "defaultExpression":"return value"
+      },
+      "clojure":{  
+         "name":"Clojure",
+         "defaultExpression":"value"
+      }
+   }
+}
+```
+
+
+
 ## Apply operations
 
 > **Command:** _POST /command/core/apply-operations?_
@@ -74,7 +145,7 @@ Returns JSON response
       
 Returns JSON response
 
-## Get all project metadata:
+## Get all projects metadata:
     
 > **Command:** _GET /command/core/get-all-project-metadata_
 
