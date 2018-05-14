@@ -1,6 +1,6 @@
 # FEATURES DESIRED (gathered from discussions)
 * Simultaneous Data Sharing with Jupyter and R lang [TECHNICAL DETAILS](DatasharingWithR)
-* R Lang used as an interactive expression language [TECHNICAL DETAILS](UsingExpressionLangR)
+* R Lang used as an interactive expression language [#1226](https://github.com/OpenRefine/OpenRefine/issues/1226) - [TECHNICAL DETAILS](UsingExpressionLangR)
 
 # BIKESHEDDING DISCUSSIONS
 
