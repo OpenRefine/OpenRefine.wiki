@@ -31,13 +31,13 @@ If the project creation is successful, you will be redirected to a URL of the fo
 
 From the project parameter you can extract the project id for use in future API calls. The content of the response is the HTML for the OpenRefine interface for viewing the project.
 
-## Get project metadata:
+## Get project models:
     
 > **Command:** _GET /command/core/get-models?_
 
       'project' : project id
 
-Recovers the metadata for the specific project. This includes  columns, records, overlay models, scripting. In the columnModel a list of the columns is displayed, key index and name, and column groupings.
+Recovers the models for the specific project. This includes  columns, records, overlay models, scripting. In the columnModel a list of the columns is displayed, key index and name, and column groupings.
     
 ### Response:
 **On success:**
