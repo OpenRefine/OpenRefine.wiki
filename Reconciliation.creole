@@ -169,5 +169,5 @@ When reconciling using this interface, items and properties will be displayed in
 
 == Additional Resources ==
 See also: 
-* Recon section in the [[Variables]] page. 
+* Recon section in the [[Variables|https://github.com/OpenRefine/OpenRefine/wiki/Variables#recon]] page. 
 * The different Data Sources available for [[Reconcilable-Data-Sources]]
