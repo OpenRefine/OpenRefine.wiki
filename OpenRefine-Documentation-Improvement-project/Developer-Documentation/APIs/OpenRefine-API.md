@@ -204,14 +204,27 @@ The result array will hold up to ten results, depending on how many rows there a
 }
 ```
 
-## Third-part software libraries 
+## Third-party software libraries 
 Libraries using the [OpenRefine API](OpenRefine-API):
 
-* [python](https://github.com/PaulMakepeace/refine-client-py/)
-* [python fork with extended CLI](https://github.com/felixlohmeier/openrefine-client)
-* An other [python](https://github.com/maxogden/refine-python) library
-* [ruby](https://github.com/maxogden/refine-ruby)
-* [javascript - nodejs](https://github.com/pm5/node-openrefine)
-* [R](https://cran.r-project.org/web/packages/rrefine/index.html)
-* [php](https://github.com/keboola/openrefine-php-client)
-* [java](https://github.com/dtap-gmbh/refine-java)
+### Python
+* [refine-client-py](https://github.com/PaulMakepeace/refine-client-py/)
+  * Or this fork of the above with an extended CLI [openrefine-client](https://github.com/felixlohmeier/openrefine-client)
+* [refine-python](https://github.com/maxogden/refine-python)
+
+### Ruby
+* [refine-ruby](https://github.com/distillytics/refine-ruby)
+  * The above is a maintained fork of [google-refine](https://github.com/maxogden/refine-ruby)
+* [google_refine](https://github.com/chengguangnan/google_refine)
+
+### NodeJS
+* [node-openrefine](https://github.com/pm5/node-openrefine)
+
+### R
+* [rrefine](https://cran.r-project.org/web/packages/rrefine/index.html)
+
+### PHP
+* [openrefine-php-client](https://github.com/keboola/openrefine-php-client)
+
+### Java
+* [refine-java](https://github.com/dtap-gmbh/refine-java)
