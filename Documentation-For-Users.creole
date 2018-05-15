@@ -62,6 +62,7 @@ Many **tutorials and worked examples** that illustrate project flow and the logi
 * [[Jython|Jython]]
 * [[General Refine Expression Language]] (GREL)
 ** [[Variables|Variables]]
+*** [[Reconciling Variables|https://github.com/OpenRefine/OpenRefine/wiki/Variables#recon]]
 ** [[Controls|GREL Controls]]
 ** [[Functions|GREL Functions]]
 *** [[Boolean functions|GREL Boolean Functions]]
