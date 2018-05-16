@@ -122,7 +122,7 @@ First, split the birthday dates in two columns, for month and day.
 
 Reconcile using the following parameters ({{{P569}}} can be found with the autocompletion first):
 
-{{https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_birthdates_recon.png|(the reconciliation parameters: P569@month and P569@day)}}
+{{https://i.imgur.com/pK0zlds.png|(the reconciliation parameters: P569@month and P569@day)}}
 
 ==Reconciling via unique identifiers==
 
