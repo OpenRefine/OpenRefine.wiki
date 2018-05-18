@@ -43,10 +43,14 @@ $('#new-html-element-id').html($.i18n._('dictionaryname')["newkey"]);
 
 The language dictionaries are stored in the `langs` subdirectory for the module e.g.
 
-* https://github.com/OpenRefine/OpenRefine/tree/master/main/webapp/modules/langs/ for the main interface
-* https://github.com/OpenRefine/OpenRefine/tree/extensions/gdata/module/langs/ for google spreadsheet connection
+* https://github.com/OpenRefine/OpenRefine/tree/master/main/webapp/modules/core/langs for the main interface
+* https://github.com/OpenRefine/OpenRefine/tree/master/extensions/gdata/module/langs for google spreadsheet connection
+* https://github.com/OpenRefine/OpenRefine/tree/master/extensions/database/module/langs for database via JDBC
+* https://github.com/OpenRefine/OpenRefine/tree/master/extensions/wikidata/module/langs for Wikidata
 
-To add support for a new language, copy `translation-en.json` to `translation-<locale>.json` and have your translator translate all the value strings (ie right hand side). This is best done [with Weblate](https://hosted.weblate.org/engage/openrefine/?utm_source=widget).
+To add support for a new language, copy `translation-en.json` to `translation-<locale>.json` and have your translator translate all the value strings (ie right hand side). This is best done [with Weblate](https://hosted.weblate.org/engage/openrefine/?utm_source=widget) for the main interface.
+
+Currently you need to copy/edit by yourself 3 language files for google spreadsheet connection, database via JDBC and Wikidata.
 
 By default, the system tries to load the language file corresponding to the currently in-use browser language. To override this setting a new menu item ("Language Settings") has been added at the index page.
 To support a new language file, the developer should add a corresponding entry to the dropdown menu in this file: `/OpenRefine/main/webapp/modules/core/scripts/index/lang-settings-ui.html`. The entry should look like:
