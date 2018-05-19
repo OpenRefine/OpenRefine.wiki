@@ -51,6 +51,7 @@ The language dictionaries are stored in the `langs` subdirectory for the module 
 To add support for a new language, copy `translation-en.json` to `translation-<locale>.json` and have your translator translate all the value strings (ie right hand side). This is best done [with Weblate](https://hosted.weblate.org/engage/openrefine/?utm_source=widget) for the main interface.
 
 Currently you need to copy/edit by yourself 3 language files for google spreadsheet connection, database via JDBC and Wikidata.
+The new extension for Wikidata contains lots of concept with which you may not be familiar. The Wikidata may not have reconciliation service for your language. I recommend to check the glossary(https://www.wikidata.org/wiki/Wikidata:Glossary) to be consisitent.
 
 By default, the system tries to load the language file corresponding to the currently in-use browser language. To override this setting a new menu item ("Language Settings") has been added at the index page.
 To support a new language file, the developer should add a corresponding entry to the dropdown menu in this file: `/OpenRefine/main/webapp/modules/core/scripts/index/lang-settings-ui.html`. The entry should look like:
