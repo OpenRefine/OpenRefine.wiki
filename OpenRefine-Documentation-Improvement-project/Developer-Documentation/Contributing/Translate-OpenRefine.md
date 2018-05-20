@@ -50,12 +50,12 @@ The language dictionaries are stored in the `langs` subdirectory for the module 
 
 To add support for a new language, copy `translation-en.json` to `translation-<locale>.json` and have your translator translate all the value strings (ie right hand side).
 
-*** main interface
+#### main interface
  The translation is best done [with Weblate](https://hosted.weblate.org/engage/openrefine/?utm_source=widget). Files are periodically merged by the developper team.
  Run the latest (hopefully cloned form github) version and check whether translated words fit to the layout. Not all items can be translated word by word, especially into non-Ìndo-European languages.
  Several parts of the interface will remain in English even when you have checked all items. That's because they are integrated menus of extensions, not in the main interface. Don't worry.
 
-*** extensions
+#### extensions
  Currently you need to copy/edit by yourself the other 3 language files for google spreadsheet connection, database via JDBC and Wikidata.
 The new extension for Wikidata contains lots of concept with which you may not be familiar. The Wikidata may not have reconciliation service for your language. I recommend to check the glossary(https://www.wikidata.org/wiki/Wikidata:Glossary) to be consisitent.
 
