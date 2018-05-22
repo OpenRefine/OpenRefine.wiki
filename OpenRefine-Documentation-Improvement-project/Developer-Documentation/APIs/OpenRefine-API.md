@@ -107,8 +107,11 @@ Recovers the models for the specific project. This includes  columns, records, o
 > **Command:** _POST /command/core/apply-operations?_
 
 In the parameter
+
       'project' : project id
+
 In the form data
+
       'operations' : Valid JSON **Array** of OpenRefine operations
 
 Example of a Valid JSON **Array**
@@ -128,9 +131,8 @@ Example of a Valid JSON **Array**
       "onError":"set-to-blank"
    },
    {  
-      "op":"core/col 
-umn-addition",
-      "description":"Create column testing at index 15 based on column Zip Code 2 using expression grel:value.toString()[0,5]",
+      "op":"core/column-addition",
+      "description":"Create column testing at index 15 based on column Zip Code 2 using expression grel:value.toString()0,5]",
       "engineConfig":{  
          "mode":"row-based",
          "facets":[]
