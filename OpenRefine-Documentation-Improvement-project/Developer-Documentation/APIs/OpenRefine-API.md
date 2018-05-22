@@ -106,12 +106,12 @@ Recovers the models for the specific project. This includes  columns, records, o
 
 > **Command:** _POST /command/core/apply-operations?_
 
-### In an HTTP parameter
+In the parameter
       'project' : project id
-### In the HTTP form data
+In the form data
       'operations' : Valid JSON **Array** of OpenRefine operations
 
-Example of a Valid JSON Array
+Example of a Valid JSON **Array**
 ```JSON
 '[  
    {  
