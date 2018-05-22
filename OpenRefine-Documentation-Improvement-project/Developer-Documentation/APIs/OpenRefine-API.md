@@ -106,8 +106,43 @@ Recovers the models for the specific project. This includes  columns, records, o
 
 > **Command:** _POST /command/core/apply-operations?_
 
+### In an HTTP parameter
       'project' : project id
-      'operations' : valid json array of OpenRefine operations
+### In the HTTP form data
+      'operations' : Valid JSON **Array** of OpenRefine operations
+
+Example of a Valid JSON Array
+```JSON
+'[  
+   {  
+      "op":"core/column-addition",
+      "description":"Create column zip type at index 15 based on column Zip Code 2 using expression grel:value.type()",
+      "engineConfig":{  
+         "mode":"row-based",
+         "facets":[]
+      },
+      "newColumnName":"zip type",
+      "columnInsertIndex":15,
+      "baseColumnName":"Zip Code 2",
+      "expression":"grel:value.type()",
+      "onError":"set-to-blank"
+   },
+   {  
+      "op":"core/col 
+umn-addition",
+      "description":"Create column testing at index 15 based on column Zip Code 2 using expression grel:value.toString()[0,5]",
+      "engineConfig":{  
+         "mode":"row-based",
+         "facets":[]
+      },
+      "newColumnName":"testing",
+      "columnInsertIndex":15,
+      "baseColumnName":"Zip Code 2",
+      "expression":"grel:value.toString()[0,5]",
+      "onError":"set-to-blank"
+   }
+]
+```
 
 On success returns JSON response
 `{ "code" : "ok" }`
