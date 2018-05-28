@@ -1,4 +1,7 @@
 //Announcements of the latest features//
+==May 2018 ==
+* OpenRefine 3.0 Beta is released
+
 ==Nov 2017 ==
 * OpenRefine 2.8 is released
 * [[Google Inc. News Lab|https://newslab.withgoogle.com/]] made a generous $100,000 grant to OpenRefine Foundation to begin working on features important to News Organizations that use OpenRefine.
