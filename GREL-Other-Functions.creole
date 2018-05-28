@@ -10,6 +10,11 @@ Returns the type of {{{o}}},  such as {{{undefined}}}, {{{string}}}, {{{number}}
 
 Returns a boolean indicating whether {{{o}}} has a field called {{{name}}}. For example,  {{{cell.hasField("value")}}} always returns {{{true}}}, as every cell has a {{{value}}} field.
 
+===OpenRefine 3.0 onwards: coalesce(o1, o2, o3, ...)===
+Returns the first non-null from a series of values (the list of {{{objects}}} o1, o2, o3 ...) . Example of use is:
+{{{coalesce(value,"")}}}
+This would return an empty string "" if the value was null, but otherwise return the value. 
+
 ===jsonize(value)===
 
 Quotes a value as a JSON literal value.
