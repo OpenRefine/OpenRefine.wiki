@@ -26,12 +26,24 @@ When requesting a web page, or other file, over HTTP(S) the server that responds
 
 If an HTTP error code is returned to OpenRefine, and you have indicated to 'store errors' (as noted above), the HTTP status code and message will be stored in the relevant cells.
 
+From OpenRefine 3.0 onwards it is possible to set the following [[HTTP request headers|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers]]:
+** [[User-Agent|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent]]
+** [[Accept|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept]]
+** [[Authorization|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization]]
+
+To set these, click the 'Show' link next to "HTTP headers to be used when fetching URLs"in the dialogue.
+
 === "HTTP error 403 : Forbidden" ===
-This error can be simply down to you not having access to the URL you are trying to use to retrieve data. However, if you see this error when you try to access a site using the OpenRefine "Add column by fetching URLs" function, but when you try to access the same URL directly in your browser it works without a problem, it is possible that the remote site is blocking OpenRefine because it doesn't recognise it as a valid piece of software/browser. There is no way to solve this problem from OpenRefine, as the remote website is specifically blocking access. Contacting the owner of the site you are trying to access may be the only option to get OpenRefine working with the website in this instance. 
+This error can be simply down to you not having access to the URL you are trying to use to retrieve data. However, if you see this error when you try to access a site using the OpenRefine "Add column by fetching URLs" function, but when you try to access the same URL directly in your browser it works without a problem, it is possible that the remote site is blocking OpenRefine because it doesn't recognise it as a valid piece of software/browser. 
+
+Changing the [[User-Agent|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent]] request header (click the 'Show' link next to "HTTP headers to be used when fetching URLs"in the dialogue and edit the header to an appropriate value) may help in these situations.
+
+However, the User-Agent request header is only one of many ways of limiting access to a resource, so changing this may have no effect.
+
+If you believe you should have access to a site, but are receiving a 403: Forbidden error message, contacting the owner of the site you are trying to access is probably the best course of action.
 
 === "HTTP error 404 : Not Found" ===
 This indicates that you have made a request for a URL that the remote server does not recognise (i.e. doesn't exist).
 
 === "HTTP error 500 : Internal Server Error" ===
 This indicates that there has been an error on the remote server while trying to fulfil your request.
-
