@@ -31,6 +31,10 @@ Next, enter the information in the "Fetch URLs" dialog as follows:
 Note the following:
 * Many systems prevent you from making too many requests per second.  To avoid this problem, set the throttle delay, which tells OpenRefine to wait the specified number of milliseconds between URL requests. 
 * Before pressing OK, copy/paste a URL or two from the right column in the dialog and test them in another browser tab to make sure they work.
+* In some situations you may need to set [[HTTP request headers|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers]]. To set these, click the 'Show' link next to "HTTP headers to be used when fetching URLs"in the dialogue. From OpenRefine 3.0 onwards you can set the following request headers:
+** [[User-Agent|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent]]
+** [[Accept|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Accept]]
+** [[Authorization|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/Authorization]]
 
 When it's done, it will look something like this:
 
