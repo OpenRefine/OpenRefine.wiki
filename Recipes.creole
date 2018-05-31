@@ -329,8 +329,8 @@ You'd need to use the 'cells' variable:
   cells["col1"].value + ", " + cells["col2"].value
 }}}
 
-If any of cells in the columns are blank, the merge will fail for that row. To fix, create a facet of blank cells with "Text Facet" ⇒ "Customized Facets" ⇒ "Facet by Blank". Then use "Edit Cells" ⇒ "Transform ..." and enter a string with a space: {{{' '}}}. 
-
+In OpenRefine 3.0 and later this will work even where some cells contain a {{{null}} value.
+For OpenRefine 2.8 and earlier, this will fail for any rows which contain any cell with a {{{null}} value. To fix, create a facet of blank cells with "Text Facet" ⇒ "Customized Facets" ⇒ "Facet by Blank". Then use "Edit Cells" ⇒ "Transform ..." and enter a string with a space: {{{' '}}}. 
 
 === Merging all or more than two columns in a project ===
 
@@ -340,31 +340,26 @@ To merge all values across a row, you can use 'row.columnNames' (which retrieves
   forEach(row.columnNames,cn,cells[cn].value).join("|")
 }}}
 
-If there are 'null' cells in the row, the row will still merge, but where the cells were null you will get the phrase "Cannot retrieve field from null|"
-If there are empty strings ("") in any cell in the row, these will be merged as empty strings.
+In OpenRefine 2.8 and before if there are 'null' cells in the row, the row will still merge, but where the cells were null you will get the phrase "Cannot retrieve field from null|". In OpenRefine 3.0 and later any null cells will return {{{null}}} which will translate to an empty string when the {{{join()}}} command is used.
 
-To make null cells and cells with empty strings behave in the same way you can enhance the GREL given above with a check for null cells:
-
-{{{
-  forEach(row.columnNames,cn,if(isNull(cells[cn]),"",cells[cn].value))
-}}}
+If there are empty strings ("") in any cell in the row, these will be merged as empty strings - in OpenRefine 3.0 and later this means that cells containing {{{null}}} and cells containing empty strings will both result in empty strings when merging columns using this technique.
 
 Obviously, you can use {{{filter()}}}, {{{[]}}} or {{{slice()}}} to select which column to merge. 
 Example : merge all columns except the column ID : 
 
 {{{
-forEach(filter(row.columnNames, v, v!="ID"),cn,if(isNull(cells[cn]),"",cells[cn].value)).join("|")
+forEach(filter(row.columnNames, v, v!="ID"),cn,cells[cn].value).join("|")
 }}}
 
 Or : merge all columns except the first one : 
 
 {{{
-forEach(row.columnNames.slice(1),cn,if(isNull(cells[cn]),"",cells[cn].value)).join("|")
+forEach(row.columnNames.slice(1),cn,cells[cn].value).join("|")
 }}}
 
 Another example using {{{.match()}}} (Thanks to Stephens Owen for the "lenght()>0" trick)
 {{{
-forEach(filter(row.columnNames, v, v.match(/(colname1|colname2|colname3|colname4|colname5)/).length()>0),cn,if(isNull(cells[cn]),"",cells[cn].value)).join("|")
+forEach(filter(row.columnNames, v, v.match(/(colname1|colname2|colname3|colname4|colname5)/).length()>0),cn,cells[cn].value).join("|")
 }}}
 === Facet for rows with a certain number of blank cells ===
 
