@@ -24,7 +24,7 @@ In OpenRefine 3.0 upwards we've introduced some more options for handling the di
 These improvements include:
 * ability to view where there are null values in your project by using the menu All->View->Show/Hide null values in cells
 * option to "facet by null" as well as "facet by blank" (the latter was previously the only option and tests for both null and empty strings) (in the "Customised Facets" drop down menu)
-    option to convert cells "to null" or "to empty string" (in the "Common Transforms drop down menu)
+* option to convert cells "to null" or "to empty string" (in the "Common Transforms drop down menu)
 
 =Testing String Characteristics=
 
