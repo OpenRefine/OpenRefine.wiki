@@ -8,6 +8,23 @@ See also: [[All GREL Functions | GREL functions]].
 
 Returns the length of {{{s}}} as a number.
 
+===toString(value)===
+The {{{toString}}} function will work on any value type (String, Number, Date, Boolean, error, null) and gives a String version of that value.  You can convert between types within some limits (e.g. you can't turn the string "asdfsd" into a Date or a Number, because OpenRefine has no way of knowing how to make a Date or Number from a random collection of letters).
+
+NOTE: The deliberate decision in OpenRefine is that using **toString on null results in the string "null"**
+
+When you see an empty cell in an OpenRefine project there are broadly three possibilities:
+
+# the cell contains the null value
+# the cell contains a string value of zero length
+# the cell contains a string value that only contains whitespace
+
+In OpenRefine 3.0 upwards we've introduced some more options for handling the difference between null and zero length strings, although there are probably more improvements to be made, and we probably can't get it right for everyone at the same time.
+
+These improvements include:
+* ability to view where there are null values in your project by using the menu All->View->Show/Hide null values in cells
+* option to "facet by null" as well as "facet by blank" (the latter was previously the only option and tests for both null and empty strings) (in the "Customised Facets" drop down menu)
+    option to convert cells "to null" or "to empty string" (in the "Common Transforms drop down menu)
 
 =Testing String Characteristics=
 
