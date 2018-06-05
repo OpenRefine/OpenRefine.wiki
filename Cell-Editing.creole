@@ -1,5 +1,22 @@
 //Editing cells.//
 
+==What is a Cell ?==
+Each cell in an OpenRefine project contains a value of a specific 'type'. The types supported are:
+
+* String
+* Number
+* Date
+* Boolean
+* error
+* null
+
+The first four are Data Types. The Data Type will determine what you can do with the value. For example, if you want to sum two values by adding them together, they must both be of **Number** type.
+
+**error** is when the cell is storing an error generated during a transformation in OpenRefine.
+
+**null** is a special value which basically means 'this cell has no value' (see https://techterms.com/definition/null for a slightly fuller definition).
+
+Further details of our Data Model are in a section on this wiki page: [[Server-Side-Architecture#data-model]]
 ==Editing One Cell at A Time==
 
 To edit a cell, hover your mouse over that cell. You should see a tiny blue button labeled "edit". Click it to edit the cell. That pops up a window with a bigger text field for you to edit.
