@@ -9,7 +9,7 @@ The client-side part of OpenRefine is implemented in HTML, CSS and Javascript an
 
 The functional extensibility of OpenRefine is provided by the [SIMILE Butterfly](http://code.google.com/p/simile-butterfly/) modular web application framework.
 
-Several projects provide the functionality to read and write custom format files (POI, opencsv, jRDF, marc4j).
+Several projects provide the functionality to read and write custom format files (POI, opencsv, JENA, marc4j).
 
 String clustering is provided by the [SIMILE Vicino](http://code.google.com/p/simile-vicino/) project.
 
