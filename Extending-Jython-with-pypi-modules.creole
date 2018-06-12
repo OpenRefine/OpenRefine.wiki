@@ -45,7 +45,7 @@ ap = AddressParser()
 return ap.parse_address(value)
 }}}
 
-* How to replace diacritic characters
+=== How to replace diacritic characters ===
 {{{
 import sys
 sys.path.append(r'E:\jython2.7.1rc1\Lib\site-packages')
