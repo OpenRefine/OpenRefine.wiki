@@ -10,7 +10,7 @@ This page list tutorials and resources developed outside the OpenRefine wiki. It
 + [Using Open Refine to Update, Clean up, and Link Your Metadata to the Wider World](http://www.youtube.com/watch?v=E-NbMR3_MRw&feature=share) - Video
 + [How to Extract Data from Tables in PDFs with Tabula and OpenRefine](http://computers.tutsplus.com/tutorials/how-to-extract-data-from-tables-in-pdfs-with-tabula-and-openrefine--cms-20843)
 + [Analyzing Usage Logs with OpenRefine](http://acrl.ala.org/techconnect/?p=4253) for librarians using LCSH and RDF extension
-+ [Prepare SQL query in OpenRefine part1] (http://googlerefine.blogspot.ca/2014/04/prepare-sql-query-using-openrefine.html) - \[part 2\]](http://googlerefine.blogspot.ca/2014/04/prepare-sql-update-query-in-openrefine.html)
++ Prepare SQL query in OpenRefine [part1](http://googlerefine.blogspot.ca/2014/04/prepare-sql-query-using-openrefine.html) - [part 2](http://googlerefine.blogspot.ca/2014/04/prepare-sql-update-query-in-openrefine.html)
 + [CLEAN UP: DATES AND OPENREFINE](http://icantiemyownshoes.wordpress.com/2014/04/24/clean-up-dates-and-openrefine/)
 + [OPENREFINE AND MESSY LEGACY ACCESS POINTS IN AN ARCHIVISTS’ TOOLKIT DATABASE](http://icantiemyownshoes.wordpress.com/2014/04/15/openrefine-and-messy-legacy-access-points-in-an-archivists-toolkit-database/)
 + [OpenRefine Cheat Sheets](http://t.co/pu7iz4xRHg)
