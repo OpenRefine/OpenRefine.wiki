@@ -143,6 +143,19 @@ If you need to fill out a number with for example leading zeroes up to four char
 
 This provides a string of zeroes from which we ask for the first 4-length(value) characters using the string slicing action of [start, offset]. 
 
+=== Finding Proper Names or People Names in a String ===
+
+To find Proper Names using the full Latin Character set you can use a {{{find()}}} with
+some regex.
+
+(the {{{join()}}} at the end is needed to pluck out the strings since {{{find()}}} outputs an array)
+
+{{{
+value.find(/([A-Z]([a-z]|[\u00C0-\u00FF])+)\s([A-Z]([a-z]|[\u00C0-\u00FF])+)/).join(" | ")
+}}}
+
+{{https://user-images.githubusercontent.com/986438/42653199-5d439e12-85da-11e8-9f37-e17c2217653f.PNG|stufff}}
+
 ===Separate letters and digits e.g. Aug13 -> Aug 13===
 
 {{{
