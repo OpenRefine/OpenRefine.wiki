@@ -5,6 +5,10 @@ This page collects OpenRefine recipes, small workflows and code fragments that s
 
 = 1. Numbers =
 
+=== Parse and format Phone Numbers ===
+
+[[Jython#tutorial---working-with-phone-numbers-using-java-libraries-inside-python]]
+
 === Convert to Decimal Latitude or Longitude ===
 For a string holding longitude/latitude information in the format XX degrees, XX minutes, XX.XX seconds the following can be used.
 
@@ -270,10 +274,6 @@ Note the few entities are not part of HTML and are part of XML, so if you want t
 which will take care of them both.
 
 Note that sometimes a string can get escaped several times: "AT&amp;amp;amp;amp;amp;T" (yes, trust us, we've seen that in presumably good data sets). When you do a transform on such cells, make sure you check the "Re-transform until no change" checkbox. This causes the expression to get run on each cell's content until the output is the same as the input (or up to 10 times).
-
-=== Parse and format Phone Numbers ===
-
-[[Jython#tutorial---working-with-phone-numbers-using-java-libraries-inside-python]]
 
 === Remove/extract words contained in a file ===
 
