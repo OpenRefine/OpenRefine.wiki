@@ -1,4 +1,9 @@
 //This page is also available in [[Japanese|http://qiita.com/yayamamo/items/eade3e5788e6f359bce7]].//
+----
+
+**NOTE:**  OpenRefine Reconciliation does **NOT** work against a **SPARQL endpoint** at this time (https://github.com/OpenRefine/OpenRefine/issues/1212), but instead only a [[Reconciliation Service API|Reconciliation Service Api]].
+
+----
 
 Reconciliation is a semi-automated process of matching text names to database IDs (keys). This is semi-automated because in some cases, machine alone is not sufficient and human judgement is essential. For example, given "Ocean's Eleven" as the name of a film, should it be matched to
 
@@ -8,9 +13,6 @@ Reconciliation is a semi-automated process of matching text names to database ID
 While we talk about "databases" here, perhaps a more accurate term would be "name registries". And conceptually, "reconciliation" isn't a new concept. In some fields, it's being done all the time. For example, when the police gets a name of a suspect, they run the name through their databases of known felons. More details about the suspect (e.g., race, height, last known address) would help the police narrow down the suspect among several database matches.
 
 You can use OpenRefine to perform reconciliation of names in your data against any database that exposes a web service following this [[Reconciliation Service API|Reconciliation Service Api]] specification. One such database is [[Wikidata|https://www.wikidata.org/]], and in this document we will use it as our example service.
-
-**NOTE:**  OpenRefine Reconciliation does **NOT** work against a **SPARQL endpoint** at this time (https://github.com/OpenRefine/OpenRefine/issues/1212), but instead only a [[Reconciliation Service API|Reconciliation Service Api]].
-
 
 ==Basics==
 
