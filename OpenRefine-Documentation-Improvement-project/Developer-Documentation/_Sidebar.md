@@ -8,9 +8,9 @@
     * [Faceted Browsing Architecture](Faceted-Browsing-Architecture)
 * APIs
     * [OpenRefine API](OpenRefine-API)
-    * [Data Extension API](Data-Extension-API)
     * [Reconciliation API](Reconciliation-Service-API)
     * [Suggest API](Suggest-API)
+    * [Data Extension API](Data-Extension-API)
 * [Contributing](https://github.com/OpenRefine/OpenRefine/blob/master/CONTRIBUTING.md)
     * [Development Roadmap](Roadmap)
     * [How to build, test and run OpenRefine from the source code](Building-OpenRefine-From-Source)
