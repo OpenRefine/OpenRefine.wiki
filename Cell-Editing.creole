@@ -48,7 +48,10 @@ If you click "edit" on the choice "Andy R. Anderson" in the facet and enter "And
 
 ==Editing by Transforming==
 
-The most common way to edit cells in a column in OpenRefine is by invoking the Transform command on that column: from the column's drop-down menu, pick {{{Edit cells > Transform ...}}}. In OpenRefine 2.8 onwards there is also the option to apply transformations to cells across multiple columns at one time by picking {{{All > Transform}}} (the 'All' drop down menu is at the head of the first column in any OpenRefine project).
+The most common way to edit cells in a column in OpenRefine is by invoking the Transform command on that column: from the column's drop-down menu, pick {{{Edit cells > Transform ...}}}.
+
+===Transform Cells across many columns at once===
+In OpenRefine 2.8 onwards there is also the option to apply transformations to cells across multiple columns at one time by picking {{{All > Transform}}} (the 'All' drop down menu is at the head of the first column in any OpenRefine project).  If you are using {{{All > Transform}}} when you click "OK" you will be prompted to select the columns you want to include in the transformation before the transformation is applied.
 
 In the Transform dialog box, you enter an expression that gets evaluated on each row to compute the new cell value for that row.
 
@@ -90,8 +93,6 @@ When you click OK, the data set will become
 |=name|=age|
 |Smith, John|28|
 |Doe, Jane|33|
-
-If you are using {{{All > Transform}}} when you click "OK" you will be prompted to select the columns you want to include in the transformation before the transformation is applied.
 
 For more information on expressions, see [[Understanding Expressions|Understanding Expressions]].
 
