@@ -55,11 +55,15 @@ In OpenRefine 2.8 onwards there is also the option to apply transformations to c
 
 In the Transform dialog box, you enter an expression that gets evaluated on each row to compute the new cell value for that row.
 
+===Transform Cells in one column===
+
+Let's start with a simple example grid of data:
+
 |=key|=maximum|
 |1|13|
 |2|34|
 
-To add or increment by 1 on the **maximum** column, enter the GREL expression
+From the **maximum** column's drop-down menu, pick {{{Edit cells > Transform ...}}}. To add or increment by 1, enter the GREL expression
 
 {{{
   value + 1
