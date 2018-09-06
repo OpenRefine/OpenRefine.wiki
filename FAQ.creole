@@ -65,10 +65,14 @@ You can also edit the {{{refine.ini}}} file to permanently set the IP Address an
 
 ==== I am having trouble connecting to OpenRefine with my browser ====
 
-You might need to double check your Chrome or Firefox proxy settings.
+* You might need to double check your Chrome or Firefox proxy settings.
 In Firefox options->advanced->network->connection->settings and switch from "use system proxy settings" to "auto-detect proxy settings for this network".
 
-If you get a message "Network Error (tcp_error)" in your browser, you might also try to uncheck "automatically detect settings" and also add an exception to your firewall rules to allow 127.0.0.1 (or whatever IP address you decide to run OpenRefine with)
+* If you get a message "Network Error (tcp_error)" in your browser, you might also try to uncheck "automatically detect settings" and also add an exception to your firewall rules to allow 127.0.0.1 (or whatever IP address you decide to run OpenRefine with)
+
+* On Windows, sometimes OpenRefine will look like it's starting up, but won't connect as 127.0.0.1  So, you might try configuring OpenRefine to use a different IP address and Port to run on.
+
+* On Windows, you might be missing the Loopback Adapter for some reason - see https://github.com/datacarpentry/OpenRefine-ecology-lesson/issues/29
 
 ==== What syntax of regular expression (regex) does OpenRefine support? ====
 
