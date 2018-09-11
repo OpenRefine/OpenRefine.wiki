@@ -1,7 +1,7 @@
 //This page is also available in [[Japanese|http://qiita.com/yayamamo/items/eade3e5788e6f359bce7]].//
 ----
 
-**NOTE:**  OpenRefine Reconciliation does **NOT** work against a **SPARQL endpoint** at this time (https://github.com/OpenRefine/OpenRefine/issues/1212), but instead only a [[Reconciliation Service API|Reconciliation Service Api]].
+**NOTE:**  OpenRefine Reconciliation does **NOT** work against a **SPARQL endpoint** at [[this time| https://github.com/OpenRefine/OpenRefine/issues/1212]], but instead only a [[Reconciliation Service API|Reconciliation Service Api]].
 
 ----
 
