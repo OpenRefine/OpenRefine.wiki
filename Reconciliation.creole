@@ -103,7 +103,10 @@ The endpoint currently supports two property combinators: {{{/}}}, to concatenat
 
 They fetch the [[country (P17)|https://www.wikidata.org/wiki/Property:P17]] of an item or that of its [[parent organization (P749)|https://www.wikidata.org/wiki/Property:P17]].
 
+=== Labels, Descriptions, Aliases ===
 Terms can be accessed as follows:
+
+(L for label , D for description, A for aliases)
 * {{{Len}}} for English label
 * {{{Dfi}}} for Finnish description
 * {{{Apt}}} for Portuguese aliases
