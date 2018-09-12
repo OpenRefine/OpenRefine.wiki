@@ -26,11 +26,11 @@ Love it so much?
 * [[Exporting|Exporters]]
 * [[History|History]] (undo/redo)
 
-**Reconciliation:** You can use the "reconciliation" support in Refine to link text names in your data to database identifiers (also known as database keys, IDs). By connecting your data with other databases, you get more value out of your data.
+**Reconciliation:** You can use the "reconciliation" support in Refine to link text names in your data to database identifiers (also known as database keys, IDs). By reconciling your data, you can extend your data further by fetching additional information or properties.
 
-* [[Reconciliation]]
+* [[Reconciliation - And fetching additional data with Wikidata|Reconciliation]]
 * [[Data sources|Reconcilable Data Sources]]
-* [[Extending Data - Calling Web Services|Extending Data]]
+* [[Using Web Services to extend data|Extending Data]]
 
 **Extensions:** Add even more features to Refine by installing extensions.
 
@@ -53,6 +53,7 @@ and there are full recipes:
 * [[Extending Jython with pypi modules|Extending-Jython-with-pypi-modules]]
 
 Many **tutorials and worked examples** that illustrate project flow and the logic of using OpenRefine are collected under [[External Resources]]
+
 =Reference=
 
 [[Glossary of Terms]]
