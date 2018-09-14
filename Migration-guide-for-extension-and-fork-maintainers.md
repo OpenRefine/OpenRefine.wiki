@@ -4,6 +4,10 @@ This document describes the migrations in the order they are committed to the ma
 
 **TODO** add the relevant commit ids (once they are merged in master)
 
+**Table of contents:**
+* [Migrating from Ant to Maven](#migrating-from-ant-to-maven)
+* [Migrating from org.json to Jackson](#migrating-from-orgjson-to-jackson)
+
 ## Migrating from Ant to Maven
 
 ### Why are we doing this change?
@@ -63,7 +67,7 @@ The org.json (or json-java) library has multiple drawbacks.
 ### How to migrate an extension or fork
 
 You will need to use the Jackson library to serialize the classes that implement interfaces or extend classes exposed by OpenRefine. Your compiler should help you go through the following steps:
-* The interface `Jsonizable` was deleted. Any class that used to implement this now needs to be serializable by Jackson, producing the same format as the previous serialization code. This applies to any operation, facet, overlay model or GREL function. If you are new to Jackson, have a look at [this tutorial](https://www.baeldung.com/jackson) to learn how to annotate your class for serialization. Once this is done, you can remove the `void write(JSONWriter writer, Properties options` method from your class. Note that it is important that you do this migration for all classes implementing the `Jsonizable` interface that are exposed to OpenRefine's core.
+* The interface `Jsonizable` was deleted. Any class that used to implement this now needs to be serializable by Jackson, producing the same format as the previous serialization code. This applies to any operation, facet, overlay model or GREL function. If you are new to Jackson, have a look at [this tutorial](https://www.baeldung.com/jackson) to learn how to annotate your class for serialization. Once this is done, you can remove the `void write(JSONWriter writer, Properties options)` method from your class. Note that it is important that you do this migration for all classes implementing the `Jsonizable` interface that are exposed to OpenRefine's core.
 * If you provide new engine-dependent operations, you will need to adapt their constructors so that they take as parameter an `EngineConfig` instance instead of its representation in JSON as before. Just have a look at other operations to see how this is done.
 
 We encourage you to migrate out of org.json completely, but this is only required for the classes that interact with OpenRefine's core. For instance, it should be relatively simple to migrate to Jackson for deserialization of an overlay model if you already have done the migration for serialization.
