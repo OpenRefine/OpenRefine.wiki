@@ -58,7 +58,8 @@ To add support for a new language, copy `translation-en.json` to `translation-<l
  Several parts of the interface will remain in English even when you have checked all items. That's because they are integrated menus of extensions, not in the main interface. Don't worry.
 
 #### extensions
- Currently you need to copy/edit by yourself the other 3 language files for google spreadsheet connection, database via JDBC and Wikidata.
+
+Extensions can be translated via Weblate just like the core software.
 
 The new extension for Wikidata contains lots of domain-specific concepts, with which you may not be familiar. The Wikidata may not have reconciliation service for your language. I recommend to check the glossary(https://www.wikidata.org/wiki/Wikidata:Glossary) to be consisitent.
 
