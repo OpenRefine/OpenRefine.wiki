@@ -1,6 +1,7 @@
+**Note:** Freebase has been discontinued and the Freebase extension is no longer maintained. This page is kept for historical interest.
 
 == Overview ==
-In OpenRefine, the **Schema Alignment Skeleton** (a template for loading triples) specifies how your grid-shaped data of rows and columns will be transformed into graph-shaped triples in Freebase's schemas.  For more info on triples and the Freebase Triple Loader, see [[Intro to Triple Loader|http://wiki.freebase.com/wiki/T1:Intro_to_Triple_Loader]]
+In the Freebase extension, the **Schema Alignment Skeleton** (a template for loading triples) specifies how your grid-shaped data of rows and columns will be transformed into graph-shaped triples in Freebase's schemas.  For more info on triples and the Freebase Triple Loader, see [[Intro to Triple Loader|http://wiki.freebase.com/wiki/T1:Intro_to_Triple_Loader]]
 
 (The **Schema Alignment Skeleton** still has some rough edges, and is not entirely intuitive, but we'll revisit it when its clear what Google's plans are for data loading into Freebase.)
 
