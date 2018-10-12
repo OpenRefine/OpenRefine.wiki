@@ -3,7 +3,7 @@
 
 With OpenRefine you can perform reconciliation against any web service supporting the [[Reconciliation Service API|Reconciliation Service Api]].
 
-Reconciliation against [[Wikidata|https://www.wikidata.org]] is built in !
+The [[Wikidata|https://www.wikidata.org]] reconciliation service is available by default in OpenRefine.
 
 You can alternatively extend your data by [[calling web services|Extending-Data]].
 
@@ -20,8 +20,8 @@ Reconcile-csv is a reconciliation service for OpenRefine running from a CSV file
 * [[GitHub Project|https://github.com/okfn/reconcile-csv]]
 
 ===SPARQL endpoints===
-The RDF Extension by DERI at NUI Galway includes reconciliation against
-any SPARQL endpoint or RDF dump file and publishing of the results in RDF. [[http://lab.linkeddata.deri.ie/2010/grefine-rdf-extension/|http://lab.linkeddata.deri.ie/2010/grefine-rdf-extension/]]
+The [[RDF Extension|https://github.com/stkenny/rdf-extension]] by DERI at NUI Galway includes reconciliation against
+any SPARQL endpoint or RDF dump file and publishing of the results in RDF. See the [[documentation|http://lab.linkeddata.deri.ie/2010/grefine-rdf-extension/]] for details.
 
 ===conciliator===
 [[conciliator|https://github.com/codeforkjeff/conciliator]] is a Java framework for creating OpenRefine reconciliation services. It currently offers out of the box support for VIAF, ORCID, Open Library, and any Apache Solr collection. Run your own service, or use the public server at [[http://refine.codefork.com|http://refine.codefork.com]]
