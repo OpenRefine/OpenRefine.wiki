@@ -20,3 +20,7 @@ git tag -a -m "Second beta" 2.6-beta.2
 11. [Update the OpenRefine Homebrew cask](https://github.com/OpenRefine/OpenRefine/wiki/Maintaining-OpenRefine's-Homebrew-Cask) or coordinate an update via the [developer list](https://groups.google.com/forum/#!forum/openrefine-dev)
 12. Verify that the correct versions are shown in the widget at [http://openrefine.org/download](http://openrefine.org/download)
 13. Announce on the [OpenRefine mailing list](https://groups.google.com/forum/#!forum/openrefine).
+14. Update the version in master to the next version number with `-SNAPSHOT` (such as `4.3-SNAPSHOT`)
+```
+mvn versions:set -DnewVersion=4.3-SNAPSHOT
+```
