@@ -2,8 +2,6 @@ In 2018 we are making important changes to OpenRefine to modernize it, for the b
 
 This document describes the migrations in the order they are committed to the master branch. This means that it should be possible to perform each migration in turn, with the ability to run the software between each stage by checking out the appropriate git commit.
 
-**TODO** add the relevant commit ids (once they are merged in master)
-
 **Table of contents:**
 * [Migrating from Ant to Maven](#migrating-from-ant-to-maven)
 * [Migrating from org.json to Jackson](#migrating-from-orgjson-to-jackson)
@@ -14,6 +12,11 @@ This document describes the migrations in the order they are committed to the ma
 
 Ant is a fairly old (antique?) build system that does not incorporate any dependency management.
 By migrating to Maven we are making it easier for developers to extend OpenRefine with new libraries, and  stop having to ship dozens of .jar files in the repository. Using the Maven repository also encourages developers to add dependencies to released versions of libraries instead of custom snapshots that are hard to update.
+
+### When was this change made?
+
+The migration was done with this commit:
+https://github.com/OpenRefine/OpenRefine/commit/47323a9e750a3bc9d43af606006b5eb20ca397b8
 
 ### How to migrate an extension
 
@@ -63,6 +66,10 @@ The org.json (or json-java) library has multiple drawbacks.
 * First, it has limited functionality - all the serialization and deserialization has to be done explicitly - an important proportion of OpenRefine's code was dedicated to implementing these;
 * Second, its implementation is not optimized for speed - multiple projects have reported speedups when migrating to more modern JSON libraries;
 * Third, and this was the decisive factor to initiate the migration: [its license](https://json.org/license) is the MIT license with an additional condition which makes it non-free. Getting rid of this dependency was required by the Software Freedom Conservancy as a prerequisite to become a fiscal sponsor for the project.
+
+### When was the migration made?
+
+This change has not been made in the master branch yet.
 
 ### How to migrate an extension or fork
 
