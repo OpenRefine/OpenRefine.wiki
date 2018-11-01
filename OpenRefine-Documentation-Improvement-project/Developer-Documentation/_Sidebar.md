@@ -21,5 +21,6 @@
         * [Write an Extension](Write-An-Extension)
         * [Extension Points](Extension-Points)
         * [Sample Extension](Sample-Extension)
+        * [Migrating older extensions to Maven and Jackson](http://openrefine.org/download.html)
         * [Extensions already available](http://openrefine.org/download.html)
     * [Translate the OpenRefine interface into other languages](Translate-OpenRefine)
