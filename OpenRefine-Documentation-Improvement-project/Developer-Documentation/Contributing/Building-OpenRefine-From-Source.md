@@ -77,7 +77,9 @@ To build the distributions type
 where 'version' is the release version.
 
 ## Building, Testing and Running OpenRefine from Eclipse
-OpenRefine' source comes with [Eclipse](http://www.eclipse.org/) project files.
+OpenRefine' source comes with Maven configuration files which are recognized by [Eclipse](http://www.eclipse.org/) if the Eclipse Maven plugin (m2e) is installed.
+
+**TODO update what follows**
 
 At the command line, go to a directory **not** under your Eclipse workspace directory and check out the source:
 
