@@ -10,9 +10,9 @@
 ## APIs
 
 * [OpenRefine API](OpenRefine-API)
-* [Data Extension API](Data-Extension-API)
 * [Reconciliation API](Reconciliation-Service-API)
 * [Suggest API](Suggest-API)
+* [Data Extension API](Data-Extension-API)
 
 ## Contributing
 
