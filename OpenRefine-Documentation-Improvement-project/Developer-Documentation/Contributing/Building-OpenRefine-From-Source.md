@@ -87,17 +87,17 @@ At the command line, go to a directory **not** under your Eclipse workspace dire
 git clone https://github.com/OpenRefine/OpenRefine.git
 ```
 
-Then in Eclipse, invoke the Import ... command
+Then in Eclipse, invoke the `Import...` command and select `Existing Maven Projects`. Choose the root directory of your clone of the repository. You get to choose which modules of the project will be imported. You can safely leave out the `packaging` module which is only used to generate the Linux, Windows and MacOS distributions.
 
-![Pick Existing Projects into Workspace](images/ImportSeveralProjects.png)
+![Select maven projects to import](images/Eclipse/eclipse-1.png)
 
 Pick Existing Projects into Workspace
 
-![](images/ImportSeveralProjects2.png)
+![](images/Eclipse/eclipse-2.png)
 
 Locate the directory where you've checked out Google Refine. Eclipse should detect the sub-projects "grefine", "grefine-server", etc.
 
-![](images/ImportSeveralProjects3.png)
+![](images/Eclipse/eclipse-3.png)
 
 Locate the directory where you've checked out OpenRefine. Eclipse should detect the sub-projects "grefine", "grefine-server", etc.
 
