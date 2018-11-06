@@ -10,9 +10,9 @@ You will need:
 
 From the top level directory in the OpenRefine application you can build, test and run OpenRefine using the <tt>./refine</tt> shell script (if you are working in a *nix shell), or using the <tt>refine.bat</tt> script from the Windows command line. Note that the <tt>refine.bat</tt> on Windows only supports a subset of the functionality, supported by the <tt>refine</tt> shell script. The example commands below are using the <tt>./refine</tt> shell script, and you will need to use <tt>refine.bat</tt> if you are working from the Windows command line.
 
-If you are working from the Windows command line you must also install a Java JDK, and [set the JAVA_HOME environment variable](http:confluence.atlassian.com/display/DOC/Setting+the+JAVA\_HOME+Variable+in+Windows) (please ensure it points to the JDK, and not the JRE) and the ANT\_HOME environment variable (this is set up in a similar way to JAVA\_HOME, but should point to the <tt>Tools/Ant</tt> directory in OpenRefine's source code). You may need to reboot your machine after setting these environment variables. If you receive a message <tt>Could not find the main class: com.google.refine.Refine. Program will exit.</tt> it is likely <tt>JAVA_HOME</tt> is not set correctly.
+If you are working from the Windows command line you must also install a Java JDK, and [set the JAVA_HOME environment variable](http:confluence.atlassian.com/display/DOC/Setting+the+JAVA\_HOME+Variable+in+Windows) (please ensure it points to the JDK, and not the JRE) and the MVN\_HOME environment variable. You may need to reboot your machine after setting these environment variables. If you receive a message <tt>Could not find the main class: com.google.refine.Refine. Program will exit.</tt> it is likely <tt>JAVA_HOME</tt> is not set correctly.
 
-NOTE: The Ant build is not designed to be run separately. It expects things to be set up by the shell script/batch file.
+NOTE: You can use Maven directly, but running some goals in isolation might fail (try adding the `compile test-compile` goals in your invocation if that is the case).
 
 To see what functions are supported by OpenRefine's build system, type
 ```
@@ -68,7 +68,7 @@ At the command line, go to a directory **not** under your Eclipse workspace dire
 ```
 git clone https://github.com/OpenRefine/OpenRefine.git
 ```
-
+As OpenRefine comes with some custom jars that need to be installed in Maven, run `./refine build` (or `refine.bat build` on Windows) to install these first. (This only needs to be done once on your system.)
 Then in Eclipse, invoke the `Import...` command and select `Existing Maven Projects`. 
 
 ![Import a Maven project](images/Eclipse/eclipse-1.png)
@@ -92,7 +92,7 @@ You can run the server tests directly from Eclipse. To do that you need to have 
 http://beust.com/eclipse
 ```
 
-Once the TestNG launching plugin is installed in your Eclipse, right click on the source folder ![](main/tests/server/src), select "Run As -> TestNG Test". This should open a new tab with the TestNG launcher running the OpenRefine tests.
+Once the TestNG launching plugin is installed in your Eclipse, right click on the source folder ![](main/tests/server/src), select `Run As` -> `TestNG Test`. This should open a new tab with the TestNG launcher running the OpenRefine tests.
 
 ### Test coverage in Eclipse
 
