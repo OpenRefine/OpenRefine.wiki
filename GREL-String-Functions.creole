@@ -139,7 +139,9 @@ More info on [[Regex|Understanding-Regular-Expressions]]
 
 And a nice online learning & testing tool for Regex: [[RegExr|http://regexr.com/]]
 
-===OpenRefine 3.0 onwards : find(string s, regexp p)===
+==OpenRefine 3.0 onwards ==
+
+===find(string s, regexp p)===
 Attempts to find the next subsequence of the string {{{s}}} that matches the pattern {{{p}}}. Unlike {{{match}}}, the new {{{find}}} function allows to return several occurrences of the same pattern in a string. 
 
 Example of use: 
