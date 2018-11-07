@@ -9,7 +9,7 @@ git tag -a -m "Second beta" 2.6-beta.2
     git push origin --tags
 ```
 5. Set up build machine. This needs to be Mac OS X or Linux.
-6. [Build the release candidate kits using the shell script (not just Maven)](https://github.com/OpenRefine/OpenRefine/wiki/Building-OpenRefine-From-Source). This must be done on Mac OS X or Linux to be able to build all 3 kits. On Linux you will need to install the `genisoimage` program first.
+6. [Build the release candidate kits using the shell script (not just Maven)](https://github.com/OpenRefine/OpenRefine/wiki/Building-OpenRefine-From-Source). This must be done on Mac OS X or Linux to be able to build all 3 kits. On Linux you will need to install the `genisoimage` program first. You will also need to have a copy of a Mac Java JRE stored in your machine (the Maven configuration file assumes by default that it is at `/opt/jre1.8.0_181.jre/`).
 ```
 ./refine dist 2.6-beta.2
 ```
