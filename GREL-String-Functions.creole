@@ -157,7 +157,25 @@ import re
 return re.findall(r"[aeio]+", value)
 }}}
 
-Note (January 15, 2018): The {{{find}}} function is currently available only in the [[development version|Get-Development-Version]] of Open Refine.
+When using dot notation, note that there is only 1 parameter, a regex or string to find in your value string.
+
+{{{"OpenRefine is Awesome".find("is")}}}
+
+{{{"OpenRefine is Awesome".find("s")}}}
+
+{{{"OpenRefine is Awesome".find(/\s/)}}}
+
+{{{value.find(/\s/)}}}
+
+When not using dot notation there are 2 parameters required, the value string, and the regex or string to find in the value string.
+
+{{{find("OpenRefine is Awesome", "is")}}}
+
+{{{find("OpenRefine is Awesome", "s")}}}
+
+{{{find("OpenRefine is Awesome", /\s/)}}}
+
+{{{find(value, /\s/)}}}
 
 =String Parsing and Splitting=
 
