@@ -134,3 +134,6 @@ Also, in spreadsheets, you have to copy formulas from one cell to other cells (t
 ==Editing by Clustering==
 
 Perhaps the most powerful way to edit cells is through the Clustering feature, but that deserves [[a whole page of its own|Clustering]].
+
+==Search and Replace==
+[TODO]
