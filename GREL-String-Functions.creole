@@ -142,7 +142,7 @@ And a nice online learning & testing tool for Regex: [[RegExr|http://regexr.com/
 ==OpenRefine 3.0 onwards ==
 
 ===find(string s, regexp p)===
-Attempts to find the next subsequence of the string {{{s}}} that matches the pattern {{{p}}}. Unlike {{{match}}}, the new {{{find}}} function allows to return several occurrences of the same pattern in a string. 
+Attempts to find the next subsequence of the string {{{s}}} that matches the pattern {{{p}}}. Unlike {{{match}}}, the new {{{find}}} function allows to return several occurrences of the same pattern in a string.
 
 Example of use: 
 
@@ -157,7 +157,18 @@ import re
 return re.findall(r"[aeio]+", value)
 }}}
 
+NOTE: If {{{p}}} is a String then we compile it into a regex pattern, otherwise, If {{{p}}} is already a regex, then we just use that regex pattern.
+NOTE: When supplying the regex pattern in string quotes, you will need to use escaping (double slashes), for instance:
+
+{{{"OpenRefine is Awesome".find("fine\\sis")}}}
+
+will return
+
+{{{[ "fine is" ]}}}
+
 When using dot notation, note that there is only 1 parameter, a regex or string to find in your value string.
+
+{{{value.find(/\s/)}}}
 
 {{{"OpenRefine is Awesome".find("is")}}}
 
@@ -165,17 +176,15 @@ When using dot notation, note that there is only 1 parameter, a regex or string 
 
 {{{"OpenRefine is Awesome".find(/\s/)}}}
 
-{{{value.find(/\s/)}}}
-
 When not using dot notation there are 2 parameters required, the value string, and the regex or string to find in the value string.
+
+{{{find(value, /\s/)}}}
 
 {{{find("OpenRefine is Awesome", "is")}}}
 
 {{{find("OpenRefine is Awesome", "s")}}}
 
 {{{find("OpenRefine is Awesome", /\s/)}}}
-
-{{{find(value, /\s/)}}}
 
 =String Parsing and Splitting=
 
