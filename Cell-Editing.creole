@@ -137,20 +137,25 @@ Perhaps the most powerful way to edit cells is through the Clustering feature, b
 
 ==Search and Replace==
 
-In OpenRefine 3.1 onwards, the menu 'Edit Cells' > 'Remplace' opens an interface for replacing all occurences of a given text in a column with an other text. Enter the text to find in 'Find' field, the replacement text in 'Replace with' field, and validate. If 'Find' field is kept blank, the replacement text will be added after each character. If 'Replace with' is kept blank, all occurences of the searched text will be suppressed.
+In OpenRefine 3.1 on-wards, the menu item,
 
-Three checkboxes below the 'Find' field, and can be checked separately or together to modify the way the search is done:
-* "case insensitive" to perform a case insensitive search;
-* "whole word" to find the text only if it is an isolated word or expression;
-* "regular expression" if you enter a regular expression instead of a plain string;
+**'Edit Cells' > 'Replace'**
 
-If "regular expression" option is checked and finding pattern contains groups delimited with parentheses, "$0" in replacement text will return the complete string matching the pattern, "$1" the group enclosed by the 1st pair of parentheses, "$2" the 2d group, etc.
+opens an interface for replacing all occurrences of a given text string in a column with another text string. Enter the text to find in the 'Find' field, the replacement text in 'Replace with' field, and click OK. If 'Find' field is kept blank, the replacement text will be added after each character. If 'Replace with' is kept blank, all occurrences of the searched text will be suppressed.
 
-A checkbox below the 'Replace with' field can be used to interpret "\n" as a new line character and "\t" as a tabulation character. When checked, use "\\n" if you need to enter a literal "\n" (the 2 characters \ and n), and "\\t" for "\t".
+3 check-boxes below the 'Find' field can be checked separately or together to modify the way the search is done:
+* "case insensitive" to perform a case insensitive search.
+* "whole word" to find the text only if it is an isolated word or expression.
+* "regular expression" if you want to use a regular expression in the 'Find' field, instead of a plain string.
+
+If the "regular expression" option is checked and finding pattern contains groups delimited with parentheses, {{{$0}}} in replacement text will return the complete string matching the pattern, {{{$1}}} will return the group enclosed by the 1st pair of parentheses, {{{$2}}} the 2d group, etc.
+
+A checkbox below the 'Replace with' field can be used to interpret "\n" as a new line character and "\t" as a tabulation character.
+When checked, use {{{\\n}}} if you need to enter a literal "\n" (the 2 characters \ and n), and {{{\\t}}} for "\t".
 
 Examples :
 |=Find|=Replace with|=Options|=Cell content before replacement|=Cell content after replacement|
 |fish|whale|case insensitive, whole word|Big Fish|Big whale|
 |fish|whale|case insensitive, whole word|King Fisher|King Fisher|
-|19([5-6]{2})|XX$1-$1|regular expression|1965,1943|XX56-56,1943|
+|19([5-6]{2})|XX$1-$1|regular expression|1965,1943|XX65-65,1943|
 
