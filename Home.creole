@@ -1,6 +1,7 @@
 //Welcome to the OpenRefine wiki!//
 
-* You can **Search this Wiki** by typing in the Search box above and then clicking on the menu that pops up on the left and selecting "Wiki" (instead of the default "Code").
+=== Search this Wiki
+ by typing in the Search box in black bar above and then clicking on the menu that pops up on the left and selecting "Wiki" (instead of the default "Code").
 
 === Here for the First Time?
 * Watch [[these screencasts|Screencasts]] to understand what's possible with OpenRefine
