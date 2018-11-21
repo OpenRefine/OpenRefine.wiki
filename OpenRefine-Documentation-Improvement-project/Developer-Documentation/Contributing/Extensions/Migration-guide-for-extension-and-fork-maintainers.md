@@ -4,6 +4,7 @@ This document describes the migrations in the order they are committed to the ma
 
 **Table of contents:**
 * [Migrating from Ant to Maven](#migrating-from-ant-to-maven)
+* [Migrating to Wikimedia's i18n jQuery plugin](#migrating-to-wikimedias-i18n-jquery-plugin)
 * [Migrating from org.json to Jackson](#migrating-from-orgjson-to-jackson)
 
 ## Migrating from Ant to Maven
@@ -57,6 +58,43 @@ And add the dependency to the `<dependencies>` section as usual:
          <artifactId>my-library</artifactId>
          <version>0.5.3-SNAPSHOT</version>
      </dependency>
+
+## Migrating to Wikimedia's i18n jQuery plugin
+
+### Why are we doing this change?
+
+This adds various important localization features, such as the ability to handle plurals or interpolation. This also restores the language fallback (displaying strings in English if they are not available in the target language) which did not work with the previous set up.
+
+### How to migrate an extension
+
+You will need to update your translation files, merging nested objets in one global object, concatenating keys. You can do this by running the following Python script on all your JSON translation files:
+
+    import json
+    import sys
+
+    with open(sys.argv[1], 'r') as f:
+        j = json.loads(f.read())
+
+    result = {}
+    def translate(obj, path):
+        res = {}
+        if type(obj) == str:
+            result['/'.join(path)] = obj
+        else:
+            for k, v in obj.items():
+                new_path = path + [k]
+                translate(v, new_path)
+ 
+    translate(j, [])
+
+    with open(sys.argv[1], 'w') as f:
+        f.write(json.dumps(result, ensure_ascii=False, indent=4))
+
+Then your javascript files which retrieve the translated strings should be updated: `$.i18n._('core-dialogs')['cancel']` becomes `$.i18n('core-dialogs/cancel')`. You can do this with the following `sed` script:
+
+     sed -i "s/\$\.i18n._(['\"]\([A-Za-z0-9/_\\-]*\)['\"])\[['\"]\([A-Za-z0-9\-\_]*\)[\"']\]/$.i18n('\1\/\2')/g" my_javascript_file.js
+
+You can then chase down the places where you are concatenating translated strings, and replace that with more flexible patterns using [the plugin's features](https://github.com/wikimedia/jquery.i18n#jqueryi18n-plugin).
 
 ## Migrating from org.json to Jackson
 
