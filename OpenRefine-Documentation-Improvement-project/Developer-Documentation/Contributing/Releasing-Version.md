@@ -13,6 +13,8 @@ git tag -a -m "Second beta" 2.6-beta.2
 ```
 ./refine dist 2.6-beta.2
 ```
+Compress the Mac `.dmg` (`genisoimage` does not compress it by default) with the following command on a mac machine: `hdiutil convert openrefine-uncompressed.dmg -format UDZO -imagekey zlib-level=9 -o openrefine-3.1-mac.dmg`.
+
 7. Upload the kits to Github releases [https://github.com/OpenRefine/OpenRefine/releases/](https://github.com/OpenRefine/OpenRefine/releases/) If running OS X in a VM, it's probably quicker and more reliable to transfer the kits to the host machine first and then to Github. Finder -> Go -> Connect -> smb://10.0.2.2/
 8. Announce the beta/release candidate for testing
 9. Repeat build/release candidate/testing cycle, if necessary.
