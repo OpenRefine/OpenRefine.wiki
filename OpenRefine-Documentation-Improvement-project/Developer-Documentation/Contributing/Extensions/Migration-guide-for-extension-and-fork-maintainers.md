@@ -118,7 +118,7 @@ This change was made between 3.1 and 3.2-beta, with this commit: https://github.
 You will need to use the Jackson library to serialize the classes that implement interfaces or extend classes exposed by OpenRefine.
 The interface `Jsonizable` was deleted. Any class that used to implement this now needs to be serializable by Jackson, producing the same format as the previous serialization code. This applies to any operation, facet, overlay model or GREL function. If you are new to Jackson, have a look at [this tutorial](https://www.baeldung.com/jackson) to learn how to annotate your class for serialization. Once this is done, you can remove the `void write(JSONWriter writer, Properties options)` method from your class. Note that it is important that you do this migration for all classes implementing the `Jsonizable` interface that are exposed to OpenRefine's core.
 
-We encourage you to migrate out of org.json completely, but this is only required for the classes that interact with OpenRefine's core. For instance, it should be relatively simple to migrate to Jackson for deserialization of an overlay model if you already have done the migration for serialization.
+We encourage you to migrate out of org.json completely, but this is only required for the classes that interact with OpenRefine's core.
 
 #### General notes about migrating
 
@@ -131,7 +131,7 @@ Useful snippets to use in tests:
 * create an empty JSON object: `ParsingUtilities.mapper.createObjectNode()` (replaces `new JSONObject()`);
 * create an empty JSON array: `ParsingUtilities.mapper.createArrayNode()` (replaces `new JSONArray()`).
 
-Before undertaking the migration, we recommend that you write some tests which serialize and deserialize your objects. This will help you make sure that the JSON format is preserved during the migration.
+Before undertaking the migration, we recommend that you write some tests which serialize and deserialize your objects. This will help you make sure that the JSON format is preserved during the migration. One way to do this is to collect some sample JSON representations of your objects, and check in your tests that deserializing these JSON payloads and serializing them back to JSON preserves the JSON payload. Some utilities are available to help you with that in [`TestUtils`](https://github.com/OpenRefine/OpenRefine/blob/master/main/tests/server/src/com/google/refine/tests/util/TestUtils.java) (we had [some to test org.json serialization](https://github.com/OpenRefine/OpenRefine/blob/3.1/main/tests/server/src/com/google/refine/tests/util/TestUtils.java) before we got rid of the dependency, feel free to copy them).
 
 #### For functions
 
