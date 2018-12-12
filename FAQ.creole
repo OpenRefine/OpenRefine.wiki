@@ -2,6 +2,11 @@
 
 This is a collection of frequently asked questions on OpenRefine. Feel free to ask your own question on [[the OpenRefine mailing list|http://groups.google.com/group/openrefine/]] and we'll try to answer to the best of our abilities and add them to this list.
 
+==== Can I somehow host OpenRefine for others to access ? ====
+OpenRefine has no built-in security for multi-user or multi-tenant scenarios.  OpenRefine has a single data model that is not shared, so there is a **risk** of columnar data operations being overwritten by other users, so **care must be taken by users**. Having said that, if you are inclined to proceed at **your own risk**, you can get some security by using a proxy.
+
+Notes about this were discussed on our mailing list at one time [[HERE|https://groups.google.com/forum/#!msg/openrefine-dev/koWsmhG3JhQ/vEiCPQCndHsJ]].
+
 ==== OpenRefine does not start after clicking the .exe, it only opens and closes a window ====
 
 * Ensure that you have a Java JRE installed on your system. And have at least 1 GB of RAM available for it.
