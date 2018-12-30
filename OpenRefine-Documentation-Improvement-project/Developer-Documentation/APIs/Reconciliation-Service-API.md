@@ -179,6 +179,7 @@ Each result consists of a JSON literal object with the structure
   }
 ```
 
+The results should be sorted by decreasing score.
 The service must also support JSONP through a callback parameter ie &callback=foo.
 
 ## Preview API
