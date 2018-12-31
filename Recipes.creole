@@ -290,11 +290,16 @@ Obviously, you can use the same method to extract words from cells only if they 
 
 {{{
 import csv
-with open(r"C:\Users\YOURUSERNAME\Desktop\list_of_words.csv",'r') as f:
-    reader = csv.reader(f)   
-    words_to_match = [col[0] for col in reader]
+import re
 
-return [x for x in value.split(' ') if x in words_to_match]
+#remove punctuation from the value string
+value = re.sub(ur'[^\w\d\s]+', '', value)
+
+with open(r"C:\Users\Ettore\Desktop\countriesoftheworld.csv",'r') as f:
+    reader = csv.reader(f)   
+    words_to_match = [col[0].strip().lower() for col in reader]
+
+return ",".join([x for x in value.split(' ') if x.lower().strip() in words_to_match])
 }}}
 
 
