@@ -38,5 +38,5 @@
 * [[Developer Mailing List|http://groups.google.com/group/openrefine-dev/]]
 
 === Sponsorship
-* OpenRefine is currently funded by [[Google Inc. News Lab|https://newslab.withgoogle.com/|]]
+* OpenRefine is currently funded by [[Google News Initiative|https://newsinitiative.withgoogle.com|]]
 * [[Financials|https://docs.google.com/spreadsheets/d/17hldPOw8W_TGM2DuKWbkFX-rexkQiE5esluZ8buadao/edit?usp=sharing]] 
