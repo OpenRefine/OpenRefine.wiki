@@ -34,7 +34,7 @@ I guess it would also be possible to display OpenRefine in a panel in Jupyterlab
 --tony
 ***
 
-@ettore says It would be very cool to switch more easily from Open Refine to R or Python through an intermediate format like feather (based on Apache Arrow). In general, anything that can facilitate the integration of OpenRefine in a Data Science workflow deserves to be encouraged. I feel like that there are not enough data scientists in the users base. It's a shame.
+@ettore says It would be very cool to switch more easily from Open Refine to R or Python through an intermediate format like [Feather](https://github.com/wesm/feather) (based on Apache Arrow). In general, anything that can facilitate the integration of OpenRefine in a Data Science workflow deserves to be encouraged. I feel like that there are not enough data scientists in the users base. It's a shame.
 
 ***
 
