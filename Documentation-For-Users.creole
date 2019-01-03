@@ -52,6 +52,7 @@ and there are full recipes:
 * [[Using Python as your expression language|Jython]] 
 * [[Parsing and Formatting Phone Numbers - Using Java with Python|Jython#tutorial---working-with-phone-numbers-using-java-libraries-inside-python]]
 * [[Extending Jython with pypi modules|Extending-Jython-with-pypi-modules]]
+* [[Integrating with Jupyter notebooks|Jupyter]]
 
 Many **tutorials and worked examples** that illustrate project flow and the logic of using OpenRefine are collected under [[External Resources]]
 
