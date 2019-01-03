@@ -40,6 +40,21 @@ An example of a demo notebook using a fork of a popular OpenRefine python client
 
 ## Possible Futures
 
+Several ideas exploring possble OpenRefine/Jupyter integration points are described in [[OpenRefine integration ideas with R lang and Jupyter]]. This section complements that page.
+
+### JupyterLab Integration
+
 JupyterLab provides a panel based display that allows multiple document views within a single window. The Jupyter ecosystem supports a wide range of interactive widgets that support rapid application development and might be used to create simplified interactive user interfaces running withing their own panels exposing some or all OpenRefine services against an OpenRefine backend application.
 
+### OpenRefine Jupyter Kernel
+
 Behind the interactive Jupyter notebook code cells lays a Jupyter kernel, the computational language environment with which code is executed and state maintained. Jupyter kernels include kernels capable of running Java and other JVM based language environments. Demonstration kernels exist that allow code cells to be used to run code directly against APIs or command line applications (for example, a [Gnuplot kernel](https://blog.ouseful.info/2018/12/06/jupyter-is-not-just-notebooks/) that allows users to embed an interactive form in a web page and run Gnuplot commands against on on-demand launched MyBinder backend). At this point, we might ask the question of what form an OpenRefine kernel might take and whether it makes sense to have a script-based interface to OpenRefine.
+
+### Jupyter Kernels for OpenRefine Scripting
+
+OpenRefine supports scripting in a variety of languages including GREL and Jython. If the expression language editor supported the [Jupyter client protocol](https://jupyter-client.readthedocs.io/en/stable/api/client.html), code could be executed using arbitrary Jupyter kernels (though some means would have to be found for communicating OpenRefine data/state to the kernel as well as the code).
+
+Related:
+
+- [SoS — Script of Scripts — polyglot notebooks](https://jupyter-client.readthedocs.io/en/stable/api/client.html) address concerns relating to moving state between different language kernels;
+- [ThebeLab](https://github.com/minrk/thebelab), [Juniper](https://github.com/ines/juniper) and [nbinteract](https://www.nbinteract.com/) are JavaScript libraries that demonstrate how to work with session based remote kernels launched via MyBinder from within a web page.
