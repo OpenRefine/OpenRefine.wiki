@@ -1,8 +1,8 @@
-//How to install and run Refine//
+## How to install and run Refine
 
 OpenRefine is a desktop application in that you download it, install it, and run it on your own computer. However, unlike most other desktop applications, it runs as a small web server on your own computer and you point your web browser at that web server in order to use Refine. So, think of Refine as a personal and private web application.
 
-== Requirements ==
+### Requirements
 1. **Java JRE installed**  (If you are running a 64 bit operating system, then it's recommended that you install 64 bit Java)
 
 2. **A Supported OS**:  Windows, Linux, OSX
@@ -11,13 +11,16 @@ NOTE: On Windows we do NOT support Cygwin, MSYS2, or Git Bash for running OpenRe
 
 ==Release Version==
 
-# OpenRefine requires you to have a working Java JRE, otherwise you will not be able to start OpenRefine. (the commmand window will just open and close quickly after you double click on OpenRefine.exe)
-# [[Download OpenRefine here|https://github.com/OpenRefine/OpenRefine/releases]].
-# Install it as detailed below for your operating system ([[Windows|Installation-Instructions#windows]], [[macOS|Installation-Instructions#macos]], [[Linux|Installation-Instructions#linux]]).
-# As long as OpenRefine is running, you can point your browser at http://127.0.0.1:3333/ to use it, and you can even use it in several browser tabs and windows.
-# If you're running a proxy or get a BindException, you can change the IP configuration with -i and -p, see **Running & Configuration** below, or use refine -help for options.
+* OpenRefine requires you to have a working Java JRE, otherwise you will not be able to start OpenRefine. (the commmand window will just open and close quickly after you double click on OpenRefine.exe)
+* [Download OpenRefine here](https://github.com/OpenRefine/OpenRefine/releases).
+* Install it as detailed below for your operating system
+  * [Windows](Installation-Instructions#windows)
+  * [macOS](Installation-Instructions#macos) 
+  * [Linux](Installation-Instructions#linux)
+* As long as OpenRefine is running, you can point your browser at http://127.0.0.1:3333/ to use it, and you can even use it in several browser tabs and windows.
+* If you're running a proxy or get a BindException, you can change the IP configuration with -i and -p, see **Running & Configuration** below, or use refine -help for options.
 
-==Development Version==
+### Development Version
 
 The development version hasn't had the same level of testing that the release
 version has, but we generally try to keep it in good shape.  It will have bug
@@ -26,9 +29,9 @@ new bugs as well.
 
 * [[Step-by-step to get & build the development version|Get Development Version]].
 
-===Install the Release Version on===
+### Install the Release Version on
 
-===Windows===
+#### Windows
 
 **Install:** Once you have downloaded the .zip file, uncompress it into a folder wherever you want (such as in {{{C:\Open-Refine}}}).
 
@@ -36,9 +39,9 @@ new bugs as well.
 
 **Shut down:** When you need to shut down OpenRefine, switch to that Command window, and press {{{Ctrl-C}}}. Wait until there's a message that says the shutdown is complete. That window might close automatically, or you can close it yourself. If you get asked, "Terminate all batch processes? Y/N", just press Y.
 
-**Upgrading:**If you upgrade to a new version of OpenRefine, you may need to update your workspace (update reconciliation links, for example).  Remove your workspace.json file located [[at a data storage location|https://github.com/OpenRefine/OpenRefine/wiki/FAQ:-Where-Is-Data-Stored%3F]].  This file will be regenerated when OpenRefine starts.
+**Upgrading:** If you upgrade to a new version of OpenRefine, you may need to update your workspace (update reconciliation links, for example).  Remove your workspace.json file located [[at a data storage location|https://github.com/OpenRefine/OpenRefine/wiki/FAQ:-Where-Is-Data-Stored%3F]].  This file will be regenerated when OpenRefine starts.
 
-===macOS===
+#### macOS
 
 **Install via Disk Image:** Once you have downloaded the .dmg file, open it, and drag the OpenRefine icon into the Applications folder icon (just like you would normally install Mac applications).
 
@@ -62,15 +65,15 @@ new bugs as well.
 
 If you use Yosemite you will need to install [[Java for OS X 2014-001|http://support.apple.com/kb/DL1572]] first. 
 
-===Linux===
+#### Linux
 
 **Install / Run:** Once you have downloaded the {{{tar.gz}}} file, open a shell and type
 
-{{{
+```
   tar xzf openrefine-linux-2.7.tar.gz
   cd openrefine-2.7
   ./refine
-}}}
+```
 
 This will start OpenRefine and open your browser to its starting page.
 
@@ -80,12 +83,14 @@ This will start OpenRefine and open your browser to its starting page.
 ----
 By default (and for security reasons) Refine only listens to TCP requests coming from localhost (127.0.0.1 on port 3333). If you want to respond to TCP requests coming to any IP address the machine has, run refine like this from the command line:
 
-{{{
+```
   ./refine -i 0.0.0.0
-}}}
+```
 
-On Mac OS X, you can add a specific entry to the Info.plist file located within the app bundle ({{{/Applications/OpenRefine.app/Contents/Info.plist}}}):
+On Mac OS X, you can add a specific entry to the Info.plist file located within the app bundle 
 
-{{{
+(`/Applications/OpenRefine.app/Contents/Info.plist`):
+
+```
   <string>-Drefine.host=0.0.0.0</string>
-}}}
+```
