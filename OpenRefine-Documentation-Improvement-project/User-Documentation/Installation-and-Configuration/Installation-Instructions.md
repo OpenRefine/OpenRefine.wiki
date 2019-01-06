@@ -9,7 +9,7 @@ OpenRefine is a desktop application in that you download it, install it, and run
 
 NOTE: On Windows we do NOT support Cygwin, MSYS2, or Git Bash for running OpenRefine, instead just use Windows Terminal
 
-==Release Version==
+### Release Version
 
 * OpenRefine requires you to have a working Java JRE, otherwise you will not be able to start OpenRefine. (the commmand window will just open and close quickly after you double click on OpenRefine.exe)
 * [Download OpenRefine here](https://github.com/OpenRefine/OpenRefine/releases).
@@ -20,39 +20,28 @@ NOTE: On Windows we do NOT support Cygwin, MSYS2, or Git Bash for running OpenRe
 * As long as OpenRefine is running, you can point your browser at http://127.0.0.1:3333/ to use it, and you can even use it in several browser tabs and windows.
 * If you're running a proxy or get a BindException, you can change the IP configuration with -i and -p, see **Running & Configuration** below, or use refine -help for options.
 
-### Development Version
+### Windows
 
-The development version hasn't had the same level of testing that the release
-version has, but we generally try to keep it in good shape.  It will have bug
-fixes which are not yet available in the release version, but may also have
-new bugs as well.
+**Install:** Once you have downloaded the .zip file, uncompress it into a folder wherever you want (such as in ```C:\Open-Refine```).
 
-* [[Step-by-step to get & build the development version|Get Development Version]].
+**Run:** Run the ```.exe``` file in that folder. You should see the Command window in which OpenRefine runs. By default, the Command window has a black background and text in monospace font in it.
 
-### Install the Release Version on
+**Shut down:** When you need to shut down OpenRefine, switch to that Command window, and press ```Ctrl-C```. Wait until there's a message that says the shutdown is complete. That window might close automatically, or you can close it yourself. If you get asked, "Terminate all batch processes? Y/N", just press Y.
 
-#### Windows
+**Upgrading:** If you upgrade to a new version of OpenRefine, you may need to update your workspace (update reconciliation links, for example).  Remove your workspace.json file located [at a data storage location](https://github.com/OpenRefine/OpenRefine/wiki/FAQ:-Where-Is-Data-Stored%3F).  This file will be regenerated when OpenRefine starts.
 
-**Install:** Once you have downloaded the .zip file, uncompress it into a folder wherever you want (such as in {{{C:\Open-Refine}}}).
-
-**Run:** Run the {{{.exe}}} file in that folder. You should see the Command window in which OpenRefine runs. By default, the Command window has a black background and text in monospace font in it.
-
-**Shut down:** When you need to shut down OpenRefine, switch to that Command window, and press {{{Ctrl-C}}}. Wait until there's a message that says the shutdown is complete. That window might close automatically, or you can close it yourself. If you get asked, "Terminate all batch processes? Y/N", just press Y.
-
-**Upgrading:** If you upgrade to a new version of OpenRefine, you may need to update your workspace (update reconciliation links, for example).  Remove your workspace.json file located [[at a data storage location|https://github.com/OpenRefine/OpenRefine/wiki/FAQ:-Where-Is-Data-Stored%3F]].  This file will be regenerated when OpenRefine starts.
-
-#### macOS
+### macOS
 
 **Install via Disk Image:** Once you have downloaded the .dmg file, open it, and drag the OpenRefine icon into the Applications folder icon (just like you would normally install Mac applications).
 
-**Install via Homebrew:** Follow our detailed [[Homebrew installation guide|Homebrew]], or follow quick steps below:
+**Install via Homebrew:** Follow our detailed [Homebrew installation guide](Homebrew), or follow quick steps below:
  
-1. Install [[Homebrew from here|http://brew.sh]]
+1. Install [Homebrew from here](http://brew.sh)
 
 2. In Terminal enter 
-{{{
+```
   brew cask install openrefine
-}}}
+```
 
 3. Then find OpenRefine in your Applications folder.
 
@@ -61,13 +50,13 @@ new bugs as well.
 
 **Shut down:** You can switch to the OpenRefine app (clicking on its icon in the dock) and invoke its Quit command.
 
-**See also** [[Cannot install on Mac OS X 10.8 (Mountain Lion) - "Google Refine" is damaged and can't be opened. You should move it to the Trash.|https://github.com/OpenRefine/OpenRefine/issues/590]]
+**See also**: [Cannot install on Mac OS X 10.8 (Mountain Lion) - "Google Refine" is damaged and can't be opened. You should move it to the Trash](https://github.com/OpenRefine/OpenRefine/issues/590)
 
-If you use Yosemite you will need to install [[Java for OS X 2014-001|http://support.apple.com/kb/DL1572]] first. 
+If you use Yosemite you will need to install [Java for OS X 2014-001](http://support.apple.com/kb/DL1572) first. 
 
-#### Linux
+### Linux
 
-**Install / Run:** Once you have downloaded the {{{tar.gz}}} file, open a shell and type
+**Install / Run:** Once you have downloaded the ```tar.gz``` file, open a shell and type
 
 ```
   tar xzf openrefine-linux-2.7.tar.gz
@@ -77,7 +66,7 @@ If you use Yosemite you will need to install [[Java for OS X 2014-001|http://sup
 
 This will start OpenRefine and open your browser to its starting page.
 
-**Shut down:** Press {{{Ctrl-C}}} in the shell.
+**Shut down:** Press ```Ctrl-C``` in the shell.
 
 === Running & Configuration ===
 ----
@@ -94,3 +83,14 @@ On Mac OS X, you can add a specific entry to the Info.plist file located within 
 ```
   <string>-Drefine.host=0.0.0.0</string>
 ```
+
+### Development Version
+
+If you want to try the very latest developments in OpenRefine, you can try installing the current development version. The development version hasn't had the same level of testing that the release
+version has, but we generally try to keep it in good shape.  It will have bug
+fixes which are not yet available in the release version, but may also have
+new bugs as well.
+
+The installation process for the Development version is more complex as the software has not been prepared for general distribution.
+
+* [Step-by-step to get & build the development version](Get Development Version).
