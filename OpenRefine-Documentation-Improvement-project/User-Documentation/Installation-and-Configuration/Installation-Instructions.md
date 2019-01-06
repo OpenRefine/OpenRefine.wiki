@@ -45,7 +45,6 @@ NOTE: On Windows we do NOT support Cygwin, MSYS2, or Git Bash for running OpenRe
 
 3. Then find OpenRefine in your Applications folder.
 
-
 **Run:** To launch OpenRefine, go to the Applications folder and double click the OpenRefine app. You'll see the OpenRefine app appear in your dock.
 
 **Shut down:** You can switch to the OpenRefine app (clicking on its icon in the dock) and invoke its Quit command.
@@ -55,7 +54,6 @@ NOTE: On Windows we do NOT support Cygwin, MSYS2, or Git Bash for running OpenRe
 If you use Yosemite you will need to install [Java for OS X 2014-001](http://support.apple.com/kb/DL1572) first. 
 
 ### Linux
-
 **Install / Run:** Once you have downloaded the ```tar.gz``` file, open a shell and type
 
 ```
@@ -68,8 +66,7 @@ This will start OpenRefine and open your browser to its starting page.
 
 **Shut down:** Press ```Ctrl-C``` in the shell.
 
-=== Running & Configuration ===
-----
+### Running & Configuration
 By default (and for security reasons) Refine only listens to TCP requests coming from localhost (127.0.0.1 on port 3333). If you want to respond to TCP requests coming to any IP address the machine has, run refine like this from the command line:
 
 ```
@@ -93,4 +90,4 @@ new bugs as well.
 
 The installation process for the Development version is more complex as the software has not been prepared for general distribution.
 
-* [Step-by-step to get & build the development version](Get Development Version).
+* [Step-by-step to get & build the development version](Get-Development-Version).
