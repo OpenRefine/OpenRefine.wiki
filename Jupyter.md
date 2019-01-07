@@ -36,7 +36,7 @@ Within the Python context, a Python OpenRefine client allows a user to script in
 
 An example of a demo notebook using a fork of a popular OpenRefine python client can be found [here](https://github.com/ouseful-PR/openrefineder/blob/master/notebooks/OpenRefine%20Demos.ipynb). The repo has the OpenRefine service port number hard-coded using the default OpenRefine port number (3333) and can be run via MyBinder: [![Binder](https://mybinder.org/badge_logo.svg)](https://mybinder.org/v2/gh/ouseful-PR/openrefineder/master)
 
-The OpenRefine server can be automatically started as a headless service by adding a `start` config file to the repository containing a start-up invocation of the form:
+The OpenRefine server can be automatically started as a headless service by adding a [`start` config file](https://repo2docker.readthedocs.io/en/latest/config_files.html?highlight=start#start-run-code-before-the-user-sessions-starts) to the repository containing a start-up invocation of the form:
 
 ```bash
 #!/bin/bash
