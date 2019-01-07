@@ -32,7 +32,10 @@ NOTE: On Windows we do NOT support Cygwin, MSYS2, or Git Bash for running OpenRe
 
 ### macOS
 
-**Install via Disk Image:** Once you have downloaded the .dmg file, open it, and drag the OpenRefine icon into the Applications folder icon (just like you would normally install Mac applications).
+**Install via Disk Image:** Once you have downloaded the .dmg file, open it, and drag the OpenRefine icon into the Applications folder icon (just like you would normally install Mac applications). If you get a message saying "Open Refine can't be opened because it is from an unidentified developer" you will need to open System Preferences and go to "Security and Privacy" and the General tab. Here you will see a message indicating that "OpenRefine was blocked from opening because it is not from an identified developer". Click the "Open Anyway" button to complete the OpenRefine installation.
+
+<img width="677" alt="screenshot 2019-01-07 at 12 21 37" src="https://user-images.githubusercontent.com/576174/50768061-0f620100-1277-11e9-9b50-311ef33f991d.png">
+
 
 **Install via Homebrew:** Follow our detailed [Homebrew installation guide](Homebrew), or follow quick steps below:
  
