@@ -16,7 +16,7 @@ Returns the first non-null from a series of values (the list of {{{objects}}} o1
 Example of use is:
 {{{coalesce(value,"")}}}
 
-This would return an empty string "" if the value was null, but otherwise return the value. 
+This would return an empty string "" if the value was null, but otherwise, return the value. 
 
 //OpenRefine 3.0 onwards only//
 
@@ -80,7 +80,7 @@ Returns an array of zero or more rows in the project {{{projectName}}} for which
 * trim() your key column before doing cross()
 * Deduplicate values in your key column if necessary
 
-OK, with that out the way, lets show you an example of how to use the cross() function.
+OK, with that out the way, let's show you an example of how to use the cross() function.
 Consider 2 projects with the following data:
 
 **My Address Book**
@@ -96,7 +96,7 @@ Consider 2 projects with the following data:
 |lamp|mary|
 |clock|john|
 
-Now in the project "Christmas Gifts", we want to add a column containing the addresses of the recipients, which are in project "My Address Book". So we can invoke the command {{{Add column based on this column}}} on the "recipient" column in "Christmas Gifts" and enter this expression:
+Now in the project "Christmas Gifts", we want to add a column containing the addresses of the recipients, which are in the project "My Address Book". So we can invoke the command {{{Add column based on this column}}} on the "recipient" column in "Christmas Gifts" and enter this expression:
 
 {{{
   cell.cross("My Address Book", "friend")[0].cells["address"].value
@@ -160,7 +160,8 @@ Example:
 
 {{{value.parseHtml().select("div#content")[0].select("tr").toString()}}}
 
-You can even parseHtml more than oncce when needed for deeply embedded data, like CDATA HTML, etc.
+You can even parseHtml more than once when needed for deeply embedded data, like CDATA HTML, etc.
+
 {{{value.parseHtml().select("description")[0].htmlText().parseHtml().select("tr:contains(satellite)")}}}
 
 This function can be used with most of the Jsoup selector syntax as documented here: [[http://jsoup.org/cookbook/extracting-data/selector-syntax]]
