@@ -160,6 +160,9 @@ Example:
 
 {{{value.parseHtml().select("div#content")[0].select("tr").toString()}}}
 
+You can even parseHtml more than oncce when needed for deeply embedded data, like CDATA HTML, etc.
+{{{value.parseHtml().select("description")[0].htmlText().parseHtml().select("tr:contains(satellite)")}}}
+
 This function can be used with most of the Jsoup selector syntax as documented here: [[http://jsoup.org/cookbook/extracting-data/selector-syntax]]
 
 ===htmlAttr(Element e, String s)===
