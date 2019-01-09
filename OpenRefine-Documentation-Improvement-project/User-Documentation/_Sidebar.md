@@ -4,6 +4,9 @@
 * Installation and Configuration
     * [Installation Instructions](Installation-Instructions)
     * [Installing Extensions](Installing-Extensions)
+    * [General FAQ](FAQ)
+    * [FAQ: Allocate more memory](FAQ:-Allocate-More-Memory)
+    * [FAQ: Where is data stored?](FAQ:-Where-Is-Data-Stored%3F)
 * Using OpenRefine
 * [Recipes](Recipes)
 * Getting Help
