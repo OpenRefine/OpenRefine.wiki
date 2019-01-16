@@ -1,6 +1,6 @@
 ## Frequently Asked Questions
 
-This is a collection of frequently asked questions on OpenRefine. Feel free to ask your own question on [the OpenRefine mailing list](http://groups.google.com/group/openrefine/) and we'll try to answer to the best of our abilities and add them to this list.
+This is a collection of frequently asked questions on OpenRefine. Feel free to ask your own question on [the OpenRefine mailing list](https://groups.google.com/group/openrefine/) and we'll try to answer to the best of our abilities and add them to this list.
 
 ### Can I somehow host OpenRefine for others to access ?
 OpenRefine has no built-in security for multi-user or multi-tenant scenarios.  OpenRefine has a single data model that is not shared, so there is a **risk** of columnar data operations being overwritten by other users, so **care must be taken by users**. Having said that, if you are inclined to proceed at **your own risk**, you can get some security by using a proxy.
@@ -19,10 +19,10 @@ OpenRefine project data is stored in the 'workspace directory'. A default worksp
 
 ### I have a question. Where do I ask?
 
-Send your question to [the OpenRefine mailing list](http://groups.google.com/group/openrefine/).
+Send your question to [the OpenRefine mailing list](https://groups.google.com/group/openrefine/).
 
 ### I've found a bug or want a new feature. What should I do?
-Consider first discussing it on [the mailing list](http://groups.google.com/group/openrefine/). This will likely help characterize the issue for a good quality bug report or feature request which you can file on the [issue tracker](http://github.com/OpenRefine/OpenRefine/issues). 
+Consider first discussing it on [the mailing list](https://groups.google.com/group/openrefine/). This will likely help characterize the issue for a good quality bug report or feature request which you can file on the [issue tracker](https://github.com/OpenRefine/OpenRefine/issues). 
 
 ### How do I change the workspace directory that I want Refine to use for its project storage ?
 
@@ -119,14 +119,14 @@ A good practice is to use `'` single quotes for your Refine Expression syntax an
 * Create a Text Facet on a column and then in the facet click "Sort by: count". Any facets with a count of 2 or more are duplicates
 * Use the [facetCount()](GREL-Other-Functions#facetCount) function like `(facetCount(value, 'value', 'column name') > 1).toString()` and select `true` to show all rows that have duplicates
 
-### Can OpenRefine be used as a piece of a larger [ETL](http://en.wikipedia.org/wiki/Extract,_transform,_load) pipeline?
+### Can OpenRefine be used as a piece of a larger [ETL](https://en.wikipedia.org/wiki/Extract,_transform,_load) pipeline?
 
 You can use one of the [OpenRefine client libraries](https://github.com/OpenRefine/OpenRefine/wiki/Documentation-For-Developers#known-client-libraries-for-refine) for automating OpenRefine programatically. If you like docker then you might like [this container approach](https://github.com/felixlohmeier/openrefine-batch) to batch processing.
 
 It's worth pointing out that not all Refine features can work unsupervised and without human interaction (clustering, for example), but some can.
 
 Here is some further discussion and a project:
-* http://groups.google.com/group/openrefine/msg/ee29cf8d660e66a9?hl=en
+* https://groups.google.com/group/openrefine/msg/ee29cf8d660e66a9?hl=en
 * https://groups.google.com/group/openrefine-dev/browse_thread/thread/33374842ccfebfcd#
 * https://github.com/dfhuynh/grefine-proxy
 
