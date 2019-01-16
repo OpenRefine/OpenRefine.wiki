@@ -103,10 +103,10 @@ A good practice is to use `'` single quotes for your Refine Expression syntax an
 
 ### How can I delete a whole row or several rows?
 
-* Flag (or star) the row(s)
-*  In the dropdown above the flag you can get a facet, by going to Facet > Facet by flag.
-* From the facet that opens select the 'true' option.
-* In the dropdown menu above the flag you can go to Edit Rows > Remove all matching rows.
+* Flag (or star) the row(s) you wish to delete.
+* In the **All** column dropdown menu (above the flags) you can get a facet, by going to Facet > Facet by flag.
+* From the facet that opens click on the 'true' option.
+* In the **All** column dropdown menu (above the flags) you can go to Edit Rows > Remove all matching rows.
 
 ### How do I make a Text Facet show more than 2000 choices?
 
