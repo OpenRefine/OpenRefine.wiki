@@ -1,5 +1,7 @@
 //Controls supported by the [[OpenRefine Expression Language|General Refine Expression Language]] (GREL)//
 
+(See also [[GREL FUNCTIONS]])
+
 There are inline controls to support branching and essentially looping. They look like [[functions | GREL Functions ]], but unlike functions, their arguments don't all get evaluated down to value before they get run. A control can decide which part of the code to execute and can affect the environment bindings.  Functions, on the other hand, can't do either.  Each control decides which of their arguments to evaluate to value, and how.
 
 ===if(expression o, expression eTrue, expression eFalse)===
