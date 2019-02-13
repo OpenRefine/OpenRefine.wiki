@@ -1,5 +1,7 @@
 //List of functions supported by the [[General Refine Expression Language|General Refine Expression Language]] (GREL)//
 
+(See also [[GREL CONTROLS]])
+
 Function invocation in OpenRefine expression language has 2 forms:
 
 * {{{functionName(arg0, arg1, ...)}}}
