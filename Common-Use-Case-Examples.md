@@ -1,4 +1,5 @@
 ## Case 1
+## Record Data Normalization
 
 ### Initial Data Set
 
