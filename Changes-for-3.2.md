@@ -20,5 +20,5 @@
 
 ## For developers
 
-* OpenRefine is now uses Jackson instead of org.json ([#1652](https://github.com/OpenRefine/OpenRefine/issues/1652)). Most extensions need to be migrated to Jackson as a consequence, see the [migration guide](https://github.com/OpenRefine/OpenRefine/wiki/Migration-guide-for-extension-and-fork-maintainers#migrating-from-orgjson-to-jackson) for that.
+* OpenRefine now uses Jackson instead of org.json ([#1652](https://github.com/OpenRefine/OpenRefine/issues/1652)). Most extensions need to be migrated to Jackson as a consequence, see the [migration guide](https://github.com/OpenRefine/OpenRefine/wiki/Migration-guide-for-extension-and-fork-maintainers#migrating-from-orgjson-to-jackson) for that.
 * Clustering is now extensible: it is possible to write OpenRefine extensions that define new clustering distances or encoders ([#1893](https://github.com/OpenRefine/OpenRefine/issues/1893)). A sample `phonetic` extension is provided, which implements the new phonetic methods mentioned above.
