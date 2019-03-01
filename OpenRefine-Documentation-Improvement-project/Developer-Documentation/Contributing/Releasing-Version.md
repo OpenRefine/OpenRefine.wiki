@@ -9,6 +9,7 @@ When releasing a new version of Refine, the following steps should be followed:
 ./refine dist 2.6-beta.2
 ```
 Compress the Mac `.dmg` (`genisoimage` does not compress it by default) with the following command on a mac machine: `hdiutil convert openrefine-uncompressed.dmg -format UDZO -imagekey zlib-level=9 -o openrefine-3.1-mac.dmg`.
+
 6. Tag the release candidate in git and push the tag to Github. For example:
 ```
 git tag -a -m "Second beta" 2.6-beta.2
