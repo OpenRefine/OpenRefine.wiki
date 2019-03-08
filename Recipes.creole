@@ -500,8 +500,8 @@ You'd need to use the 'cells' variable:
   cells["col1"].value + ", " + cells["col2"].value
 }}}
 
-In OpenRefine 3.0 and later this will work even where some cells contain a {{{null}} value.
-For OpenRefine 2.8 and earlier, this will fail for any rows which contain any cell with a {{{null}} value. To fix, create a facet of blank cells with "Text Facet" ⇒ "Customized Facets" ⇒ "Facet by Blank". Then use "Edit Cells" ⇒ "Transform ..." and enter a string with a space: {{{' '}}}. 
+In OpenRefine 3.0 and later this will work even where some cells contain a {{{null}}} value.
+For OpenRefine 2.8 and earlier, this will fail for any rows which contain any cell with a {{{null}}} value. To fix, create a facet of blank cells with "Text Facet" ⇒ "Customized Facets" ⇒ "Facet by Blank". Then use "Edit Cells" ⇒ "Transform ..." and enter a string with a space: {{{' '}}}. 
 
 === Merging all or more than two columns in a project ===
 
