@@ -637,7 +637,7 @@ Rows with less than two blank cells (true/false facet)
 }}}
 Rows with blank cells in all columns (true/false facet)
 {{{
-   (filter(row.columnNames,cn,isNonBlank(cells[cn].value)).length()>0).toString()
+   (filter(row.columnNames,cn,isNonBlank(cells[cn].value)).length()==0).toString()
 }}}
 
 === Get multiple rows from a Record row column ===
