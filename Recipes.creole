@@ -473,8 +473,16 @@ for x in v[:]: # makes a slice copy of the entire list
 
 Facet->Custom text facet (from any column in the project)
 
+rows:
+
 {{{
 filter(row.columnNames,cn,isNonBlank(cells[cn].value))
+}}}
+
+records:
+
+{{{
+filter(row.columnNames,cn,isNonBlank(if(row.record.fromRowIndex==row.index,row.record.cells[cn].value.join(""),null)))
 }}}
 
 === Create a new column based on the value of "Star" or "Flag" ===
