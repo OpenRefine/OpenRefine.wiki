@@ -635,6 +635,10 @@ Rows with less than two blank cells (true/false facet)
 {{{
   (filter(row.columnNames,cn,isBlank(cells[cn].value)).length()<2).toString()
 }}}
+Rows with blank cells in all columns (true/false facet)
+{{{
+   (filter(row.columnNames,cn,isNonBlank(cells[cn].value)).length()>0).toString()
+}}}
 
 === Get multiple rows from a Record row column ===
 Often times you might need to do a Fill Up command (instead of Fill Down). Or your data has a column with lots of rows in a column for an individual record, and you want to select or get some of those rows.  You can do this by selecting only the rows from the **Record row array** that you need.
