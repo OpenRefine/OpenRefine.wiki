@@ -618,22 +618,22 @@ Facet->Custom text facet (from any column in the project)
 use the GREL:
 
 {{{
-  filter(row.columnNames,cn,isBlank(cells[cn].value)).length()
+  filter(row.columnNames,cn,isBlank(cells[cn].value)).length().toString()
 }}}
 
 This will give a facet with the number of blank (null or empty strings) cells in each row. If you want to limit by a particular number you can enhance the GREL with a check for a specific length:
 
 Rows with more than one blank cell (true/false facet)
 {{{
-  filter(row.columnNames,cn,isBlank(cells[cn].value)).length()>1
+  filter(row.columnNames,cn,isBlank(cells[cn].value)).length()>1.toString()
 }}}
 Rows with exactly one blank cell (true/false facet)
 {{{
-  filter(row.columnNames,cn,isBlank(cells[cn].value)).length()==1
+  filter(row.columnNames,cn,isBlank(cells[cn].value)).length()==1.toString()
 }}}
 Rows with less than two blank cells (true/false facet)
 {{{
-  filter(row.columnNames,cn,isBlank(cells[cn].value)).length()<2
+  filter(row.columnNames,cn,isBlank(cells[cn].value)).length()<2.toString()
 }}}
 
 === Get multiple rows from a Record row column ===
