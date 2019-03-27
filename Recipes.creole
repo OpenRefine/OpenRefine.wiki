@@ -325,6 +325,21 @@ join(forEachIndex(split(value,","),i,v,"\"" + cells['Identifier'].value + "-Imag
 
 = 3. DATES =
 
+=== Comparing Dates in columns ===
+1. The diff function can be used for comparing dates:
+
+{{{
+diff(cells['end_date'].value, cells['begin_date'].value, "days")
+}}}
+
+Negative values should be errors.
+
+2. You can also use this GREL form using a math operator "-" and {{{datePart()}}}:
+{{{
+cells['end_date'].value.datePart("time") - cells['begin_date'].value.datePart("time")
+}}}
+
+datePart ("time") expresses each date in milliseconds since January 1, 1970 (Unix Epoch).
 === Convert Epoch time to Date/Time as String ===
 For a string holding an Epoch time (number of seconds that have elapsed since January 1, 1970 midnight UTC/GMT) convert into an ISO8601 string. This can be done using a [Jython](https://github.com/OpenRefine/OpenRefine/wiki/Jython) transformation:
 ```
