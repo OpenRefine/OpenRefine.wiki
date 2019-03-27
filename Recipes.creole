@@ -57,11 +57,11 @@ And use the GREL:
 value.split(";")[0]
 }}}
 
-The first part (value.split(";")) will split the value into an array (list) using semicolon as the character to split it up.  The [0] directs OpenRefine to take the first item from the list created by the 'split' command. (and you can guess, using [1] instead would take the second value, [2] the third, etc.)
+The first part (value.split(";")) will split the value into an array (list) using a semicolon as the character to split it up.  The [0] directs OpenRefine to take the first item from the list created by the 'split' command. (and you can guess, using [1] instead would take the second value, [2] the third, etc.)
 
 === Change "2010-05-31T01:10:0Z" to "05/31/2010" ===
 
-One way to do this is use GREL's slice function.
+One way to do this is to use GREL's slice function.
 
 {{{
    value.slice(5, 7) + '/' + value.slice(8, 10) + '/' + value.slice(0, 4)
@@ -141,7 +141,7 @@ and we get the 3rd value (remember that the arrays in OpenRefine, like in most p
 
 === "a:b:c:d:e" -> "b:c:d" ===
 
-Sometimes the strings are more complicated and the only thing they have in common is a character separator. In that case it's handy to use "split" and "join" together like this:
+Sometimes the strings are more complicated and the only thing they have in common is a character separator. In that case, it's handy to use "split" and "join" together like this:
 
 {{{
    value.split(":")[1,3].join(":")
@@ -163,7 +163,7 @@ then you join them together with the same separator character ":" and you get wh
 
 === Unique separator for split / join multi-valued cells ===
 
-Do not choose a string as separator that might be present somewhere in your data. Consider using these uncommon UTF-8 strings via copy & paste:
+Do not choose a string as a separator that might be present somewhere in your data. Consider using these uncommon UTF-8 strings via copy & paste:
 * Unit Separator: ␟ (U+241F)
 * Record Separator: ␞ (U+241E) 
 
@@ -203,7 +203,7 @@ Adapted from this [[StackOverflow answer|http://stackoverflow.com/questions/1194
 
 === Find a sub pattern that exists at the end of a string ===
 
-Sometimes you have a need beyond just {{{endsWith}}} to find a varying substring and want to know if that variable pattern is found at the end of a string.  You can add a Custom Text Facet and find this variable pattern with regex delmited by {{{/}}} characters such as {{{/.*(PR\d+)/}}}
+Sometimes you have a need beyond just {{{endsWith}}} to find a varying substring and want to know if that variable pattern is found at the end of a string.  You can add a Custom Text Facet and find this variable pattern with regex delimited by {{{/}}} characters such as {{{/.*(PR\d+)/}}}
 {{{
 value.endsWith(get(value.match(/.*(PR\d+)/),0))
 }}}
@@ -223,7 +223,7 @@ value.partition(smartSplit(value," ")[-1])[0]
 
 === "00003400340300004" -> ["000034","0034","03","00004"] ===
 
-Sometimes your content has no char separator because the separation is performed by alignment (in the case of non-delimited files) and padded to certain sizes. In that case you can use
+Sometimes your content has no char separator because the separation is performed by alignment (in the case of non-delimited files) and padded to certain sizes. In that case, you can use
 
 {{{
    value.splitByLengths(6,4,2,5)
@@ -305,7 +305,7 @@ return ",".join([x for x in value.split(' ') if x.lower().strip() in words_to_ma
 
 === Replace string list entries ===
 
-You have a cell with joined image URL entries that you have downloaded and named by an {{{identifier}}} + {{{-Image-N}}}. 
+You have a cell with joined image URL entries that you have downloaded and named by a {{{identifier}}} + {{{-Image-N}}}. 
 
 ```
 "https://url/2a4d7bd5c8e04c.png", "https://url/bbcfb4168a3.png", "https://url/03b9239f6c514ec.png", "https://url/c02ae6689f1d4b14.png", "https://url/67438c.png"
@@ -349,11 +349,11 @@ datetimestamp = time.strftime('%Y-%m-%dT%H:%M:%SZ', time.localtime(epochlong));
 return datetimestamp
 ```
 
-This creates a String. You can subsequently transforms this string with
+This creates a String. You can subsequently transform this string with
 ```
 value.toDate()
 ```
-To covert it to an OpenRefine Date
+To convert it to an OpenRefine Date
 
 = 4. JSON =
 
@@ -428,7 +428,7 @@ Suppose you have XML or ATOM feed data in your cells that you may have gathered 
 
 }}}
 
-You can strip out the elements that your interested in from any XML or ATOM feed and create an array of those elements values for further processing.  In the above example, I only want the lccn id and title for all the **entry** records.  This is useful when working with the http://chroniclingamerica.loc.gov API or any XML or ATOM feed.
+You can strip out the elements that you're interested in from any XML or ATOM feed and create an array of those elements values for further processing.  In the above example, I only want the lccn id and title for all the **entry** records.  This is useful when working with the http://chroniclingamerica.loc.gov API or any XML or ATOM feed.
 
 {{{
 forEach(value.split("<entry>"), v, v.partition("<id>info:lccn/")[2].partition("</id>")[0]+
@@ -462,7 +462,7 @@ The canonical recipe for stuff like this is to Move Column of interest to the be
 
 === Facet and Count duplicate patterns found in a cell value at each row ===
 
-With strings that have duplicate words in them such as "Beef, Ground Beef", you may wish to see a count of the duplicates in each column's row.  Using value.ngram(1) only separates the words, but doesn't give a count.  So, first, standardize spacing in the cell value or find good alternate separation chars to use on your particular pattern if needed, and perhaps clean up spaces with GREL tranform of
+With strings that have duplicate words in them such as "Beef, Ground Beef", you may wish to see a count of the duplicates in each column's row.  Using value.ngram(1) only separates the words but doesn't give a count.  So, first, standardize spacing in the cell value or find good alternate separation chars to use on your particular pattern if needed, and perhaps clean up spaces with GREL transform of
 {{{
 value.replace(/\s+/,' ')
 }}}
@@ -502,7 +502,7 @@ filter(row.columnNames,cn,isNonBlank(if(row.record.fromRowIndex==row.index,row.r
 
 === Create a new column based on the value of "Star" or "Flag" ===
 
-Starring or Flagging rows is a handy way of accumulating insights based on many different facets about messy data.  Create a new column based on the Star, use:
+Starring or Flagging rows is a handy way of accumulating insights based on many different facets of messy data.  Create a new column based on the Star, use:
 {{{
  if(row.starred, "yes", "no")
 }}}
@@ -553,7 +553,7 @@ forEach(filter(row.columnNames, v, v.match(/(colname1|colname2|colname3|colname4
 
 === forNonBlank ===
 
-Sometimes the cells in a column are not uniform, but your expression has to be flexible enough to handle them all. One case of nonuniformity is that the strings in the cells are not all of the same length, e.g., 3 cells in a column might contain
+Sometimes the cells in a column are not uniform, but your expression has to be flexible enough to handle them all. One case of nonuniformity is that the strings in the cells are not all of the same lengths, e.g., 3 cells in a column might contain
 
 {{{
   200810
@@ -587,7 +587,7 @@ What forNonBlank does is test its first argument and decides what to do based on
 
 While OpenRefine offers a convenient way to fix encoding issues with the "reinterpret" GREL command, it also helps you find where these problems could be since they can be hidden if most of the content has been properly decoded.
 
-To do this, there is a special numeric facet called "Unicode charcode Facet" that generates a distribution of which unicode characters are used in a particular column. That distribution will allow you to spot outliers, meaning characters that are used infrequently and that might suggest encoding issues. You can use that char distribution facet to 'scan' and inspect the values for yourself and then fix their encoding with the 'reinterpret' GREL function.
+To do this, there is a special numeric facet called "Unicode charcode Facet" that generates a distribution of which Unicode characters are used in a particular column. That distribution will allow you to spot outliers, meaning characters that are used infrequently and that might suggest encoding issues. You can use that char distribution facet to 'scan' and inspect the values for yourself and then fix their encoding with the 'reinterpret' GREL function.
 
 === Replacing diacritic (accent) characters
 Boris Villazón -> Boris Villazon
@@ -596,7 +596,7 @@ See Jython use case [[Extending-Jython-with-pypi-modules]]
 
 === "AÃ¯n TÃ©muchent" ---> "Aïn Témuchent" ===
 
-Sometimes content is aggregated from various sources and some where improperly decoded. This results in strings that contain 'garbled' content in the form of weird spurious characters. Fixing that is normally a very tedious and time consuming process, but OpenRefine contains a handy GREL command specifically for that
+Sometimes content is aggregated from various sources and somewhere improperly decoded. This results in strings that contain 'garbled' content in the form of weird spurious characters. Fixing that is normally a very tedious and time-consuming process, but OpenRefine contains a handy GREL command specifically for that
 
 {{{
   value.reinterpret("utf-8")
@@ -604,7 +604,7 @@ Sometimes content is aggregated from various sources and some where improperly d
 
 that does exactly that.
 
-As a tip, if you see two weird characters where you think there should be one, try reinterpreting with "utf-8" which normally solves it. Other encoding values that are useful to try are "latin-1" (for european content), "Big5" (for chinese content"), etc. You can get a list of all the supported encodings [[here|http://java.sun.com/j2se/1.5.0/docs/guide/intl/encoding.doc.html]].  Re-encoding can also be done outside of OpenRefine with text tools such as PSPad, Notepad++, etc.
+As a tip, if you see two weird characters where you think there should be one, try reinterpreting with "utf-8" which normally solves it. Other encoding values that are useful to try are "latin-1" (for European content), "Big5" (for Chinese content"), etc. You can get a list of all the supported encodings [[here|http://java.sun.com/j2se/1.5.0/docs/guide/intl/encoding.doc.html]].  Re-encoding can also be done outside of OpenRefine with text tools such as PSPad, Notepad++, etc.
 
 === Spot Values Potentially Placed in the wrong Column ===
 
@@ -696,9 +696,9 @@ This gets the 2nd through 4th row of the Record array
     index > Edit column > Move column to beginning
 }}}
 
-3. Edit the cell in first row of the 'index' column to have some value in it. It could be anything, e.g. 'first'.
+3. Edit the cell in the first row of the 'index' column to have some value in it. It could be anything, e.g. 'first'.
 
-4. Change to 'Record' mode by clicking 'Show as: records' link (top left of project).
+4. Change to 'Record' mode by clicking 'Show as: records' link (top left of the project).
 
     This should create you a single record based on the index column only having a value in the first row.
 
