@@ -12,6 +12,10 @@ From the top level directory in the OpenRefine application you can build, test a
 
 If you are working from the Windows command line you must also install a Java JDK, and [set the JAVA_HOME environment variable](http:confluence.atlassian.com/display/DOC/Setting+the+JAVA\_HOME+Variable+in+Windows) (please ensure it points to the JDK, and not the JRE) and the MVN\_HOME environment variable. You may need to reboot your machine after setting these environment variables. If you receive a message <tt>Could not find the main class: com.google.refine.Refine. Program will exit.</tt> it is likely <tt>JAVA_HOME</tt> is not set correctly.
 
+Ensure that you set your MAVEN_HOME environment variable, for example:
+
+```MAVEN_HOME=E:\Downloads\apache-maven-3.5.4-bin\apache-maven-3.5.4\```
+
 NOTE: You can use Maven directly, but running some goals in isolation might fail (try adding the `compile test-compile` goals in your invocation if that is the case).
 
 To see what functions are supported by OpenRefine's build system, type
