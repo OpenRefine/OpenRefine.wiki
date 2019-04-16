@@ -10,7 +10,7 @@ Where to start?
 Love it so much?
 
 * [[Join in|How To Participate]] with the development or help spread the meme about OpenRefine.
-* [[Get the development version|Get Development Version]] so you can play with all the latest and greatest features, but if you are not afraid of bugs.
+* [[Build OpenRefine From Source|Building-OpenRefine-From-Source]] so you can play with all the latest and greatest features, but if you are not afraid of bugs.
 
 =Feature Areas=
 
