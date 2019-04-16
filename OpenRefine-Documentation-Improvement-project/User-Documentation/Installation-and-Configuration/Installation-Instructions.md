@@ -93,4 +93,4 @@ new bugs as well.
 
 The installation process for the Development version is more complex as the software has not been prepared for general distribution.
 
-* [Step-by-step to get & build the development version](Get-Development-Version).
+* [Step-by-step to get & build the development version](Building-OpenRefine-From-Source).
