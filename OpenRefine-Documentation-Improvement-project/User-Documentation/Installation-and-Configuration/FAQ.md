@@ -130,6 +130,11 @@ Here is some further discussion and a project:
 * https://groups.google.com/group/openrefine-dev/browse_thread/thread/33374842ccfebfcd#
 * https://github.com/dfhuynh/grefine-proxy
 
+### Can I run OpenRefine headless without a browser and what options are there?
+In refine.ini you can add the following:
+
+`JAVA_OPTIONS=-Drefine.headless=true`
+
 ### cross() function does not work for me
 
 You might be missing a few steps that need to be performed before you can use the `cross()` function
