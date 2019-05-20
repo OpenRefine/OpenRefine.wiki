@@ -110,12 +110,35 @@ When that command is applied, the result is
 |lamp|mary|50 Broadway Ave.|
 |clock|john|120 Main St.|
 
-To extract more than one value from the result of a cross, combine with the {{{forEach()}}} function to iterate over the array and the {{{forNonBlank()}}} function to prevent errors caused by null values present in the looked up column, e.g.
+====Advanced cross() usage====
+* To perform a cross or lookup between 2 columns (B and C) in the same project, you can create a new column "match" based on the expression using forEach() , retrieve the value in A when they match, and then join() the produced arrays, as in this example:
+
+Original:
+{{{
+A   B          C 
+098 11079851   11079851
+110 11089385   25853201
+118 11089385   22412115
+798 11079851   22412115
+}}}
+GREL:
+{{{
+forEach(cross(cell,"my_project","C"),v,v.cells["A"].value).join(',')
+}}}
+Result:
+{{{
+A   B          match      C 
+098 11079851              11079851
+110 11089385   098        25853201
+118 11089385   118,798    22412115
+798 11079851              22412115
+}}}
+* Combine with the {{{forEach()}}} function to iterate over the array and the {{{forNonBlank()}}} function to prevent errors caused by null values present in the looked up column, e.g.
 
 {{{
   forEach(cell.cross("My Address Book", "friend"),r,forNonBlank(r.cells["address"].value,v,v,"")).join("|")
 }}}
-
+ 
 ===facetCount(choiceValue, string facetExpression, string columnName)===
 
 Returns the facet count corresponding to the given choice value
