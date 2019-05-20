@@ -111,7 +111,7 @@ When that command is applied, the result is
 |clock|john|120 Main St.|
 
 ====Advanced cross() usage====
-* To perform a cross or lookup between 2 columns (B and C) in the same project, you can create a new column "match" based on the expression using forEach() , retrieve the value in A when they match, and then join() the produced arrays, as in this example:
+* To perform a cross or lookup between 2 columns (B and C) in the same project, you can create a new column "match" based on the expression using {{{forEach()}}} , retrieve the value in A when they match, and then {{{join()}}} the produced arrays, as in this example:
 
 Original:
 {{{
