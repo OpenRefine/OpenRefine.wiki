@@ -5,7 +5,7 @@ Where to start?
 * [[How to install and run|Installation Instructions]] ([[Upgrading from Google Refine|https://github.com/OpenRefine/OpenRefine/wiki/Upgrading-To2p0]])
 * [[How to use|User Guide]]
 * [[Allocating more memory|FAQ:-Allocate-More-Memory]]
-* A [[Google Chrome extension for GitHub-Wiki-Search|https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en]] will help you search our wiki.
+* Search our Wiki - type search terms in black bar along top, then choose "Wiki" from results listing (not "Code").
 
 Love it so much?
 
