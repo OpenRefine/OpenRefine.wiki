@@ -500,6 +500,10 @@ records:
 filter(row.columnNames,cn,isNonBlank(if(row.record.fromRowIndex==row.index,row.record.cells[cn].value.join(""),null)))
 }}}
 
+=== Count blank values in each column ===
+{{{
+filter(row.columnNames,cn,isBlank(cells[cn].value))
+}}}
 === Create a new column based on the value of "Star" or "Flag" ===
 
 Starring or Flagging rows is a handy way of accumulating insights based on many different facets of messy data.  Create a new column based on the Star, use:
