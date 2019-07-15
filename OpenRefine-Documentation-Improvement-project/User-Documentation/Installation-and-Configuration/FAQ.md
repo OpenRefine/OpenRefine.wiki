@@ -149,3 +149,6 @@ When importing large data files, it may happen that OpenRefine consumes all avai
 {{https://imgur.com/sTV6Vpv.jpeg|Memory usage: 100%}}
 * It may help to [increase the amount of memory](FAQ%3A-Allocate-More-Memory) available to OpenRefine.
 * It may also help to uncheck the "Parse cell text into numbers, dates, ..." option in the import preview. 
+
+### WARNING about Python/Jython illegal reflective access operation has occurred
+This might happen if you are using Python 3+ and not Python 2.7+ because of our use of Jython 2.7.1 library which does not currently support Python 3+.  You will have to set your default Python environment temporarily to Python 2.7+ to use OpenRefine successfully.  On Windows, this can be done by temporarily modifying your PATH environment variable to include the location where you have Python 2.7+ installed instead of where Python 3+ is installed.
