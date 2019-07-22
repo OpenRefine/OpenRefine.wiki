@@ -59,7 +59,12 @@ Nomisma provides data about numismatics:
 * [[Blog post|https://numishare.blogspot.co.uk/2017/10/nomisma-launches-openrefine.html]]
 * [[Endpoint|http://nomisma.org/apis/reconcile]]
 
+===Ordnance Survey===
+Ordnance Survey is a national cartographic institution in the UK, which used to provide a reconciliation endpoint.
 
+* [[Documentation|http://data.ordnancesurvey.co.uk/docs/reconciliation]]
+* [[Tutorial|https://johngoodwin225.wordpress.com/2013/04/25/ordnance-survey-linked-data-and-the-reconciliation-api/]]
+* [[Example endpoint for UK postcodes|http://data.ordnancesurvey.co.uk/datasets/code-point-open/apis/reconciliation]]
 
 ==Local services==
 
@@ -108,11 +113,6 @@ The Freebase Reconciliation Service has been deprecated in June 2015 and was shu
 [[http://reconcile.freebaseapps.com/]]
 
 [[https://developers.google.com/freebase/v1/reconciliation-overview?hl=en]]
-
-===Ordnance Survey===
-Ordnance Survey is a national cartographic institution in the UK, which used to provide a reconciliation endpoint.
-
-* [[Documentation|https://web.archive.org/web/20160720020129/http://data.ordnancesurvey.co.uk/docs/reconciliation]]
 
 ===Talis Kasabi===
 The Kasabi reconciliation services used to provide reconciliation against any database published on the Kasabi platform. [[Former documentation|https://web.archive.org/web/20120525002556/http://kasabi.com/doc/api/reconciliation]].
