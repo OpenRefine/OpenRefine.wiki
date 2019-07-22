@@ -60,7 +60,7 @@ Nomisma provides data about numismatics:
 * [[Endpoint|http://nomisma.org/apis/reconcile]]
 
 ===Ordnance Survey===
-Ordnance Survey is a national cartographic institution in the UK, which used to provide a reconciliation endpoint.
+Ordnance Survey is a national cartographic institution in the UK, which provides reconciliation endpoints for various datasets.
 
 * [[Documentation|http://data.ordnancesurvey.co.uk/docs/reconciliation]]
 * [[Tutorial|https://johngoodwin225.wordpress.com/2013/04/25/ordnance-survey-linked-data-and-the-reconciliation-api/]]
