@@ -66,6 +66,12 @@ Ordnance Survey is a national cartographic institution in the UK, which provides
 * [[Tutorial|https://johngoodwin225.wordpress.com/2013/04/25/ordnance-survey-linked-data-and-the-reconciliation-api/]]
 * [[Example endpoint for UK postcodes|http://data.ordnancesurvey.co.uk/datasets/code-point-open/apis/reconciliation]]
 
+===FundRef===
+[[The FundRef Reconciliation Service|https://www.crossref.org/labs/fundref-reconciliation-service/]] is designed to help publishers (or anybody) more easily clean-up their funder data and map it to the FundRef Registry. It was built on  FundRef Metadata Search.
+
+* [[Documentation|https://www.crossref.org/labs/fundref-reconciliation-service/]]
+* [[Endpoint|http://recon.labs.crossref.org/reconcile]]
+
 ==Local services==
 
 You can run software alongside OpenRefine to provide other reconciliation services, using data stored in various formats.
@@ -117,9 +123,6 @@ The Freebase Reconciliation Service has been deprecated in June 2015 and was shu
 ===Talis Kasabi===
 The Kasabi reconciliation services used to provide reconciliation against any database published on the Kasabi platform. [[Former documentation|https://web.archive.org/web/20120525002556/http://kasabi.com/doc/api/reconciliation]].
 [[They suggest some alternatives|http://blog.kasabi.com/2012/07/30/so-long-and-thanks-for-all-the-data/]]
-
-===FundRef===
-[[The FundRef Reconciliation Service|http://labs.crossref.org/fundref-reconciliation-service]] was designed to help publishers (or anybody) more easily clean-up their funder data and map it to the FundRef Registry. It was built on  FundRef Metadata Search.
 
 ==Wish List==
 
