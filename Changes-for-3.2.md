@@ -5,6 +5,7 @@
 * Items suggested by auto-complete can now be clicked with the middle button, which opens their URL in a new tab ([#1934](https://github.com/OpenRefine/OpenRefine/issues/1934))
 * Reconciliation previews are now shown when hovering the candidate (no click is needed). Clicking the candidate opens its page in a new tab. It is possible to disable this feature for matched cells by adding `cell-ui.previewMatchedCells=false` in the preferences. ([#1943](https://github.com/OpenRefine/OpenRefine/issues/1943))
 * A "Select all/None" button was added when importing multi-sheet Excel ([#1974](https://github.com/OpenRefine/OpenRefine/issues/1974))
+* New customized facets available in the "All" menu: facet by blank, non-blank values per column and non-blank records per column ([#1977](https://github.com/OpenRefine/OpenRefine/issues/1977))
 
 ## Wikidata
 * References in the Wikidata schema can be copied across statements and items ([#1912](https://github.com/OpenRefine/OpenRefine/issues/1912))
