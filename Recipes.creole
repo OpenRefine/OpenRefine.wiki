@@ -486,7 +486,7 @@ for x in v[:]: # makes a slice copy of the entire list
 
 === Count non-blank values in each column ===
 
-Facet->Custom text facet (from any column in the project)
+In OpenRefine 3.2 and later these facets are available in the menu ("All" > "Facet"). For OpenRefine 3.1 and earlier use Facet > Custom text facet (from any column in the project)
 
 rows:
 
