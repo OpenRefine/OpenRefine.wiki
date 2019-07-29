@@ -4,11 +4,11 @@
 * The "Uses values as identifiers" operation now accepts cells with RDF uris instead of just identifiers, using the `identifierSpace` declared by the reconciliation service ([#1953](https://github.com/OpenRefine/OpenRefine/issues/1953))
 * Items suggested by auto-complete can now be clicked with the middle button, which opens their URL in a new tab ([#1934](https://github.com/OpenRefine/OpenRefine/issues/1934))
 * Reconciliation previews are now shown when hovering the candidate (no click is needed). Clicking the candidate opens its page in a new tab. It is possible to disable this feature for matched cells by adding `cell-ui.previewMatchedCells=false` in the preferences. ([#1943](https://github.com/OpenRefine/OpenRefine/issues/1943))
-* A "Select all/None" button was added when importing multi-sheet Excel ([#1974](1974))
+* A "Select all/None" button was added when importing multi-sheet Excel ([#1974](https://github.com/OpenRefine/OpenRefine/issues/1974))
 
 ## Wikidata
 * References in the Wikidata schema can be copied across statements and items ([#1912](https://github.com/OpenRefine/OpenRefine/issues/1912))
-* The language codes supported by the Wikidata extension have been updated ([#1933](1933))
+* The language codes supported by the Wikidata extension have been updated ([#1933](https://github.com/OpenRefine/OpenRefine/issues/1933))
 * Reconciliation features are updated when creating new items with the Wikidata extension ([#1887](https://github.com/OpenRefine/OpenRefine/issues/1887))
 * The date precisions supported in the Wikidata schema have been updated to match those supported by Wikidata ([#1944](https://github.com/OpenRefine/OpenRefine/issues/1944))
 * A caching bug in the statement value rendering of the Wikidata extension has been fixed ([#2046](https://github.com/OpenRefine/OpenRefine/issues/2046))
@@ -25,7 +25,7 @@
 * Reconciliation candidates are sorted by decreasing score even if the reconciliation service does not enforce that ([#1913](https://github.com/OpenRefine/OpenRefine/issues/1913))
 * A data corruption bug introduced by reconciliation services which do not expose `identifierSpace` and `schemaSpace` was fixed ([#1936](https://github.com/OpenRefine/OpenRefine/issues/1936))
 * Spaces in the path to OpenRefine's data directory are now allowed ([#1623](https://github.com/OpenRefine/OpenRefine/issues/1623))
-* A bug (introduced in 3.2-beta) in cell value serialization which saved every value as a string was fixed ([#2008](2008), [#1996](1996))
+* A bug (introduced in 3.2-beta) in cell value serialization which saved every value as a string was fixed ([#2008](https://github.com/OpenRefine/OpenRefine/issues/2008), [#1996](https://github.com/OpenRefine/OpenRefine/issues/1996))
 * A bug (introduced in 3.2-beta) in Excel importing was fixed ([#1981](https://github.com/OpenRefine/OpenRefine/issues/1981), [#1984](https://github.com/OpenRefine/OpenRefine/issues/1984))
 * A bug (introduced in 3.2-beta) in JSON history extraction was fixed ([#1990](https://github.com/OpenRefine/OpenRefine/issues/1990))
 * A bug in column removal was fixed ([#2041](https://github.com/OpenRefine/OpenRefine/issues/2041))
