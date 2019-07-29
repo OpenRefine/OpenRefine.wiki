@@ -25,8 +25,6 @@ Within this operational context, Jupyter provides two standardised mechanisms fo
 
 To install OpenRefine support within a Jupyter notebook server, see [`betatim/openrefineder`](https://github.com/betatim/openrefineder). That repository has been "Binderised" so you can use it to build and launch a container on MyBinder that runs Jupyter notebooks and OpenRefine.
 
-By default, the OpenRefine service is created with a dynamically allocated port number that cannot be directly introspected from the notebook environment.
-
 
 ### As a Backend Service
 
