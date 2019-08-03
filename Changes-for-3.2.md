@@ -8,6 +8,8 @@
 * New customized facets available in the "All" menu: facet by blank, non-blank values per column and non-blank records per column ([#1977](https://github.com/OpenRefine/OpenRefine/issues/1977))
 
 ## Wikidata
+* Wikidata upload is twice faster ([#2061](https://github.com/OpenRefine/OpenRefine/pull/2061))
+* Labels and descriptions can be added without overwriting existing ones ([#2063](https://github.com/OpenRefine/OpenRefine/issues/2063))
 * References in the Wikidata schema can be copied across statements and items ([#1912](https://github.com/OpenRefine/OpenRefine/issues/1912))
 * The language codes supported by the Wikidata extension have been updated ([#1933](https://github.com/OpenRefine/OpenRefine/issues/1933))
 * Reconciliation features are updated when creating new items with the Wikidata extension ([#1887](https://github.com/OpenRefine/OpenRefine/issues/1887))
@@ -15,6 +17,7 @@
 * A caching bug in the statement value rendering of the Wikidata extension has been fixed ([#2046](https://github.com/OpenRefine/OpenRefine/issues/2046))
 * Adding multiple labels in the same language on an item in the Wikidata extension no longer fails ([#1917](https://github.com/OpenRefine/OpenRefine/issues/1917))
 * Editing Wikidata as an anonymous user when login cookies are invalidated can no longer happen ([#2064](https://github.com/OpenRefine/OpenRefine/issues/2064))
+* Incompatibility between schema export and QuickStatements export was resolved ([#2097](https://github.com/OpenRefine/OpenRefine/issues/2097))
 
 ## GREL
 * The `cross` function outputs more informative error messages ([#1976](https://github.com/OpenRefine/OpenRefine/issues/1976))
