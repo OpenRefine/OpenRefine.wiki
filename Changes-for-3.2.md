@@ -8,7 +8,7 @@
 * New customized facets available in the "All" menu: facet by blank, non-blank values per column and non-blank records per column ([#1977](https://github.com/OpenRefine/OpenRefine/issues/1977))
 
 ## Wikidata
-* Wikidata upload is twice faster ([#2061](https://github.com/OpenRefine/OpenRefine/pull/2061))
+* Wikidata upload is twice as fast ([#2061](https://github.com/OpenRefine/OpenRefine/pull/2061))
 * Labels and descriptions can be added without overwriting existing ones ([#2063](https://github.com/OpenRefine/OpenRefine/issues/2063))
 * References in the Wikidata schema can be copied across statements and items ([#1912](https://github.com/OpenRefine/OpenRefine/issues/1912))
 * The language codes supported by the Wikidata extension have been updated ([#1933](https://github.com/OpenRefine/OpenRefine/issues/1933))
