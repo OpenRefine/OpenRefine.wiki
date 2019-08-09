@@ -98,19 +98,29 @@ http://foo.com/bar/reconcile?queries={ "q0" : { "query" : "foo" }, "q1" : { "que
 
 "q0" and "q1" can be arbitrary strings. They will be used to key the results returned.
 
+For larger data, it can make sense to use POST requests instead of GET:
+
+```
+curl -X POST -d 'queries={ "q0" : { "query" : "foo" }, "q1" : { "query" : "bar" } }' http://foo.com/bar/reconcile
+```
+
+OpenRefine uses POST for all requests, so make sure your service supports the format above.
+
 ### **DEPRECATED** Single Query Mode
 
 A call to a reconciliation service API for a single query looks like either of these:
 
 ```
 http://foo.com/bar/reconcile?query=...string...
-  http://foo.com/bar/reconcile?query={...json object literal...}
+http://foo.com/bar/reconcile?query={...json object literal...}
 ```
 
 If the query parameter is a string, then it's an abbreviation of <tt>query={"query":...string...}</tt>. Here are two live examples:
 
 1. [https://tools.wmflabs.org/openrefine-wikidata/en/api?query=boston](https://tools.wmflabs.org/openrefine-wikidata/en/api?query=boston)
 2. [https://tools.wmflabs.org/openrefine-wikidata/en/api?query={%22query%22:%22boston%22,%22type%22:%22Q515%22}](https://tools.wmflabs.org/openrefine-wikidata/en/api?query={%22query%22:%22boston%22,%22type%22:%22Q515%22})
+
+### Query JSON Object
 
 The query json object literal has a few fields
 
