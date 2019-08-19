@@ -5,7 +5,7 @@ OpenRefine is a desktop application in that you download it, install it, and run
 ### Requirements
 1. **Java JRE installed**  (If you are running a 64 bit operating system, then it's recommended that you install 64 bit Java)
 
-2. **A Supported OS**:  Windows, Linux, OSX
+2. **A Supported OS**:  Windows, Linux, macOS
 
 NOTE: On Windows we do NOT support Cygwin, MSYS2, or Git Bash for running OpenRefine, instead just use Windows Terminal
 
@@ -76,7 +76,7 @@ By default (and for security reasons) Refine only listens to TCP requests coming
   ./refine -i 0.0.0.0
 ```
 
-On Mac OS X, you can add a specific entry to the Info.plist file located within the app bundle 
+On macOS, you can add a specific entry to the Info.plist file located within the app bundle 
 
 (`/Applications/OpenRefine.app/Contents/Info.plist`):
 
