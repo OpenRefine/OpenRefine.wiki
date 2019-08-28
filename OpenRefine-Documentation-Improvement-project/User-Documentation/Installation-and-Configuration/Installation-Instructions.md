@@ -56,6 +56,15 @@ NOTE: On Windows we do NOT support Cygwin, MSYS2, or Git Bash for running OpenRe
 
 If you use Yosemite you will need to install [Java for OS X 2014-001](http://support.apple.com/kb/DL1572) first. 
 
+#### Obtaining server logs on Mac
+
+Sometimes it is useful to access the OpenRefine server logs to understand the cause of an issue. Here are the steps to run OpenRefine in a terminal on MacOS:
+* Find the OpenRefine app/icon in Finder
+* Ctrl+Click on the icon and select "Show Package Contents" from the context menu that displays
+* This should open a new Finder menu showing a folder called "Contents" - navigate into this folder then into the "MacOS" folder
+* Ctrl+Click on "JavaAppLauncher"
+* Choose 'Open With' from menu, and select "Terminal" 
+
 ### Linux
 **Install / Run:** Once you have downloaded the ```tar.gz``` file, open a shell and type
 
