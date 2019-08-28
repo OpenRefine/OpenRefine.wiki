@@ -156,6 +156,7 @@ This page list tutorials and resources developed outside the OpenRefine wiki. It
   + [Benutzerdefinierter Datenexport](https://web.archive.org/web/20170625193448/http://pushthings4ward.com/tutorials/openrefine_12.html)
   + [Hintergrundrauschen ausblenden](https://web.archive.org/web/20170625193448/http://pushthings4ward.com/tutorials/openrefine_13.html)
   + [Die Replace Funktion](https://web.archive.org/web/20170625193448/http://pushthings4ward.com/tutorials/openrefine_14.html)
++ [Tutorials mit Daten aus der Geschichtswissenschaft | histHub.ch](https://histhub.ch/tag/openrefine)
 
 # French
 + [Exemples d'usages d'OpenRefine sur le Wiki Bibliopedia](http://bibliopedia.fr/wiki/OpenRefine)
