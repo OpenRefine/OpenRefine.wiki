@@ -107,6 +107,10 @@ Returns the string obtained by replacing {{{f}}} with {{{r}}} in {{{s}}}. {{{f}}
 
 For a simple example, {{{replace("The cow jumps over the moon and moos", "oo", "ee")}}} returns the string {{{The cow jumps over the meen and mees}}}.
 
+**NOTE:** Replace does not work with {{{null}}} since {{{null}}} is not actually a string.  So, you can either:
+# create a facet for null-values and then edit, and change the expression of {{{value}}} to the string you want to replace the nulls with, such as {{{"new"}}}
+# or you Edit cells -> Transform and then apply an expression like {{{if(value==null,'new',value)}}}
+
 More info on [[Regex|Understanding-Regular-Expressions]]
 
 ===replaceChars(string s, string f, string r)===
