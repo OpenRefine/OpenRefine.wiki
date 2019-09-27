@@ -14,9 +14,9 @@ For a string holding longitude/latitude information in the format XX degrees, XX
 
 {{{
    forNonBlank(value[0,2], v, v.toNumber(), 0) +
-   forNonBlank(value[2,4], v, v.toNumber()/60, 0) +
-   forNonBlank(value[4,6], v, v.toNumber()/3600, 0) +
-   forNonBlank(value[6,8], v, v.toNumber()/360000, 0)
+   forNonBlank(value[2,4], v, v.toNumber()/60.0, 0) +
+   forNonBlank(value[4,6], v, v.toNumber()/3600.0, 0) +
+   forNonBlank(value[6,8], v, v.toNumber()/360000.0, 0)
 }}}
 
 ===ISBN-10===
@@ -769,5 +769,4 @@ Use Clojure as your expression language and use one of these expressions (consul
 {{{
 (.toURI (java.net.URL. value))
 }}}
-
 
