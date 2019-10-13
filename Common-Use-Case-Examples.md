@@ -16,7 +16,7 @@ A table with duplicated rows. Duplicated rows only containing one unique propert
 
 ### Desired Result
 
-- Coma separating image links into one column
+- Comma separating image links into one column
 - Removing duplicate columns
 
 ### Approach
