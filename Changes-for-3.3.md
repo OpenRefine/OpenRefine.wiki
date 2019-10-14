@@ -44,15 +44,18 @@ This applies to the following commands (where the `csrf_token` can be supplied e
 * `add-column-by-fetching-urls`;
 * `add-column`;
 * `apply-operations`;
+* `annotate-one-row`;
 * `annotate-rows`;
 * `blank-down`;
 * `cancel-processes`;
 * `cancel-importing-job`;
 * `create-importing-job`;
 * `delete-project`;
+* `denormalize`;
 * `edit-one-cell`;
 * `extend-data`;
 * `fill-down`;
+* `guess-types-of-columns`;
 * `join-multi-value-cells`;
 * `key-value-columnize`;
 * `log-expression`;
@@ -60,19 +63,26 @@ This applies to the following commands (where the `csrf_token` can be supplied e
 * `move-column`;
 * `open-workspace-dir`;
 * `preview-expression`;
+* `preview-extend-data`;
 * `reconcile`;
+* `recon-clear-one-cell`;
 * `recon-clear-similar-cells`;
 * `recon-copy-across-columns`;
 * `recon-discard-judgments`;
+* `recon-judge-one-cell`;
 * `recon-judge-similar-cells`;
 * `recon-mark-new-topics`;
 * `recon-match-best-candidates`;
 * `recon-match-specific-topic`;
 * `recon-use-values-as-identifiers`;
+* `rename-project`;
 * `remove-column`;
 * `remove-rows`;
 * `reorder-columns`;
 * `reorder-rows`;
+* `set-preference`;
+* `set-project-metadata` (previously known as `set-metaData`);
+* `set-project-tags`;
 * `split-column`;
 * `split-multi-value-cells`;
 * `text-transform`;
@@ -95,6 +105,7 @@ The following commands can still be used with POST but do not require CSRF token
 * `get-all-preferences`;
 * `get-importing-configuration`;
 * `get-importing-job-status`;
+* `get-rows`;
 * `load-language`.
 
 The following commands used to be accessible with both POST and GET, they are now GET-only:
