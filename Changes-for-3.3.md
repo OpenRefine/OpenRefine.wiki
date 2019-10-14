@@ -1,3 +1,50 @@
 ## New features
 
+* A new menu for joining (concatenating) columns has been added ([#2109](https://github.com/OpenRefine/OpenRefine/issues/2109))
+* Commonly used fields in dialogs now have autofocus ([#2130](https://github.com/OpenRefine/OpenRefine/issues/2130))
+* The Wikidata extension now supports adding dates with custom calendars ([#2136](https://github.com/OpenRefine/OpenRefine/issues/2136))
+
 ## Bug fixes
+* The scatterplot facet was fixed ([#2117](https://github.com/OpenRefine/OpenRefine/issues/2117))
+* Clustering no longer returns clusters with single values ([#2152](https://github.com/OpenRefine/OpenRefine/issues/2152))
+* Changing the UI language works again ([#2158](https://github.com/OpenRefine/OpenRefine/issues/2158))
+* A bug in the reconciliation dialog which discarded property identifiers when a custom type was selected after them was fixed ([#2166](https://github.com/OpenRefine/OpenRefine/issues/2166))
+* OpenRefine now sends the selected reconciliation type as part of the suggest API instead of the default Freebase type ([#2168](https://github.com/OpenRefine/OpenRefine/issues/2168))
+* The data extension dialog uses the correct view URL pattern to generate URLs for reconciled entities ([#2177](https://github.com/OpenRefine/OpenRefine/issues/2177))
+
+## Vulnerabilities
+* A cross-site scripting vulnerability in the database extension was fixed ([#2151](https://github.com/OpenRefine/OpenRefine/pull/2151))
+* Cross-Site Request Forgery (CSRF) protection was added to POST API endpoints. If you rely on OpenRefine's server API you will need to adapt your calls accordingly, see below ([#2164](https://github.com/OpenRefine/OpenRefine/issues/2164))
+
+## For developers
+* HTTP calls in data extension tests are now mocked ([#1904](https://github.com/OpenRefine/OpenRefine/issues/1904))
+* Tests were reogranized into their correct packages (the same as the class being tested) ([#2133](https://github.com/OpenRefine/OpenRefine/issues/2133))
+
+## CSRF protection changes
+To protect users from alteration of their workspace by other websites and other exploits, we have added Cross-Site Request Forgery (CSRF) protection to API commands which use the POST method. This means that before calling these POST methods, you need to obtain a CSRF token using the dedicated command:
+
+`GET command/core/get-csrf-token`
+
+This returns a token in a JSON response:
+
+```
+{
+    "token": "WdzF1oUsK3KyIQYaWLJVar35mHndRrO7"
+}
+```
+
+This token must then be added as `csrf_token` parameter to any POST request which performs a state change in the backend:
+
+```
+POST command/core/open-workspace-dir
+csrf_token=WdzF1oUsK3KyIQYaWLJVar35mHndRrO7
+```
+
+This applies to the following commands (where the `csrf_token` can be supplied either as GET or POST parameter):
+*
+
+The following commands only accept `csrf_token` as GET parameter:
+*
+
+The following commands can still be used with POST but do not require CSRF tokens (although supplying one will not fail), as they do not incur a state change in the backend:
+* 
