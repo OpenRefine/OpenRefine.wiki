@@ -41,10 +41,61 @@ csrf_token=WdzF1oUsK3KyIQYaWLJVar35mHndRrO7
 ```
 
 This applies to the following commands (where the `csrf_token` can be supplied either as GET or POST parameter):
-*
+* `add-column-by-fetching-urls`;
+* `add-column`;
+* `apply-operations`;
+* `annotate-rows`;
+* `blank-down`;
+* `cancel-processes`;
+* `cancel-importing-job`;
+* `create-importing-job`;
+* `delete-project`;
+* `edit-one-cell`;
+* `extend-data`;
+* `fill-down`;
+* `join-multi-value-cells`;
+* `key-value-columnize`;
+* `log-expression`;
+* `mass-edit`;
+* `move-column`;
+* `open-workspace-dir`;
+* `preview-expression`;
+* `reconcile`;
+* `recon-clear-similar-cells`;
+* `recon-copy-across-columns`;
+* `recon-discard-judgments`;
+* `recon-judge-similar-cells`;
+* `recon-mark-new-topics`;
+* `recon-match-best-candidates`;
+* `recon-match-specific-topic`;
+* `recon-use-values-as-identifiers`;
+* `remove-column`;
+* `remove-rows`;
+* `reorder-columns`;
+* `reorder-rows`;
+* `split-column`;
+* `split-multi-value-cells`;
+* `text-transform`;
+* `toggle-starred-expression`;
+* `transpose-columns-into-rows`;
+* `transpose-rows-into-columns`;
+* `undo-redo`.
+
 
 The following commands only accept `csrf_token` as GET parameter:
-*
+* `create-project`;
+* `importing-controller` and subcommands;
+* `import-project`.
 
 The following commands can still be used with POST but do not require CSRF tokens (although supplying one will not fail), as they do not incur a state change in the backend:
-* 
+* `compute-clusters`;
+* `compute-facets`;
+* `export-project`;
+* `export-rows`;
+* `get-all-preferences`;
+* `get-importing-configuration`;
+* `get-importing-job-status`;
+* `load-language`.
+
+The following commands used to be accessible with both POST and GET, they are now GET-only:
+* `get-languages`.
