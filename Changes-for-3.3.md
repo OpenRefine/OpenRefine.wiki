@@ -33,7 +33,7 @@ This returns a token in a JSON response:
 }
 ```
 
-This token must then be added as `csrf_token` parameter to any POST request which performs a state change in the backend:
+This token must then be added as `csrf_token` parameter to any POST request which performs a state change in the backend or perform other side-effects:
 
 ```
 POST command/core/open-workspace-dir
