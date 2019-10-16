@@ -14,14 +14,14 @@
 
 ## Vulnerabilities
 * A cross-site scripting vulnerability in the database extension was fixed ([#2151](https://github.com/OpenRefine/OpenRefine/pull/2151))
-* Cross-Site Request Forgery (CSRF) protection was added to POST API endpoints. If you rely on OpenRefine's server API you will need to adapt your calls accordingly, see below ([#2164](https://github.com/OpenRefine/OpenRefine/issues/2164))
+* [Cross-Site Request Forgery (CSRF)](https://en.wikipedia.org/wiki/Cross-site_request_forgery) protection was added to POST API endpoints. If you rely on OpenRefine's server API you will need to adapt your calls accordingly, see below ([#2164](https://github.com/OpenRefine/OpenRefine/issues/2164))
 
 ## For developers
 * HTTP calls in data extension tests are now mocked ([#1904](https://github.com/OpenRefine/OpenRefine/issues/1904))
 * Tests were reogranized into their correct packages (the same as the class being tested) ([#2133](https://github.com/OpenRefine/OpenRefine/issues/2133))
 
 ## CSRF protection changes
-To protect users from alteration of their workspace by other websites and other exploits, we have added Cross-Site Request Forgery (CSRF) protection to API commands which use the POST method. This means that before calling these POST methods, you need to obtain a CSRF token using the dedicated command:
+To protect users from alteration of their workspace by other websites and other exploits, we have added [Cross-Site Request Forgery (CSRF)](https://en.wikipedia.org/wiki/Cross-site_request_forgery) protection to API commands which use the POST method. This means that before calling these POST methods, you need to obtain a CSRF token using the dedicated command:
 
 `GET command/core/get-csrf-token`
 
