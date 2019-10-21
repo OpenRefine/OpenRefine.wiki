@@ -11,6 +11,9 @@
 * A bug in the reconciliation dialog which discarded property identifiers when a custom type was selected after them was fixed ([#2166](https://github.com/OpenRefine/OpenRefine/issues/2166))
 * OpenRefine now sends the selected reconciliation type as part of the suggest API instead of the default Freebase type ([#2168](https://github.com/OpenRefine/OpenRefine/issues/2168))
 * The data extension dialog uses the correct view URL pattern to generate URLs for reconciled entities ([#2177](https://github.com/OpenRefine/OpenRefine/issues/2177))
+* Spell checking in expression editors has been disabled ([#1970](https://github.com/OpenRefine/OpenRefine/issues/1970))
+* Layout of the table header for more verbose languages has been fixed ([#2183](https://github.com/OpenRefine/OpenRefine/issues/2183))
+* The translation of the interface was improved via [Weblate](https://hosted.weblate.org/engage/openrefine/)
 
 ## Vulnerabilities
 * A cross-site scripting vulnerability in the database extension was fixed ([#2151](https://github.com/OpenRefine/OpenRefine/pull/2151))
@@ -19,6 +22,8 @@
 ## For developers
 * HTTP calls in data extension tests are now mocked ([#1904](https://github.com/OpenRefine/OpenRefine/issues/1904))
 * Tests were reogranized into their correct packages (the same as the class being tested) ([#2133](https://github.com/OpenRefine/OpenRefine/issues/2133))
+* Jackson has been updated to the latest version 2.9.10 ([#2181](https://github.com/OpenRefine/OpenRefine/pull/2181))
+* A contributor code of conduct has been adopted ([#2102](https://github.com/OpenRefine/OpenRefine/pull/2102))
 
 ## CSRF protection changes
 To protect users from alteration of their workspace by other websites and other exploits, we have added [Cross-Site Request Forgery (CSRF)](https://en.wikipedia.org/wiki/Cross-site_request_forgery) protection to API commands which use the POST method. This means that before calling these POST methods, you need to obtain a CSRF token using the dedicated command:
