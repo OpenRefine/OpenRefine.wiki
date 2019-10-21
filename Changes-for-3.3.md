@@ -4,6 +4,10 @@
 * Commonly used fields in dialogs now have autofocus ([#2130](https://github.com/OpenRefine/OpenRefine/issues/2130))
 * The Wikidata extension now supports adding dates with custom calendars ([#2136](https://github.com/OpenRefine/OpenRefine/issues/2136))
 
+## Vulnerabilities
+* A cross-site scripting vulnerability in the database extension was fixed ([#2151](https://github.com/OpenRefine/OpenRefine/pull/2151))
+* [Cross-Site Request Forgery (CSRF)](https://en.wikipedia.org/wiki/Cross-site_request_forgery) protection was added to POST API endpoints. If you rely on OpenRefine's server API you will need to adapt your calls accordingly, see below ([#2164](https://github.com/OpenRefine/OpenRefine/issues/2164))
+
 ## Bug fixes
 * The scatterplot facet was fixed ([#2117](https://github.com/OpenRefine/OpenRefine/issues/2117))
 * Clustering no longer returns clusters with single values ([#2152](https://github.com/OpenRefine/OpenRefine/issues/2152))
@@ -14,10 +18,6 @@
 * Spell checking in expression editors has been disabled ([#1970](https://github.com/OpenRefine/OpenRefine/issues/1970))
 * Layout of the table header for more verbose languages has been fixed ([#2183](https://github.com/OpenRefine/OpenRefine/issues/2183))
 * The translation of the interface was improved via [Weblate](https://hosted.weblate.org/engage/openrefine/)
-
-## Vulnerabilities
-* A cross-site scripting vulnerability in the database extension was fixed ([#2151](https://github.com/OpenRefine/OpenRefine/pull/2151))
-* [Cross-Site Request Forgery (CSRF)](https://en.wikipedia.org/wiki/Cross-site_request_forgery) protection was added to POST API endpoints. If you rely on OpenRefine's server API you will need to adapt your calls accordingly, see below ([#2164](https://github.com/OpenRefine/OpenRefine/issues/2164))
 
 ## For developers
 * HTTP calls in data extension tests are now mocked ([#1904](https://github.com/OpenRefine/OpenRefine/issues/1904))
