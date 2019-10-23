@@ -81,7 +81,6 @@ While there's a lot of information in this wiki, there's plenty more online too.
 
 * [[RefinePro Knowledge Base for OpenRefine|http://kb.refinepro.com/]]
 * [[Tony Hirst's blog|http://blog.ouseful.info/tag/google-refine/]]
-* [[Martin Magdinier's blog|http://googlerefine.blogspot.ca/]]
 * Rod Whiteley's [[GREL Quick Reference|http://co-synergy.com/GREL%20Quick%20Reference.pdf]] (PDF)
 * Yours? [[Let us know!|http://groups.google.com/group/openrefine/]]
 
