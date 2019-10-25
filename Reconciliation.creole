@@ -103,13 +103,14 @@ The endpoint currently supports two property combinators: {{{/}}}, to concatenat
 
 They fetch the [[country (P17)|https://www.wikidata.org/wiki/Property:P17]] of an item or that of its [[parent organization (P749)|https://www.wikidata.org/wiki/Property:P17]].
 
-=== Labels, Descriptions, Aliases ===
-Terms can be accessed as follows:
+=== Labels, Descriptions, Aliases and Sitelinks ===
+They can be accessed as follows:
 
-(L for label , D for description, A for aliases)
+(L for label , D for description, A for aliases, S for sitelink)
 * {{{Len}}} for English label
 * {{{Dfi}}} for Finnish description
 * {{{Apt}}} for Portuguese aliases
+* {{{Sdewiki}} for German Wikipedia page titles
 
 The lowercase letters are Wikimedia language codes which select in which language the terms will be fetched. No language fall-back is performed when retrieving the values.
 
