@@ -3,7 +3,7 @@
 OpenRefine is a desktop application in that you download it, install it, and run it on your own computer. However, unlike most other desktop applications, it runs as a small web server on your own computer and you point your web browser at that web server in order to use Refine. So, think of Refine as a personal and private web application.
 
 ### Requirements
-1. **Java JRE installed**  (If you are running a 64 bit operating system, then it's recommended that you install 64 bit Java)
+1. [Java JRE/JDK installed](../Setting-JAVA_HOME)  (If you are running a 64 bit operating system, then it's recommended that you install 64 bit Java)
 
 2. **A Supported OS**:  Windows, Linux, macOS
 
