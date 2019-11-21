@@ -2,7 +2,7 @@
 
 1. Download OpenJDK from here: https://jdk.java.net/13/
 2. On the jdk site, click on the blue links for either **tar.gz** or **ZIP** packages for your particular OS
-3. Extract to a folder of your choice.
+3. Extract the **tar.gz** or **ZIP** file to a folder of your choice.
 4. Proceed to **Step 2** for your particular OS.
 
 # Step 2 - Configure the JAVA_HOME environment variable
