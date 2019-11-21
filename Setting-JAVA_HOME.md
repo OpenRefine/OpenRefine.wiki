@@ -11,9 +11,11 @@
 2. on Windows 10 Search just type "env" and hit the ENTER key!
 3. Then click Environment Variables... button at the bottom.
 4. The Environment Variables dialog now appears.
-5. Ensure that you have JAVA_HOME set with the value for the path of your JRE/JDK.
+5. Create a **JAVA_HOME** env variable and set the Value to the directory path of your JRE/JDK.
 
-Example Screenshot from Windows 10: (coming soon)
+Example Screenshot from Windows 10:
+ 
+![Windows 10 Environment Variables](https://user-images.githubusercontent.com/986438/69377067-1ddbc000-0c71-11ea-8e1a-86cb88195a7f.png)
 
 
 ## Mac OS
