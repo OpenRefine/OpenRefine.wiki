@@ -23,5 +23,6 @@ Example Screenshot from Windows 10:
 ...(this section needs help!  Can you help us fill it in?)...
 
 ## Linux
-...(this section needs help!  Can you help us fill it in?)...
+Reference:
+https://medium.com/@charinin/setting-java-home-environment-variable-in-ubuntu-e355c80e5b6c
 
