@@ -14,6 +14,13 @@ Examples:
 |{{{if("internationalization".length() > 10, "big string", "small string")}}}|{{{big string}}}|
 |{{{if(mod(37, 2) == 0, "even", "odd")}}}|{{{odd}}}|
 
+Nested if (switch case) example:
+{{{
+if(value == 'Place', 'http://www.example.com/Location',
+  if(value == 'Person', 'http://www.example.com/Agent',
+  if(value == 'Book', 'http://www.example.com/Publication',
+null)))
+}}}
 
 ===with(expression o, variable v, expression e)===
 
