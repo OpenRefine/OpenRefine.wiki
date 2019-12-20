@@ -1,0 +1,37 @@
+Here is a non-exhaustive list of projects which would potentially be suitable for a student over the summer.
+
+## Replace row pagination by infinite scrolling
+
+* **Difficulty:** medium
+* **Description:** When working on projects users currently view their table by pages of 5, 10, 25 or 50 rows. We would like to replace this system by a simple scrollable view, which would load the rows in the view dynamically. Various JavaScript libraries exist for this and could be reused. This is a highly requested feature that would greatly improve the tool.
+* **Expected outcomes:** no more pagination system, the grid can be scrolled through naturally
+* **Skills required/preferred:** frontend side (no changes to the Java backend should be required)
+* **Possible mentors:** [@wetneb](https://github.com/wetneb)
+* **Relevant issues:** [#1027](https://github.com/OpenRefine/OpenRefine/issues/1027), and many issues about the current pagination system: [#33](https://github.com/OpenRefine/OpenRefine/issues/33), [#570](https://github.com/OpenRefine/OpenRefine/issues/570), [#572](https://github.com/OpenRefine/OpenRefine/issues/572), [#1134](https://github.com/OpenRefine/OpenRefine/issues/1134)
+
+## Implement a SPARQL importer
+
+* **Difficulty:** easy
+* **Description:** SPARQL is a query language that can be used to get tabular data out of a triple store. It would be great if users could directly create a project from a SPARQL query to a given SPARQL endpoint without downloading the query results themselves, similarly to the existing SQL integration. There could be some interplay with reconciliation (the importer could create reconciled values directly).
+* **Expected outcomes:** a new importer would be added, either in the core software or as an extension
+* **Skills required/preferred:** this will require both backend (Java) and frontend (HTML/CSS/JS) work. Familiarity with RDF and SPARQL would also help.
+* **Possible mentors:** [@wetneb](https://github.com/wetneb)
+* **Relevant issues:** [#1212](https://github.com/OpenRefine/OpenRefine/issues/1212)
+
+## OAuth support for Wikidata extension
+
+* **Difficulty:** medium
+* **Description:** the Wikidata extension currently uses password-based authentication to upload edits to Wikidata. We would like to support OAuth as well, which would make it easier to host OpenRefine instances online for multiple users to share. This will require improving the underlying library: [Wikidata-Toolkit](https://github.com/Wikidata/Wikidata-Toolkit/).
+* **Expected outcomes:** OpenRefine can be configured to use OAuth for authentication with Wikidata (password-based login is still the default)
+* **Skills required/preferred:** primarily backend-side, so familiarity with Java is useful. Some understanding of OAuth would help but can be learnt on the fly too.
+* **Possible mentors:** [@wetneb](https://github.com/wetneb)
+* **Relevant issues:** [#1612](https://github.com/OpenRefine/OpenRefine/issues/1612), [Wikidata-Toolkit#268](https://github.com/Wikidata/Wikidata-Toolkit/issues/268)
+
+## Template
+
+* **Difficulty:** 
+* **Description:**
+* **Expected outcomes:** 
+* **Skills required/preferred:**
+* **Possible mentors:** 
+* **Relevant issues:** 
