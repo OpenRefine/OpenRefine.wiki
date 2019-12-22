@@ -17,6 +17,10 @@
 * The data extension dialog uses the correct view URL pattern to generate URLs for reconciled entities ([#2177](https://github.com/OpenRefine/OpenRefine/issues/2177))
 * Spell checking in expression editors has been disabled ([#1970](https://github.com/OpenRefine/OpenRefine/issues/1970))
 * Layout of the table header for more verbose languages has been fixed ([#2183](https://github.com/OpenRefine/OpenRefine/issues/2183))
+* OpenRefine incorrectly saved to Wikidata statements with a value over 2,147,483,647 ([#2244](https://github.com/OpenRefine/OpenRefine/issues/2244))
+* Creation of wikidata items pointing to other new wikidata items was fixed ([#2206](https://github.com/OpenRefine/OpenRefine/issues/2206))
+* Wikidata editing is more robust to network failures ([#2211](https://github.com/OpenRefine/OpenRefine/issues/2211))
+* The localization fallback in the UI was fixed ([#2209](https://github.com/OpenRefine/OpenRefine/issues/2209), [#1350](https://github.com/OpenRefine/OpenRefine/issues/1350))
 * The translation of the interface was improved via [Weblate](https://hosted.weblate.org/engage/openrefine/)
 
 ## For developers
