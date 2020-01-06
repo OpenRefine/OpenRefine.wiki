@@ -23,6 +23,7 @@
 * Wikidata editing is more robust to network failures ([#2211](https://github.com/OpenRefine/OpenRefine/issues/2211))
 * The localization fallback in the UI was fixed ([#2209](https://github.com/OpenRefine/OpenRefine/issues/2209), [#1350](https://github.com/OpenRefine/OpenRefine/issues/1350))
 * Export to Google Sheets was fixed ([#2123](https://github.com/OpenRefine/OpenRefine/issues/2123))
+* Import of private Google Sheets was fixed ([#2223](https://github.com/OpenRefine/OpenRefine/issues/2223))
 * Handling of large quantity values in Wikidata schema was fixed ([#2244](https://github.com/OpenRefine/OpenRefine/issues/2244))
 * Wikidata login is correctly remembered again in the same session ([#2228](https://github.com/OpenRefine/OpenRefine/issues/2228))
 * The localization of the UI was fixed for cases where no language has been set in the preferences ([#2227](https://github.com/OpenRefine/OpenRefine/issues/2227))
