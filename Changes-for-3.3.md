@@ -3,6 +3,7 @@
 * A new menu for joining (concatenating) columns has been added ([#2109](https://github.com/OpenRefine/OpenRefine/issues/2109))
 * Commonly used fields in dialogs now have autofocus ([#2130](https://github.com/OpenRefine/OpenRefine/issues/2130))
 * The Wikidata extension now supports adding dates with custom calendars ([#2136](https://github.com/OpenRefine/OpenRefine/issues/2136))
+* Calling reconciliation services via CORS is now supported ([#2260](https://github.com/OpenRefine/OpenRefine/issues/2260))
 
 ## Vulnerabilities
 * A cross-site scripting vulnerability in the database extension was fixed ([#2151](https://github.com/OpenRefine/OpenRefine/pull/2151))
@@ -21,6 +22,14 @@
 * Creation of wikidata items pointing to other new wikidata items was fixed ([#2206](https://github.com/OpenRefine/OpenRefine/issues/2206))
 * Wikidata editing is more robust to network failures ([#2211](https://github.com/OpenRefine/OpenRefine/issues/2211))
 * The localization fallback in the UI was fixed ([#2209](https://github.com/OpenRefine/OpenRefine/issues/2209), [#1350](https://github.com/OpenRefine/OpenRefine/issues/1350))
+* Export to Google Sheets was fixed ([#2123](https://github.com/OpenRefine/OpenRefine/issues/2123))
+* Handling of large quantity values in Wikidata schema was fixed ([#2244](https://github.com/OpenRefine/OpenRefine/issues/2244))
+* Wikidata login is correctly remembered again in the same session ([#2228](https://github.com/OpenRefine/OpenRefine/issues/2228))
+* The localization of the UI was fixed for cases where no language has been set in the preferences ([#2227](https://github.com/OpenRefine/OpenRefine/issues/2227))
+* Support for Google Fusion tables has been removed ([#2113](https://github.com/OpenRefine/OpenRefine/issues/2113))
+* A bug in the expression history was fixed ([#2086](https://github.com/OpenRefine/OpenRefine/issues/2086))
+* An alert related to reconciliation could pop up when working with unrelated features, this has been fixed ([#1665](https://github.com/OpenRefine/OpenRefine/issues/1665))
+* A bug in XLSX export for cells containing URLs was fixed ([#2213](https://github.com/OpenRefine/OpenRefine/issues/2213))
 * The translation of the interface was improved via [Weblate](https://hosted.weblate.org/engage/openrefine/)
 
 ## For developers
