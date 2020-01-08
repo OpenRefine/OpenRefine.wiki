@@ -176,7 +176,7 @@ Returns JSON response
     
 ## Check status of async processes
 
-> **Command:** _POST /command/core/get-processes_
+> **Command:** _GET /command/core/get-processes_
 
       'project' : project id...
       
