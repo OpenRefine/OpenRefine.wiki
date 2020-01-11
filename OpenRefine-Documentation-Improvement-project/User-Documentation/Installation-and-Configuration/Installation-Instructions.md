@@ -90,7 +90,11 @@ On macOS, you can add a specific entry to the Info.plist file located within the
 (`/Applications/OpenRefine.app/Contents/Info.plist`):
 
 ```
+<key>JVMOptions</key>
+<array>
   <string>-Drefine.host=0.0.0.0</string>
+  …
+</array>
 ```
 
 ### Development Version
