@@ -110,7 +110,7 @@ They can be accessed as follows:
 * {{{Len}}} for English label
 * {{{Dfi}}} for Finnish description
 * {{{Apt}}} for Portuguese aliases
-* {{{Sdewiki}} for German Wikipedia page titles
+* {{{Sdewiki}}} for German Wikipedia page titles
 
 The lowercase letters are Wikimedia language codes which select in which language the terms will be fetched. No language fall-back is performed when retrieving the values.
 
