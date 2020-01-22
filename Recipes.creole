@@ -384,7 +384,7 @@ Example Data:
 The Grel formula is a bit complicated.
 
 ```
-forEach(value.parseJson(),v,if(and(v.class=='boundary',v.type=="administrative"),v.display_name,null)).join("|")
+forEach(value.parseJson(),v,if(and(v.class=='boundary',v.type=="administrative"),v,null)).join("|")
 ```
 
 And here is an equivalent in Python/Jython:
@@ -397,7 +397,7 @@ data = json.loads(value)
 my_list = []
 for el in data:
     if el['class'] == "boundary" and el['type'] == 'administrative':
-        my_list.append(el['display_name'])
+        my_list.append(el) 
 
 return "|".join(my_list)
 ```
