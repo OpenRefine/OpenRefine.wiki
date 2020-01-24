@@ -381,13 +381,15 @@ Example Data:
 {"place_id":"187667935","display_name":"Bikaner, Rajasthan, India","class":"boundary","type":"administrative"},
 {"place_id":"15181811","display_name":"Bikaner, Bīkāner, Bikaner, Rajasthan, 334001, India","class":"place","type":"city",}]
 ```
+What if you want to keep only the Json containing "class":"boundary" **and** "type":"administrative"? 
+
 The Grel formula is a bit complicated.
 
 ```
 forEach(value.parseJson(),v,if(and(v.class=='boundary',v.type=="administrative"),v,null)).join("|")
 ```
 
-And here is an equivalent in Python/Jython:
+And here is an equivalent in Python/Jython, a bit more readable:
 
 ```python
 import json
@@ -399,7 +401,7 @@ for el in data:
     if el['class'] == "boundary" and el['type'] == 'administrative':
         my_list.append(el) 
 
-return "|".join(my_list)
+return "|".join(str(v) for v in my_list))
 ```
 === Parse an IP address to extract a Country Name, Latitude & Longitude ===
 
