@@ -27,6 +27,16 @@ Here is a non-exhaustive list of projects which would potentially be suitable fo
 * **Possible mentors:** [@wetneb](https://github.com/wetneb)
 * **Relevant issues:** [#1612](https://github.com/OpenRefine/OpenRefine/issues/1612), [Wikidata-Toolkit#268](https://github.com/Wikidata/Wikidata-Toolkit/issues/268)
 
+## Reconciliation server within OpenRefine
+
+* **Difficulty:** hard
+* **Description:** OpenRefine could expose reconciliation services for the data stored in its own projects. This would make it possible to reconcile data from one project to another, providing a sort of "fuzzy join" between two projects. 
+This requires implementing the [reconciliation API](https://reconciliation-api.github.io/specs/latest/) as a server in the backend. Such an implementation would be useful even if not all of the features of the reconciliation API are implemented initially.
+* **Expected outcomes:** the OpenRefine backend can expose reconciliation services for projects in its workspace
+* **Skills required/preferred:** primarily backend-side, so familiarity with Java is important.
+* **Possible mentors:** [@wetneb](https://github.com/wetneb)
+* **Relevant issues:** [#2003](https://github.com/OpenRefine/OpenRefine/issues/2003), [#941](https://github.com/OpenRefine/OpenRefine/issues/941), [#176](https://github.com/OpenRefine/OpenRefine/issues/176)
+
 ## Template
 
 * **Difficulty:** 
