@@ -4,6 +4,8 @@
 * Commonly used fields in dialogs now have autofocus ([#2130](https://github.com/OpenRefine/OpenRefine/issues/2130))
 * The Wikidata extension now supports adding dates with custom calendars ([#2136](https://github.com/OpenRefine/OpenRefine/issues/2136))
 * Calling reconciliation services via CORS is now supported ([#2260](https://github.com/OpenRefine/OpenRefine/issues/2260))
+* All columns can be blanked down or filled down at once ([#2280](https://github.com/OpenRefine/OpenRefine/issues/2280))
+* New "Blank values per column" and "Blank records per column" facets were added ([#2220](https://github.com/OpenRefine/OpenRefine/issues/2220))
 
 ## Vulnerabilities
 * A cross-site scripting vulnerability in the database extension was fixed ([#2151](https://github.com/OpenRefine/OpenRefine/pull/2151))
@@ -31,12 +33,14 @@
 * A bug in the expression history was fixed ([#2086](https://github.com/OpenRefine/OpenRefine/issues/2086))
 * An alert related to reconciliation could pop up when working with unrelated features, this has been fixed ([#1665](https://github.com/OpenRefine/OpenRefine/issues/1665))
 * A bug in XLSX export for cells containing URLs was fixed ([#2213](https://github.com/OpenRefine/OpenRefine/issues/2213))
+* The "Sort" button is now translatable. ([#2233](https://github.com/OpenRefine/OpenRefine/issues/2233))
 * The translation of the interface was improved via [Weblate](https://hosted.weblate.org/engage/openrefine/)
 
 ## For developers
 * HTTP calls in data extension tests are now mocked ([#1904](https://github.com/OpenRefine/OpenRefine/issues/1904))
 * Tests were reogranized into their correct packages (the same as the class being tested) ([#2133](https://github.com/OpenRefine/OpenRefine/issues/2133))
 * Jackson has been updated to the latest version 2.9.10 ([#2181](https://github.com/OpenRefine/OpenRefine/pull/2181))
+* The embedded Maven, downloaded when no Maven is available on the system, has been updated ([#2286](https://github.com/OpenRefine/OpenRefine/issues/2286))
 * A contributor code of conduct has been adopted ([#2102](https://github.com/OpenRefine/OpenRefine/pull/2102))
 
 ## CSRF protection changes
