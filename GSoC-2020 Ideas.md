@@ -6,7 +6,7 @@ Here is a non-exhaustive list of projects which would potentially be suitable fo
 * **Description:** When working on projects users currently view their table by pages of 5, 10, 25 or 50 rows. We would like to replace this system by a simple scrollable view, which would load the rows in the view dynamically. Various JavaScript libraries exist for this and could be reused. This is a highly requested feature that would greatly improve the tool.
 * **Expected outcomes:** no more pagination system, the grid can be scrolled through naturally
 * **Skills required/preferred:** frontend side (no changes to the Java backend should be required)
-* **Possible mentors:** [@wetneb](https://github.com/wetneb)
+* **Possible mentors:** [@wetneb](https://github.com/wetneb) ; [@ostephens](https://github.com/ostephens)
 * **Relevant issues:** [#1027](https://github.com/OpenRefine/OpenRefine/issues/1027), and many issues about the current pagination system: [#33](https://github.com/OpenRefine/OpenRefine/issues/33), [#570](https://github.com/OpenRefine/OpenRefine/issues/570), [#572](https://github.com/OpenRefine/OpenRefine/issues/572), [#1134](https://github.com/OpenRefine/OpenRefine/issues/1134)
 
 ## Implement a SPARQL importer
@@ -15,7 +15,7 @@ Here is a non-exhaustive list of projects which would potentially be suitable fo
 * **Description:** SPARQL is a query language that can be used to get tabular data out of a triple store. It would be great if users could directly create a project from a SPARQL query to a given SPARQL endpoint without downloading the query results themselves, similarly to the existing SQL integration. There could be some interplay with reconciliation (the importer could create reconciled values directly).
 * **Expected outcomes:** a new importer would be added, either in the core software or as an extension
 * **Skills required/preferred:** this will require both backend (Java) and frontend (HTML/CSS/JS) work. Familiarity with RDF and SPARQL would also help.
-* **Possible mentors:** [@wetneb](https://github.com/wetneb)
+* **Possible mentors:** [@wetneb](https://github.com/wetneb) ; [@ostephens](https://github.com/ostephens)
 * **Relevant issues:** [#1212](https://github.com/OpenRefine/OpenRefine/issues/1212)
 
 ## OAuth support for Wikidata extension
