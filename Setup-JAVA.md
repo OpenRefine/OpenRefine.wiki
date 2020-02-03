@@ -22,7 +22,9 @@ Example Screenshot from Windows 10:
 ## Mac OS
 ...(this section needs help!  Can you help us fill it in?)...
 
- `export JAVA_HOME="$(/usr/libexec/java_home -v 1.8)"`
+ `export JAVA_HOME="$(/usr/libexec/java_home -v 13)"`
+or
+ `export JAVA_HOME="$(/usr/libexec/java_home)"`
 
 ## Linux
 Reference:
