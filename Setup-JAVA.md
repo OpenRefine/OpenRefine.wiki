@@ -20,11 +20,19 @@ Example Screenshot from Windows 10:
 
 
 ## Mac OS
-...(this section needs help!  Can you help us fill it in?)...
+First, you can find where you java is on your computer with this command:<br/>
+ `which java`
 
+You need to make sure that the variable `JAVA_HOME` is set and you can do that with <br/>
+`$JAVA_HOME/bin/java --version`
+
+To set the environment variable, use the next command for Java 13.x : <br/> 
  `export JAVA_HOME="$(/usr/libexec/java_home -v 13)"`
-or
+
+or for the current Java version of your MacOS:<br/>
  `export JAVA_HOME="$(/usr/libexec/java_home)"`
+
+You should be set!
 
 ## Linux
 Reference:
