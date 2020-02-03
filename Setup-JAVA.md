@@ -22,6 +22,8 @@ Example Screenshot from Windows 10:
 ## Mac OS
 ...(this section needs help!  Can you help us fill it in?)...
 
+ `export JAVA_HOME="$(/usr/libexec/java_home -v 1.8)"`
+
 ## Linux
 Reference:
 https://medium.com/@charinin/setting-java-home-environment-variable-in-ubuntu-e355c80e5b6c
