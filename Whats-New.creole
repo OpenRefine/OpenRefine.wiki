@@ -10,7 +10,7 @@
 
 ==September 2018==
 * OpenRefine 3.0 is released
-* Many features in v3.0, including Wikidata extension, Google drive API & OpenRefine Database Import Extension
+* There are many new features in v3.0, including Wikidata extension, Google drive API & OpenRefine Database Import Extension
 
 ==November 2017==
 * OpenRefine 2.8 is released
