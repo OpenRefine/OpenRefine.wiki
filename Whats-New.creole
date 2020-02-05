@@ -1,38 +1,42 @@
 //Announcements of the latest features//
-==May 2018 ==
-* OpenRefine 3.0 Beta is released
+==January 2020==
+* OpenRefine 3.3 is released
 
-==Nov 2017 ==
+==June 2019==
+* OpenRefine 3.2 is released
+
+==November 2018==
+* OpenRefine 3.1 is released
+
+==September 2018==
+* OpenRefine 3.0 is released
+* Many features in v3.0, including Wikidata extension, Google drive API & OpenRefine Database Import Extension
+
+==November 2017==
 * OpenRefine 2.8 is released
 * [[Google Inc. News Lab|https://newslab.withgoogle.com/]] made a generous $100,000 grant to OpenRefine Foundation to begin working on features important to News Organizations that use OpenRefine.
 * Owen Stephens is added as a new Core contributor
 
-
-==June 2017 ==
+==June 2017==
 * Antonin Delpeuch is added as a new Core contributor
 * Jacky pushed some new functionality into our master branch that lets you transfrom cells across all columns
 
 ==October 2015==
-
 OpenRefine 2.6 release candidate 2 is released
-==August 2013==
 
+==August 2013==
 OpenRefine 2.6 beta 1 is released
 
 ==October 2012==
-
 Project renamed to OpenRefine and moved to Github
 
 ==December 2011==
-
 Google Refine 2.5 is released ([ChangesFor2p5 change list])
 
 ==June 2011==
-
 Google Refine 2.1 is released([ChangesFor2p1 change list])
 
 ==November 2010==
-
 Google Refine 2.0 is released ([ChangesFor2p0 change list]).
 
 ==May 2010==
