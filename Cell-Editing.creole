@@ -100,8 +100,12 @@ When you click OK, the data set will become
 
 For more information on expressions, see [[Understanding Expressions|Understanding Expressions]].
 
-===Splitting Multiple Values within Cells to produce Records===
+===Fill Down and Blank Down===
+The menu item Fill Down and the menu item Blank Down are related to the Record Mode. If you blank down the first column, then this will activate the record mode.
 
+The Fill Down does the opposite of Blank Down; Blank Down remove the value if it repeats the same value as the preceding column. Fill Down will copy the value of the preceding to the next if it's value is empty.
+
+===Splitting Multiple Values within Cells to produce Records===
 OpenRefine has a feature called **Split multi-valued cells** that can essentially create fields similar to a database record.  Take the following example,
 
 |=name|=data type|=data record|
