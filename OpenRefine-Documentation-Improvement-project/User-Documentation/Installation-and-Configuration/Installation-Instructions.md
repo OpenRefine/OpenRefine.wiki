@@ -1,3 +1,15 @@
+- [How to install and run Refine](#how-to-install-and-run-refine)
+  * [Requirements](#requirements)
+  * [Release Version](#release-version)
+  * [Windows](#windows)
+  * [macOS](#macos)
+    + [Obtaining server logs on Mac](#obtaining-server-logs-on-mac)
+  * [Linux](#linux)
+  * [Running & Configuration](#running---configuration)
+  * [Development Version](#development-version)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 ## How to install and run Refine
 
 OpenRefine is a desktop application in that you download it, install it, and run it on your own computer. However, unlike most other desktop applications, it runs as a small web server on your own computer and you point your web browser at that web server in order to use Refine. So, think of Refine as a personal and private web application.
