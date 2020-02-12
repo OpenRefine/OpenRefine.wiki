@@ -40,7 +40,7 @@ NOTE: On Windows we do NOT support Cygwin, MSYS2, or Git Bash for running OpenRe
 
 **Shut down:** When you need to shut down OpenRefine, switch to that Command window, and press ```Ctrl-C```. Wait until there's a message that says the shutdown is complete. That window might close automatically, or you can close it yourself. If you get asked, "Terminate all batch processes? Y/N", just press Y.
 
-**Upgrading:** If you upgrade to a new version of OpenRefine, you may need to update your workspace (update reconciliation links, for example).  Remove your workspace.json file located [at a data storage location](https://github.com/OpenRefine/OpenRefine/wiki/FAQ:-Where-Is-Data-Stored%3F).  This file will be regenerated when OpenRefine starts.
+**Upgrading:** If you upgrade to a new version of OpenRefine, make sure you [back up your OpenRefine workspace](https://github.com/OpenRefine/OpenRefine/wiki/FAQ:-Where-Is-Data-Stored%3F). This will ensure that if problems occur, no data will be lost and you will be able to revert to a previous.
 
 ### macOS
 
