@@ -6,6 +6,8 @@ All your projects are stored on your own computer in the workspace directory lis
 * Logging is to `/var/log/daemon.log` - grep for `com.google.refine.Refine`
 
 **Windows:** depending on the Windows version, the data is in one of these directories
+* `%appdata%\OpenRefine`
+* `%localappdata%\OpenRefine`
 * `C:\Documents and Settings\(user id)\Local Settings\Application Data\OpenRefine`
 * `C:\Users\(user id)\AppData\Roaming\OpenRefine`
 * `C:\Users\(user id)\AppData\Local\OpenRefine`
