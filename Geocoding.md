@@ -4,9 +4,9 @@ You can use Refine to translate street addresses to lat/lng coordinates to plot 
 
 ## Google Geocoding Service
 
-One geocoding service to use is the [Google Geocoding API](http://code.google.com/apis/maps/documentation/geocoding/). For whatever API you use, please note its usage limits and its terms of service. For the Google Geocoding API, the limit is 2,500 calls per day, with the following restriction:
+One geocoding service to use is the [Google Geocoding API](https://developers.google.com/maps/documentation/geocoding/start?csw=1). For whatever API you use, please note its usage limits and its terms of service. For the Google Geocoding API, the limit is 2,500 calls per day, with the following restriction:
 
-    the Geocoding API may only be used in conjunction with a Google map; geocoding results without displaying them on a map is prohibited. For complete details on allowed usage, consult the [Maps API Terms of Service License Restrictions](http://code.google.com/apis/maps/terms.html#section_10_12).
+    the Geocoding API may only be used in conjunction with a Google map; geocoding results without displaying them on a map is prohibited. For complete details on allowed usage, consult the [Maps API Terms of Service License Restrictions](https://cloud.google.com/maps-platform/terms).
 
 
 
@@ -24,7 +24,7 @@ Then, parse the HTTP response body as JSON, and retrieve the lat/lng coordinates
 
 Say your project has a column named `address` that contains street addresses. Click on that column's dropdown menu and invoke Edit Column > Add Column by Fetching URLs... and enter this expression
 
-  `"http://maps.google.com/maps/api/geocode/json?sensor=false&address=" + escape(value, "url") +"&key=YOURAPIKEY"`
+  `"https://maps.google.com/maps/api/geocode/json?sensor=false&address=" + escape(value, "url") +"&key=YOURAPIKEY"`
 
 Give the new column to be created a name, such as `geocodingResponse`, adjust the throttle delay if you wish, and click OK. The process will take a while depending on the delay.
 
@@ -60,4 +60,4 @@ You can then delete the original 3 columns and use the merged one.
 
 Additional References, Tests, & Software for GeoData & Coordinate Systems
 ----
-  * http://earth-info.nga.mil/GandG/
+  * https://earth-info.nga.mil/GandG/
