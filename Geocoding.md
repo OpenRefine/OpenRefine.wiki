@@ -8,11 +8,15 @@ One geocoding service to use is the [Google Geocoding API](http://code.google.co
 
     the Geocoding API may only be used in conjunction with a Google map; geocoding results without displaying them on a map is prohibited. For complete details on allowed usage, consult the [Maps API Terms of Service License Restrictions](http://code.google.com/apis/maps/terms.html#section_10_12).
 
+
+
 It is your responsibility to observe the terms of service, such as, in this case, plotting your data on a Google map eventually.
 
-This document will use the Google Geocoding API as an example. Note that to geocode such an address as "77 Massachusetts Ave, Cambridge, MA", you call this URL:
+This document will use the Google Geocoding API as an example. Make sure to use the encrypted HTTPS protocol. Also, since 2018, it's now mandatory to provide an API_KEY. Google's Geocode API is no longer covered under the free Maps API plan, but if you sign up for a free trial you should be able to use it, within reason, without getting billed.
 
-  [http://maps.google.com/maps/api/geocode/json?sensor=false&address=77+Massachusetts+Ave,+Cambridge,+MA](http://maps.google.com/maps/api/geocode/json?sensor=false&address=77+Massachusetts+Ave,+Cambridge,+MA)
+Note that to geocode such an address as "77 Massachusetts Ave, Cambridge, MA", you call this URL:
+
+  [https://maps.google.com/maps/api/geocode/json?sensor=false&address=77+Massachusetts+Ave,+Cambridge,+MA&key=YOURAPIKEY](https://maps.google.com/maps/api/geocode/json?sensor=false&address=77+Massachusetts+Ave,+Cambridge,+MA&key=YOURAPIKEY)
 
 Then, parse the HTTP response body as JSON, and retrieve the lat/lng coordinates in `jsonBody.results[0].geometry.location`.
 
@@ -20,7 +24,7 @@ Then, parse the HTTP response body as JSON, and retrieve the lat/lng coordinates
 
 Say your project has a column named `address` that contains street addresses. Click on that column's dropdown menu and invoke Edit Column > Add Column by Fetching URLs... and enter this expression
 
-  `"http://maps.google.com/maps/api/geocode/json?sensor=false&address=" + escape(value, "url")`
+  `"http://maps.google.com/maps/api/geocode/json?sensor=false&address=" + escape(value, "url") +"&key=YOURAPIKEY"`
 
 Give the new column to be created a name, such as `geocodingResponse`, adjust the throttle delay if you wish, and click OK. The process will take a while depending on the delay.
 
