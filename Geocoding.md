@@ -6,7 +6,7 @@ You can use Refine to translate street addresses to lat/lng coordinates to plot 
 
 One geocoding service to use is the [Google Geocoding API](https://developers.google.com/maps/documentation/geocoding/start?csw=1). For whatever API you use, please note its usage limits and its terms of service. For the Google Geocoding API, the limit is 2,500 calls per day, with the following restriction:
 
-    the Geocoding API may only be used in conjunction with a Google map; geocoding results without displaying them on a map is prohibited. For complete details on allowed usage, consult the [Maps API Terms of Service License Restrictions](https://cloud.google.com/maps-platform/terms).
+The Geocoding API may only be used in conjunction with a Google map; geocoding results without displaying them on a map is prohibited. For complete details on allowed usage, consult the [Maps API Terms of Service License Restrictions](https://cloud.google.com/maps-platform/terms).
 
 
 
