@@ -1,5 +1,7 @@
 Here is a non-exhaustive list of projects which would potentially be suitable for a student over the summer.
 
+We also offer [Outreachy projects](https://www.outreachy.org/apply/project-selection/#openrefine).
+
 ## Implement a SPARQL importer
 
 * **Difficulty:** easy
@@ -12,11 +14,11 @@ Here is a non-exhaustive list of projects which would potentially be suitable fo
 ## OAuth support for Wikidata extension
 
 * **Difficulty:** medium
-* **Description:** the Wikidata extension currently uses password-based authentication to upload edits to Wikidata. We would like to support OAuth as well, which would make it easier to host OpenRefine instances online for multiple users to share. This will require improving the underlying library: [Wikidata-Toolkit](https://github.com/Wikidata/Wikidata-Toolkit/).
+* **Description:** the Wikidata extension currently uses password-based authentication to upload edits to Wikidata. We would like to support OAuth as well, which would make it easier to host OpenRefine instances online for multiple users to share. This will require improving the underlying library: [Wikidata-Toolkit](https://github.com/Wikidata/Wikidata-Toolkit/). It could also be interesting to work towards making the Wikidata extension configurable to work against other Wikibase instances.
 * **Expected outcomes:** OpenRefine can be configured to use OAuth for authentication with Wikidata (password-based login is still the default)
 * **Skills required/preferred:** primarily backend-side, so familiarity with Java is useful. Some understanding of OAuth would help but can be learnt on the fly too.
 * **Possible mentors:** [@wetneb](https://github.com/wetneb)
-* **Relevant issues:** [#1612](https://github.com/OpenRefine/OpenRefine/issues/1612), [Wikidata-Toolkit#268](https://github.com/Wikidata/Wikidata-Toolkit/issues/268)
+* **Relevant issues:** [#1612](https://github.com/OpenRefine/OpenRefine/issues/1612), [Wikidata-Toolkit#268](https://github.com/Wikidata/Wikidata-Toolkit/issues/268), [#1640](https://github.com/OpenRefine/OpenRefine/issues/1640)
 
 ## Replace row pagination by infinite scrolling
 
