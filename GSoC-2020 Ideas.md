@@ -10,7 +10,7 @@ We also offer [Outreachy projects](https://www.outreachy.org/apply/project-selec
 * **Expected outcomes:** a new importer would be added, either in the core software or as an extension
 * **Skills required/preferred:** this will require both backend (Java) and frontend (HTML/CSS/JS) work. Familiarity with RDF and SPARQL would also help.
 * **Possible mentors:** [@wetneb](https://github.com/wetneb) ; [@ostephens](https://github.com/ostephens)
-* **Relevant issues:** [#1212](https://github.com/OpenRefine/OpenRefine/issues/1212)
+* **Relevant issues:** [#1212](https://github.com/OpenRefine/OpenRefine/issues/1212) and [some Documentation links discussion](https://groups.google.com/forum/?utm_medium=email&utm_source=footer#!msg/openrefine/lz7ac9ONro0/wFvg8WNoCAAJ) 
 
 ## OAuth support for Wikidata extension
 
