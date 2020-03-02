@@ -5,7 +5,7 @@
   * [macOS](#macos)
     + [Obtaining server logs on Mac](#obtaining-server-logs-on-mac)
   * [Linux](#linux)
-  * [Running & Configuration](#running---configuration)
+  * [Running & Configuration](#running--configuration)
   * [Development Version](#development-version)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
