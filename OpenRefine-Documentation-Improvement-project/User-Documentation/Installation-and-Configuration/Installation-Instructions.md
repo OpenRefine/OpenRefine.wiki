@@ -5,7 +5,7 @@
   * [macOS](#macos)
     + [Obtaining server logs on Mac](#obtaining-server-logs-on-mac)
   * [Linux](#linux)
-  * [Running & Configuration](#running--configuration)
+  * [Running As a Server](#running--as-a-server)
   * [Development Version](#development-version)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
@@ -90,11 +90,24 @@ This will start OpenRefine and open your browser to its starting page.
 
 **Shut down:** Press ```Ctrl-C``` in the shell.
 
-### Running & Configuration
-By default (and for security reasons) Refine only listens to TCP requests coming from localhost (127.0.0.1 on port 3333). If you want to respond to TCP requests coming to any IP address the machine has, run refine like this from the command line:
+### Running As a Server
+
+By default (and for security reasons), Refine only listens to TCP requests coming from localhost (127.0.0.1), on port 3333 (by default). If you want to share your Refine instance with colleagues and respond to TCP requests to any IP address of the machine, run Refine like this from the command line:
 
 ```
   ./refine -i 0.0.0.0
+```
+
+or set this option in `refine.ini`:
+
+```
+REFINE_HOST=0.0.0.0
+```
+
+or set this JVM option:
+
+```
+-Drefine.host=0.0.0.0
 ```
 
 On macOS, you can add a specific entry to the Info.plist file located within the app bundle 
@@ -108,6 +121,8 @@ On macOS, you can add a specific entry to the Info.plist file located within the
   …
 </array>
 ```
+
+Please note that if your machine has an external IP (is exposed to the Internet), you should not do this, or should protect it behind a proxy or firewall, e.g. `nginx`.
 
 ### Development Version
 
