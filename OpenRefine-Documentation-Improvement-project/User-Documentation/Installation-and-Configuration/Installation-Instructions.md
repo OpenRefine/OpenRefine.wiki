@@ -21,6 +21,10 @@ OpenRefine is a desktop application in that you download it, install it, and run
 
 NOTE: On Windows we do NOT support Cygwin, MSYS2, or Git Bash for running OpenRefine, instead just use Windows Terminal
 
+### Recommended Browsers
+
+For best user experience, Google Chrome web browser recommended which is available for all supported OS platforms. Alternatively, other Chromium-based browsers can be used (like Opera, MS Edge) but they may be not available for your OS. Other browsers are not recommended as they may limit some UI functionality.
+
 ### Release Version
 
 * OpenRefine requires you to have a working Java JRE, otherwise you will not be able to start OpenRefine. (the commmand window will just open and close quickly after you double click on OpenRefine.exe)
