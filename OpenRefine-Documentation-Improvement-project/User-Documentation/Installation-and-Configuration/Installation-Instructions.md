@@ -23,7 +23,12 @@ NOTE: On Windows we do NOT support Cygwin, MSYS2, or Git Bash for running OpenRe
 
 ### Recommended Browsers
 
-For best user experience, Google Chrome web browser recommended which is available for all supported OS platforms. Alternatively, other Chromium-based browsers can be used (like Opera, MS Edge) but they may be not available for your OS. Other browsers are not recommended as they may limit some UI functionality.
+OpenRefine works best on browsers based on Webkit, such as:
+* Google Chrome
+* Chromium
+* Opera
+* MS Edge
+We are aware of some minor rendering and performance issues on other browsers such as Firefox.
 
 ### Release Version
 
