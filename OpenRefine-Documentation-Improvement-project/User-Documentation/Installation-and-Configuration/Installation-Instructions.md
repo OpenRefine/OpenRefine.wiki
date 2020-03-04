@@ -28,6 +28,7 @@ OpenRefine works best on browsers based on Webkit, such as:
 * Chromium
 * Opera
 * MS Edge
+
 We are aware of some minor rendering and performance issues on other browsers such as Firefox.
 
 ### Release Version
