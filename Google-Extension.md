@@ -1,5 +1,7 @@
 # Steps to obtain OAuth credentials:
 
+### For the development version of OpenRefine only.
+
 To obtain data from [Google Drive](https://www.google.com/drive/) or [Google Sheets](https://www.google.com/sheets/about/) for OpenRefine requires OAuth credentials. For obtaining the OAuth credentials follow these steps:
 
 * Go to the [Google API Console](https://console.developers.google.com/)
