@@ -72,8 +72,8 @@ At the command line, go to a directory **not** under your Eclipse workspace dire
 ```
 git clone https://github.com/OpenRefine/OpenRefine.git
 ```
-As OpenRefine comes with some custom jars that need to be installed in Maven, run `./refine build` (or `refine.bat build` on Windows) to install these first. (This only needs to be done once on your system.)
-Then in Eclipse, invoke the `Import...` command and select `Existing Maven Projects`. 
+
+In Eclipse, invoke the `Import...` command and select `Existing Maven Projects`. 
 
 ![Import a Maven project](images/Eclipse/eclipse-1.png)
 
