@@ -23,7 +23,7 @@ To obtain data from [Google Drive](https://www.google.com/drive/) or [Google She
 
 **Credentials pane:**
 - Go to the **Credentials pane**.
-- Create new OAuth credentials, adding as allowed origin http://localhost:3333. 
+- Create new OAuth credentials, adding as allowed origin `http://localhost:3333`, and as allowed callback URL: `http://localhost:3333/extensions/gdata/authorized`
 - Copy your **client id** and **client secret key**.
 - Save them in a file outside your git clone of OpenRefine.
 - Add your client id and secret key in the GoogleAPIExtension class.
