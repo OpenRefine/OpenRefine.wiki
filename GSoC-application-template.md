@@ -21,6 +21,7 @@ Once my feature is implemented, users will discover a new panel in the preferenc
 * the hyperproxy URI (localhost by default), as a text input;
 * the sampling rate (1 by default), as a slider from 0 to 1;
 * the cutting pattern (chosen from the following options: Checkerboard, Voronoi, Kitay-gorod, Watercolour).
+
 When the hyperproxy URI is invalid, this will be flagged to the user by a red flag next to the corresponding text input.
 
 When Foo integration is enabled, project pages will use the supplied hyperproxy to spice up the rows view. Each row will sample itself via the cutting pattern, and this will be rendered by shades of pink for the user:
