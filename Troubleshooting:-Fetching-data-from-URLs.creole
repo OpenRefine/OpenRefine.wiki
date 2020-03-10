@@ -15,7 +15,7 @@ If you see this problem, you can try installing additional cipher suites by inst
 Note on OpenRefine for Mac, these updated cipher suites need to be dropped into the Java install within the OpenRefine application. For example "/Applications/OpenRefine.app/Contents/PlugIns/jdk1.8.0_60.jdk/Contents/Home/jre/lib/security" (the exact path may vary between local installations and depend on the version of OpenRefine in use).
 
 == "sun.security.validator.ValidatorException: PKIX path building failed"
-This error can occure when you are trying to retrieve information over HTTPS but the remote site is using a certificate which is not trusted by your local Java installation. To trust the certificate you will need to make sure that the certificate, or possibly (more likely) the root certificate is trusted.
+This error can occur when you are trying to retrieve information over HTTPS but the remote site is using a certificate which is not trusted by your local Java installation. To trust the certificate you will need to make sure that the certificate, or possibly (more likely) the root certificate is trusted.
 
 The list of trusted certificates is stored in an encrypted file called 'cacerts' in your local Java installation. This can be read and updated by a tool called 'keytool'. Both http://javarevisited.blogspot.co.uk/2012/03/add-list-certficates-java-keystore.html and http://magicmonster.com/kb/prg/java/ssl/pkix_path_building_failed.html provide directions on how to add a security certificate to the list of trusted certificates for a Java installation.
 
@@ -34,7 +34,7 @@ From OpenRefine 3.0 onwards it is possible to set the following [[HTTP request h
 To set these, click the 'Show' link next to "HTTP headers to be used when fetching URLs"in the dialogue.
 
 === "HTTP error 403 : Forbidden" ===
-This error can be simply down to you not having access to the URL you are trying to use to retrieve data. However, if you see this error when you try to access a site using the OpenRefine "Add column by fetching URLs" function, but when you try to access the same URL directly in your browser it works without a problem, it is possible that the remote site is blocking OpenRefine because it doesn't recognise it as a valid piece of software/browser. 
+This error can be simply down to you not having access to the URL you are trying to use to retrieve data. However, if you see this error when you try to access a site using the OpenRefine "Add column by fetching URLs" function, but when you try to access the same URL directly in your browser it works without a problem, it is possible that the remote site is blocking OpenRefine because it doesn't recognize it as a valid piece of software/browser. 
 
 Changing the [[User-Agent|https://developer.mozilla.org/en-US/docs/Web/HTTP/Headers/User-Agent]] request header (click the 'Show' link next to "HTTP headers to be used when fetching URLs"in the dialogue and edit the header to an appropriate value) may help in these situations.
 
@@ -43,7 +43,7 @@ However, the User-Agent request header is only one of many ways of limiting acce
 If you believe you should have access to a site, but are receiving a 403: Forbidden error message, contacting the owner of the site you are trying to access is probably the best course of action.
 
 === "HTTP error 404 : Not Found" ===
-This indicates that you have made a request for a URL that the remote server does not recognise (i.e. doesn't exist).
+This indicates that you have made a request for a URL that the remote server does not recognize (i.e. doesn't exist).
 
 === "HTTP error 500 : Internal Server Error" ===
-This indicates that there has been an error on the remote server while trying to fulfil your request.
+This indicates that there has been an error on the remote server while trying to fulfill your request.
