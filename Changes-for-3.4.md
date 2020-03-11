@@ -3,6 +3,7 @@
 * Importing data from SQLite is now possible ([#2323](https://github.com/OpenRefine/OpenRefine/pull/2323))
 * Modal dialogs can now be closed with the ESC key ([#1018](https://github.com/OpenRefine/OpenRefine/issues/1018))
 * A `cell.error` field has been added, to fetch the error message stored in a cell ([#525](https://github.com/OpenRefine/OpenRefine/issues/525))
+* A new menu item was created to extract entity identifiers from a reconciled column ([#1975](https://github.com/OpenRefine/OpenRefine/issues/1975))
 
 ## Bug fixes
 
