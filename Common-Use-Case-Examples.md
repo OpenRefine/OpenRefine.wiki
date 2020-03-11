@@ -27,6 +27,8 @@ Lets start to define records in the system. The first column of the table is the
 
 **Sort**
 
+In OpenRefine, sorting is only a visual aid, unless you make the order permanent. To do this, click the Sort menu at the top and choose Reorder rows permanently. 
+
 - Move `Identifier` column to start of the table (`Edit column > Move column to beginning`)
 - Sort by first (`Identifier`) column (`Sort > by text`) 
 - Sort by `Property` (`Sort > by text`) 
