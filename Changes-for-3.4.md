@@ -15,3 +15,4 @@
 * The delay before the text filter updates the filtered rows has been increased ([#2112](https://github.com/OpenRefine/OpenRefine/issues/2112))
 * The TSV export of facet values now uses a non-editable textarea ([#2374](https://github.com/OpenRefine/OpenRefine/issues/2374))
 * The Google Sheets importer accepts a wider range of URL formats ([#2380](https://github.com/OpenRefine/OpenRefine/issues/2380))
+* The incorrect linking between checkboxes and labels in JSON importer configuration was fixed ([#2388](https://github.com/OpenRefine/OpenRefine/issues/2388))
