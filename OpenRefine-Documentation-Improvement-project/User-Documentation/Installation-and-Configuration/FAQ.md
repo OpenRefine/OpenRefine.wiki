@@ -153,3 +153,10 @@ When importing large data files, it may happen that OpenRefine consumes all avai
 ### WARNING about Python/Jython illegal reflective access operation has occurred
 * This is likely because you do not have your JAVA_HOME environment variable set to using Java 1.8 such as `JAVA_HOME=C:\Program Files\Java\jdk-1.8.0_191`  For further details see [Issue #1741](https://github.com/OpenRefine/OpenRefine/issues/1741)
 * This also might happen if you are using Python 3+ and not Python 2.7+ because of our use of Jython 2.7.1 library which does not currently support Python 3+.  You will have to set your default Python environment temporarily to Python 2.7+ to use OpenRefine successfully.  On Windows, this can be done by temporarily modifying your PATH environment variable to include the location where you have Python 2.7+ installed instead of where Python 3+ is installed.
+
+### Accessibility
+OpenRefine was designed as a traditional desktop application...that happens to run in your browser.
+Because of this, we did not invest in meeting any Accessibility guidelines unfortunately (such as [WCAG or others](https://www.w3.org/WAI/standards-guidelines/wcag/)). We have lots of labels that can utilize text-to-speech, etc. but that's about it.
+That is not to say that we won't stop anyone from coming in and helping us with any Accessibility efforts, but because of the way OpenRefine was designed, many of its features are very brittle to becoming more accessible for those with visual impairments certainly, since a multitude of OpenRefine's features were initially designed for visual acuity and accuracy to make human judgements.
+
+But again, nothing is impossible with enough time and focus from others willing to volunteer and code to make more of OpenRefine's features more accessible for all.
