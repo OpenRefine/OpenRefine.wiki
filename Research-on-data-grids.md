@@ -29,7 +29,7 @@ https://datatables.net
 has locale based sort using collator
 https://datatables.net/blog/2017-02-28
 
-This doesn't have some core features were also looking for.
+This doesn't have some core features we are also looking for.
 
 ## Handsontable
 https://github.com/handsontable/handsontable
