@@ -1,4 +1,4 @@
-# Research other data grids:
+# Data grid libraries:
 ## agGrid
 https://ag-grid.com/
 
