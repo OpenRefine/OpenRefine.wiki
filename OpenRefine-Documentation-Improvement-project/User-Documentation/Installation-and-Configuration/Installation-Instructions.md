@@ -50,7 +50,7 @@ We are aware of some minor rendering and performance issues on other browsers su
 
 **Shut down:** When you need to shut down OpenRefine, switch to that Command window, and press ```Ctrl-C```. Wait until there's a message that says the shutdown is complete. That window might close automatically, or you can close it yourself. If you get asked, "Terminate all batch processes? Y/N", just press Y.
 
-**Upgrading:** If you upgrade to a new version of OpenRefine, make sure you [back up your OpenRefine workspace](https://github.com/OpenRefine/OpenRefine/wiki/FAQ:-Where-Is-Data-Stored%3F). This will ensure that if problems occur, no data will be lost and you will be able to revert to a previous.
+**Upgrading:** If you upgrade to a new version of OpenRefine, make sure you [back up your OpenRefine workspace](https://github.com/OpenRefine/OpenRefine/wiki/FAQ-Where-Is-Data-Stored). This will ensure that if problems occur, no data will be lost and you will be able to revert to a previous.
 
 ### macOS
 
