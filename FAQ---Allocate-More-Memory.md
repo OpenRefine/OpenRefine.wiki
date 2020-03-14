@@ -1,4 +1,4 @@
-## FAQ: How to allocate more memory?
+## FAQ - How to allocate more memory?
 
 ### I increased more memory for OpenRefine but get an error "could not reserve enough space"
 
