@@ -1,4 +1,4 @@
-# Data grid libraries:
+# Data grid libraries
 ## agGrid
 https://ag-grid.com/  
 MIT License  
@@ -13,10 +13,11 @@ Has support for most of the features we want.
 https://xaksis.github.io/vue-good-table/guide/configuration/#columns
 
 ## NGX-Datatable
-http://swimlane.github.io/ngx-datatable/#
+http://swimlane.github.io/ngx-datatable/#  
+MIT license  
 an Angular 4+ data grid  
 recommended by Angular team to us...
-MIT license, has most of what we need, some things that we envisioned for future OpenRefine versions like column grouping for records could be added in.
+has most of what we need, some things that we envisioned for future OpenRefine versions like column grouping for records could be added in.
 
 ## Pivottable.js
 https://pivottable.js.org/examples/
