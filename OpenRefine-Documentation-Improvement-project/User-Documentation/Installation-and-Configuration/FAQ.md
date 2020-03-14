@@ -12,7 +12,7 @@ Notes about this were discussed on our mailing list at one time [HERE](https://g
 Ensure that you have a Java JRE installed on your system. And have at least 1 GB of RAM available for it.
 
 ### Out of Memory Errors - Feels Slow - Could not reserve enough space for object heap
-OpenRefine relies on having computer memory available to it to work effectively. As a general rule the larger your data set, the more memory OpenRefine will need to be able to work with it effectively. The amount of memory available to OpenRefine is a setting which you can change if you need to. If you are getting "out of memory" errors (`java.lang.OutOfMemoryError`), or generally feel that Refine is slow, you can [try allocating more memory to OpenRefine](FAQ%3A-Allocate-More-Memory).
+OpenRefine relies on having computer memory available to it to work effectively. As a general rule the larger your data set, the more memory OpenRefine will need to be able to work with it effectively. The amount of memory available to OpenRefine is a setting which you can change if you need to. If you are getting "out of memory" errors (`java.lang.OutOfMemoryError`), or generally feel that Refine is slow, you can [try allocating more memory to OpenRefine](FAQ-Allocate-More-Memory).
 
 ### I have a question. Where do I ask?
 
@@ -22,7 +22,7 @@ Send your question to [the OpenRefine mailing list](https://groups.google.com/gr
 Consider first discussing it on [the mailing list](https://groups.google.com/group/openrefine/). This will likely help characterize the issue for a good quality bug report or feature request which you can file on the [issue tracker](https://github.com/OpenRefine/OpenRefine/issues). 
 
 ### Where is my data stored?
-OpenRefine project data is stored in the 'workspace directory'. A default workspace directory is setup on your local computer when you first run OpenRefine, or you can set it yourself through a setting. For more information read [Where is the data stored?](FAQ%3A-Where-Is-Data-Stored%3F).
+OpenRefine project data is stored in the 'workspace directory'. A default workspace directory is setup on your local computer when you first run OpenRefine, or you can set it yourself through a setting. For more information read [Where is the data stored?](FAQ-Where-Is-Data-Stored).
 
 ### How do I change the workspace directory that I want Refine to use for its project storage ?
 
