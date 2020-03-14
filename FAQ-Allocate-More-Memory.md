@@ -1,5 +1,3 @@
-## FAQ - How to allocate more memory?
-
 ### I increased more memory for OpenRefine but get an error "could not reserve enough space"
 
 If you plan to use more than 3 Gigs of RAM for OpenRefine you need to
