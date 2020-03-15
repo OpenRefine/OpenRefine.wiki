@@ -1,6 +1,6 @@
 Here is a non-exhaustive list of projects which would potentially be suitable for a student over the summer. We highly encourage students to also join our [Users mailing list](https://groups.google.com/forum/#!forum/openrefine-dev) to see real use cases. 
 
-Feel free to get in touch with us (via [Gitter](https://gitter.im/OpenRefine/OpenRefine) or [the mailing list](https://groups.google.com/forum/#!forum/openrefine-dev)) if you are interested. We also welcome spontaneous applications on projects of your own choosing!
+Feel free to get in touch with us via [Gitter](https://gitter.im/OpenRefine/OpenRefine) or [the mailing list](https://groups.google.com/forum/#!forum/openrefine-dev) if you are interested. We also welcome spontaneous applications on projects of your own choosing!
 
 We also offer [Outreachy projects](https://www.outreachy.org/apply/project-selection/#openrefine).
 

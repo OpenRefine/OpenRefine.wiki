@@ -189,7 +189,7 @@ Returns JSON response
 Recovers the meta data for all projects. This includes the project's id, name, time of creation and last time of modification.
     
 ### Response:
-```
+```json
 {
     "projects":{
         "[project_id]":{
@@ -211,7 +211,7 @@ Pass some expression (GREL or otherwise) to the server where it will be executed
 * **cellIndex**: _[column]_  
 The cell/column you wish to execute the expression on.
 * **rowIndices**: _[rows]_
-The rows to execute the expression on as JSON array. Example: "[0,1]"
+The rows to execute the expression on as JSON array. Example: `[0,1]`
 * **expression**: _[language]_:_[expression]_  
 The expression to execute. The language can either be grel, jython or clojure. Example: grel:value.toLowercase()
 * **project**: _[project_id]_  
@@ -223,7 +223,7 @@ The maximum amount of times a command will be repeated.
 
 ### Response:
 **On success:**
-```
+```json
 {
   "code": "ok",
   "results" : [result_array]

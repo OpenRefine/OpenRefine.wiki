@@ -20,7 +20,7 @@ Parameter | Description                 | Required/Optional
  "start" | optional, an integer to specify the first result to return (thus in conjunction with `limit`, support pagination) | optional |
 
 The Suggest API should return results as JSON (JSONP must also be supported). The JSON should consist of a 'result' array containing objects with at least a 'name' and 'id'. The JSON response can optionally include other information as illustrated in this structure for a full JSON response:
-```
+```json
  {
     "code" : "/api/status/ok",
     "status" : "200 OK",
@@ -53,7 +53,7 @@ Here is an example of a minimal request and response using the Suggest API layer
 URL: https://tools.wmflabs.org/openrefine-wikidata/en/suggest/entity?prefix=A5
 JSON response:
 
-```
+```json
 {
   "result": [
     {
@@ -85,7 +85,7 @@ Here is an example of a minimal request and response using the Suggest API layer
 URL: https://tools.wmflabs.org/openrefine-wikidata/en/flyout/entity?id=Q786288
 JSON response:
 
-```
+```json
 {
   "html": "<p style=\"font-size: 0.8em; color: black;\">national road in Latvia</p>",
   "id": "Q786288"

@@ -6,7 +6,7 @@ OpenRefine's presence on Homebrew is found in the Caskroom project, as a "cask",
 
 When there is a new development release of OpenRefine, a member of the community can submit a pull request with the necessary changes to the OpenRefine cask. [Follow the directions on the Homebrew-cask Github](https://github.com/caskroom/homebrew-cask/blob/master/CONTRIBUTING.md#updating-a-cask) - summarized here adapted to OpenRefine:
 
-```
+```shell
 # install and setup script - only needed once
 brew install vitorgalvao/tiny-scripts/cask-repair
 cask-repair --help
@@ -15,7 +15,7 @@ cask-repair --help
 cask-repair openrefine
 ```
 
-The cask-repair tool will prompt you to enter the new version number. It will then use this version number to construct a download URL using the formula (where <tt>{version}</tt> represents the version number):
+The cask-repair tool will prompt you to enter the new version number. It will then use this version number to construct a download URL using the formula (where `{version}` represents the version number):
 
 ```
 https://github.com/OpenRefine/OpenRefine/releases/download/#{version}/openrefine-mac-#{version}.dmg
@@ -31,13 +31,13 @@ As of the writing of this page, OpenRefine 2.7 is the current stable release ver
 
 Once a PR containing the release candidate is merged into caskroom/versions, users will need to add the `caskroom/versions` tap before they can install the release candidate cask. To add this tap, paste this command into the Terminal:
 
-```
+```shell
 brew tap caskroom/versions
 ```
 
 Users will see output like this:
 
-```
+```shell
 ==> Tapping caskroom/versions
   Cloning into '/usr/local/Homebrew/Library/Taps/caskroom/homebrew-versions'...
   remote: Counting objects: 195, done.
@@ -50,7 +50,7 @@ Users will see output like this:
 
 Then, users can install OpenRefine with this command:
 
-```
+```shell
 brew cask install openrefine-dev
 ```
 

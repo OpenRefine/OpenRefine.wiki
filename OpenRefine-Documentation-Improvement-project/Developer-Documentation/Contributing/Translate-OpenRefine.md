@@ -18,7 +18,7 @@ There should be no hard-coded language strings in the HTML or JSON used for the 
 
 If there's no string you can reuse, allocate an available key in the appropriate translation dictionary and add the default string, e.g.
 
-```
+```json
 ...,
 "dictionaryname":{
   "newkey":"new default string for this key",
@@ -27,7 +27,7 @@ If there's no string you can reuse, allocate an available key in the appropriate
 ```
 
 and then set the text (or HTML) of your HTML element using i18n helper method. So given an HTML fragment like:
-```
+```html
 <label id="new-element-id">[untranslated text would have appeared here before]</label>
 ```
 we could set it's text using:

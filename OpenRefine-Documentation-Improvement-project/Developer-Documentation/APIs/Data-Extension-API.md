@@ -24,7 +24,7 @@ Services supporting data extension must add an `extend` field in their service m
 The service endpoint must also accept a new parameter `extend` (in addition to `queries` which is used for reconciliation). Its behaviour is described in the following section.
 
 Example service metadata:
-
+```json
     "extend": {
       "propose_properties": {
         "service_url": "https://tools.wmflabs.org/openrefine-wikidata",
@@ -32,7 +32,7 @@ Example service metadata:
       },
       "property_settings": []
     }
-
+```
 ## Property proposal protocol
 
 The role of the property proposal endpoint is to suggest a list of properties to fetch. As only input, it accepts GET parameters:
@@ -45,6 +45,7 @@ https://tools.wmflabs.org/openrefine-wikidata/en/propose_properties?type=Q335485
 
 The endpoint returns a JSON response as follows:
 
+```json
     {
       "properties": [
         {
@@ -63,7 +64,7 @@ The endpoint returns a JSON response as follows:
       "type": "Q3354859",
       "limit": 3
     }
-
+```
 This endpoint must support JSONP via the `callback` parameter (just like all other endpoints of the reconciliation service).
 
 ## Data extension protocol
@@ -75,7 +76,7 @@ After calling the property proposal endpoint, the consumer (OpenRefine) calls th
   * `settings`: a JSON object storing parameters about how the property should be fetched (see below).
 
 Example:
-
+```json
     {
       "ids": [
         "Q7205598",
@@ -92,7 +93,7 @@ Example:
         }
       ]
     }
-
+```
 The service returns a JSON response formatted as follows:
 
 * `meta` contains a list of column metadata. The order of the properties must be the same
@@ -131,7 +132,7 @@ Cell objects are JSON objects which contain the representation of an OpenRefine 
   Example: `{"bool": false}`
 
 Example of a full response (for the example query above):
-
+```json
     {
       "rows": {
         "Q5661356": {
@@ -196,13 +197,13 @@ Example of a full response (for the example query above):
         }
       ]
     }
-
+```
 ## Settings specification
 
 The `property_settings` field in the service metadata allows the service to declare it accepts some settings for the properties it fetches. They are specified as a list of JSON objects which define the fields which should be exposed to the user.
 
 Each setting object looks like this:
-
+```json
       {
         "default": 0,
         "type": "number",
@@ -210,14 +211,14 @@ Each setting object looks like this:
         "name": "limit",
         "help_text": "Maximum number of values to return per row (0 for no limit)"
       }
-
+```
 It is essentially a definition of a form field in JSON, with self-explanatory fields.
 The `type` field specifies the type of the form field (among `number`, `select`, `text`, `checkbox`).
 The field `default` gives the default value of the form: the service must assume this value if the
 client does not specify this setting.
 
 For the `select` field, an additional `choices` field defines the possible choices, with both labels and values:
-
+```json
       {
         "default": "any",
         "label": "References",
@@ -239,9 +240,9 @@ For the `select` field, an additional `choices` field defines the possible choic
         ],
         "help_text": "Filter statements by their references"
       }
-
+```
 When querying the service for rows, the client can pass an optional `settings` object in each of the requested columns:
-
+```json
      {
         "id": "P342",
         "settings": {
@@ -249,6 +250,6 @@ When querying the service for rows, the client can pass an optional `settings` o
            "references": "referenced",
         }
      }
-
+```
 Each key of the settings object must correspond to one form field proposed by the service. The value of that key is the value of the form field represented as a string (for uniformity and consistency with JSON form serialization).
 The settings are intended to modify the results returned by the service: of course, the semantics of the settings is up to the service (as the service defines itself what settings it accepts).

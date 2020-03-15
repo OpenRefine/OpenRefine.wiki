@@ -22,6 +22,6 @@ To submit a bug or make a feature requeset, [raise an issue on the OpenRefine Gi
 
 ### Sponsorship
 
-- OpenRefine is currently funded by [https://newslab.withgoogle.com/|](Google+Inc.+News+Lab)
-- [https://docs.google.com/spreadsheets/d/17hldPOw8W\_TGM2DuKWbkFX-rexkQiE5esluZ8buadao/edit?usp=sharing](Financials) 
+- OpenRefine is currently funded by [Google+Inc.+News+Lab](https://newslab.withgoogle.com/|)
+- [Financials](https://docs.google.com/spreadsheets/d/17hldPOw8W\_TGM2DuKWbkFX-rexkQiE5esluZ8buadao/edit?usp=sharing) 
 
