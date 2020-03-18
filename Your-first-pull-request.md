@@ -18,4 +18,4 @@ This describes the overall steps to your first code contribution in OpenRefine. 
 
 - commit your changes, using a message that contains "closes #1234" or "fixes #1234", such that your commit is linked to the issue you are working on.
 
-- push your branch to your fork and create a pull request for it, explaining the approach you have used, any design decisions you have taken.
+- push your branch to your fork and create a pull request for it, explaining the approach you have used, any design decisions you have made.
