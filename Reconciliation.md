@@ -4,8 +4,7 @@
 -----
 
 **NOTE:** OpenRefine Reconciliation does **NOT** work against a **SPARQL
-endpoint** at [
-https://github.com/OpenRefine/OpenRefine/issues/1212](this%20time), but
+endpoint** at [this time](https://github.com/OpenRefine/OpenRefine/issues/1212), but
 instead only a [Reconciliation Service
 Api](Reconciliation%20Service%20API).
 
