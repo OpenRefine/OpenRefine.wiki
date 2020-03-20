@@ -162,6 +162,8 @@ Result:
   forEach(cell.cross("My Address Book", "friend"),r,forNonBlank(r.cells["address"].value,v,v,"")).join("|")
 ```
 
+_Also note that felixlohmeier has written a nice enhanced cross function that can do a cross with repeating values in the same cell (i.e. comma delimiter list)._ [https://gist.github.com/felixlohmeier/a5a893190e4aa8e26091664908d04e20](https://gist.github.com/felixlohmeier/a5a893190e4aa8e26091664908d04e20)
+
 ### facetCount(choiceValue, string facetExpression, string columnName)
 
 Returns the facet count corresponding to the given choice value
