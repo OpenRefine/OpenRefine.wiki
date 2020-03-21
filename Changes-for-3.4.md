@@ -5,6 +5,7 @@
 * A `cell.error` field has been added, to fetch the error message stored in a cell ([#525](https://github.com/OpenRefine/OpenRefine/issues/525))
 * A new menu item was created to extract entity identifiers from a reconciled column ([#1975](https://github.com/OpenRefine/OpenRefine/issues/1975))
 * It is now possible to quote all cell values in the custom tabular exporter ([#1869](https://github.com/OpenRefine/OpenRefine/issues/1869))
+* An option was added in the CSV/TSV importer to strip whitespace in cell values ([#791](https://github.com/OpenRefine/OpenRefine/issues/791))
 
 ## Bug fixes
 
