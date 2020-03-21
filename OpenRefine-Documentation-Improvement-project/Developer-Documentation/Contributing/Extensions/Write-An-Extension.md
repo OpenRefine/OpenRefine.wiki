@@ -17,7 +17,7 @@ Please note that you should bundle any dependencies yourself, so you are insulat
 A OpenRefine extension sits in a file directory that contains the following files and sub-directories:
 
 ```
-build.xml
+pom.xml
   src/
       com/foo/bar/... *.java source files
   module/
@@ -50,6 +50,6 @@ which makes sure that the core module of OpenRefine is loaded before the extensi
 
 The file named controller.js is responsible for registering the extension's hooks into OpenRefine. Look at the sample-extension extension's [controller.js](https://github.com/OpenRefine/OpenRefine/blob/master/extensions/sample/module/MOD-INF/controller.js) file for an example. It should have a function called init() that does the hook registrations.
 
-The `build.xml` file is an [Apache Ant](http://ant.apache.org/) build file. You can make a copy of the sample extension's `build.xml` file to get started. The important point here is that the Java classes should be built into the `module/MOD-INF/classes` sub-directory.
+The `pom.xml` file is an [Apache Maven](http://maven.apache.org/) build file. You can make a copy of the sample extension's `pom.xml` file to get started. The important point here is that the Java classes should be built into the `module/MOD-INF/classes` sub-directory.
 
-Note that your extension's Java code would need to reference some libraries used in OpenRefine and OpenRefine's Java classes themselves. The libraries are in [/main/webapp/WEB-INF/lib/](https://github.com/OpenRefine/OpenRefine/tree/master/main/webapp/WEB-INF/lib) and OpenRefine's classes are in [main/webapp/modules/core/MOD-INF/classes/](https://github.com/OpenRefine/OpenRefine/tree/master/main/webapp/modules/core/MOD-INF/classes).
+Note that your extension's Java code would need to reference some libraries used in OpenRefine and OpenRefine's Java classes themselves. These dependencies are reflected in the Maven configuration for the extension.
