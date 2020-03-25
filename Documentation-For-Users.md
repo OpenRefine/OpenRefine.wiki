@@ -78,7 +78,7 @@ the logic of using OpenRefine are collected under [[External Resources|External 
 
 - [[Jython|Jython]]
 - [[General Refine Expression Language (GREL)|General Refine Expression Language]]
-  - [Variables|Variables]]
+  - [[Variables|Variables]]
     - [[Reconciliation Variables|https://github.com/OpenRefine/OpenRefine/wiki/Variables\#recon]]
   - [[Controls|GREL Controls]]
   - [[Functions|GREL Functions]]
