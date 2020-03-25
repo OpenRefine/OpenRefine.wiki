@@ -2,8 +2,8 @@ _Documentation hub for users_
 
 Where to start?
 
-- [[How to install and run|Installation Instructions]][upgrading%20from%20google%20refine](https://github.com/OpenRefine/OpenRefine/wiki/Upgrading-To2p0)
-- [[How to use|User Guide]
+- [[How to install and run|Installation Instructions]][upgrading from Google Refine](https://github.com/OpenRefine/OpenRefine/wiki/Upgrading-To2p0)
+- [[How to use|User Guide]]
 - [[Allocating more memory|FAQ-Allocate-More-Memory]]
 - Search our Wiki - type search terms in black bar along top, then
   choose "Wiki" from results listing (not "Code").
@@ -28,8 +28,8 @@ out for other tools to consume.
   - [[Editing cells|Cell Editing]], editing cells by [[Clustering|Clustering]]
   - [[Editing columns|Column Editing]], creating columns by [[Extending data|Extending Data]]
   - [[Editing rows|Row Editing]]
-  - (Understanding expressions|Understanding Expressions]
-  - (Understanding regular expressions|Understanding Regular Expressions]
+  - [[Understanding expressions|Understanding Expressions]]
+  - [[Understanding regular expressions|Understanding Regular Expressions]]
 - [[Exporting|Exporters]]
 - [[History|History]] (undo/redo)
 
@@ -38,14 +38,14 @@ to link text names in your data to database identifiers (also known as
 database keys, IDs). By reconciling your data, you can extend your data
 further by fetching additional information or properties.
 
-- [[Reconciliation%20-%20And%20fetching%20additional%20data%20with%20Wikidata|Reconciliation]]
-- [[Data%20sources|Reconcilable Data Sources]]
-- [[Using%20Web%20Services%20to%20extend%20data|Extending Data]]
+- [[Reconciliation - And fetching additional data with Wikidata|Reconciliation]]
+- [[Data sources|Reconcilable Data Sources]]
+- [[Using Web Services to extend data|Extending Data]]
 
 **Extensions:** Add even more features to Refine by installing
 extensions.
 
-- [[Installing%20Extensions|Installing Extensions]]
+- [[Installing Extensions|Installing Extensions]]
 - [[Extensions|Extensions]] that we know about
 
 # Recipes and worked examples
@@ -59,13 +59,13 @@ of steps, and tips and tricks.
 and there are full recipes:
 
 - [Geocoding](Geocoding) - translating street addresses to lat/lng coordinates
-- [[Fetching%20URLs%20From%20Web%20Services|Fetching URLs From Web Services]] - grabbing from
+- [[Fetching URLs From Web Services|Fetching URLs From Web Services]] - grabbing from
   the Web more data related to the data you already have
-- [[Web%20Scraping%20&%20Extracting%20items%20from%20HTML%20pages|StrippingHTML]]
-- [[Using%20Python%20as%20your%20expression%20language|Jython]]
-- [[Parsing%20and%20Formatting%20Phone%20Numbers%20-%20Using%20Java%20with%20Python|Jython\#tutorial---working-with-phone-numbers-using-java-libraries-inside-python]]
-- [[Extending%20Jython%20with%20pypi%20modules|Extending-Jython-with-pypi-modules]]
-- [[Integrating%20with%20Jupyter%20notebooks|Jupyter]]
+- [[Web Scraping & Extracting items from HTML pages|StrippingHTML]]
+- [[Using Python as your expression language|Jython]]
+- [[Parsing and Formatting Phone Numbers - Using Java with Python|Jython\#tutorial---working-with-phone-numbers-using-java-libraries-inside-python]]
+- [[Extending Jython with pypi modules|Extending-Jython-with-pypi-modules]]
+- [[Integrating with Jupyter notebooks|Jupyter]]
 
 Many **tutorials and worked examples** that illustrate project flow and
 the logic of using OpenRefine are collected under [[External Resources|External Resources]]
@@ -94,12 +94,12 @@ the logic of using OpenRefine are collected under [[External Resources|External 
 While there's a lot of information in this wiki, there's plenty more
 online too. Here are some notable sites,
 
-- [[RefinePro%20Knowledge%20Base%20for%20OpenRefine|http://kb.refinepro.com/]]
-- [[Tony%20Hirst's%20blog|http://blog.ouseful.info/tag/google-refine/]]
+- [[RefinePro Knowledge Base for OpenRefine|http://kb.refinepro.com/]]
+- [[Tony Hirst's blog|http://blog.ouseful.info/tag/google-refine/]]
 - Rod Whiteley's
-  [[GREL%20Quick%20Reference|http://co-synergy.com/GREL%20Quick%20Reference.pdf]] (PDF)
+  [[GREL Quick Reference|http://co-synergy.com/GREL%20Quick%20Reference.pdf]] (PDF)
 - Yours?
-  [[Let%20us%20know!|http://groups.google.com/group/openrefine/]]
+  [[Let us know!|http://groups.google.com/group/openrefine/]]
 
 And of course
-[[searching%20online|https://www.google.com/search?q=%22open+refine%22]]
+[[searching online|https://www.google.com/search?q=%22open+refine%22]]
