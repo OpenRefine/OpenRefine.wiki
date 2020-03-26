@@ -14,7 +14,7 @@ syntactic sugar.
 
   - [GREL Boolean Functions](GREL%20Boolean%20Functions)
   - [GREL String Functions](GREL%20String%20Functions)
-  - [ GREL Array Functions](GREL%20Array%20Functions%20)
-  - [ GREL Math Functions](GREL%20Math%20Functions%20)
-  - [ GREL Date Functions](GREL%20Date%20Functions%20)
-  - [ GREL Other Functions](GREL%20Other%20Functions%20)
+  - [ GREL Array Functions](GREL%20Array%20Functions)
+  - [ GREL Math Functions](GREL%20Math%20Functions)
+  - [ GREL Date Functions](GREL%20Date%20Functions)
+  - [ GREL Other Functions](GREL%20Other%20Functions)
