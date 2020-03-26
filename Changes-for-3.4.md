@@ -8,6 +8,7 @@
 * An option was added in the CSV/TSV importer to strip whitespace in cell values ([#791](https://github.com/OpenRefine/OpenRefine/issues/791))
 * The Google Sheets and Google Drive export have been added to the main "Export" menu ([#2453](https://github.com/OpenRefine/OpenRefine/issues/2453))
 * The `cross` function is no longer restricted to source values from the column where it is invoked ([#1950](https://github.com/OpenRefine/OpenRefine/issues/1950))
+* The `cross` function now works for any type of cell value ([#2461](https://github.com/OpenRefine/OpenRefine/issues/2461))
 * It is now possible to configure the `maxlag` value used by the Wikidata extension by setting `wikibase:upload:maxLag` to some integer in the preferences ([#2304](https://github.com/OpenRefine/OpenRefine/issues/2304))
 
 ## Bug fixes
