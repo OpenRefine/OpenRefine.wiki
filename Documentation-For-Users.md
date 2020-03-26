@@ -2,7 +2,8 @@ _Documentation hub for users_
 
 Where to start?
 
-- [[How to install and run|Installation Instructions]][upgrading from Google Refine](https://github.com/OpenRefine/OpenRefine/wiki/Upgrading-To2p0)
+- [[How to install and run|Installation Instructions]]
+- [Upgrading from Google Refine](https://github.com/OpenRefine/OpenRefine/wiki/Upgrading-To2p0)
 - [[How to use|User Guide]]
 - [[Allocating more memory|FAQ-Allocate-More-Memory]]
 - Search our Wiki - type search terms in black bar along top, then
