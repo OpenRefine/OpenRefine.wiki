@@ -1,1 +1,1 @@
-Can someone please put this back up? Why is it empty?
+See [FAQ-Allocate-More-Memory](https://github.com/OpenRefine/OpenRefine/wiki/FAQ-Allocate-More-Memory)
