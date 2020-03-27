@@ -38,7 +38,7 @@ We also offer [Outreachy projects](https://www.outreachy.org/apply/project-selec
 This requires implementing the [reconciliation API](https://reconciliation-api.github.io/specs/latest/) as a server in the backend. Such an implementation would be useful even if not all of the features of the reconciliation API are implemented initially.
 * **Expected outcomes:** the OpenRefine backend can expose reconciliation services for projects in its workspace
 * **Skills required/preferred:** primarily backend-side, so familiarity with Java is important.
-* **Possible mentors:** [@wetneb](https://github.com/wetneb)
+* **Possible mentors:** [@wetneb](https://github.com/wetneb) [@tfmorris](https://github.com/tfmorris)
 * **Relevant issues:** [#2003](https://github.com/OpenRefine/OpenRefine/issues/2003), [#941](https://github.com/OpenRefine/OpenRefine/issues/941), [#176](https://github.com/OpenRefine/OpenRefine/issues/176)
 
 ## Template
