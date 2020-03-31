@@ -54,6 +54,7 @@ To run OpenRefine from the command line (assuming you have been able to build fr
 ```shell
 ./refine
 ```
+By default, OpenRefine will use [refine.ini](https://github.com/OpenRefine/OpenRefine/blob/master/refine.ini) for configuration. You can copy it and rename it to `refine-dev.ini`, which will be used for configuration instead. `refine-dev.ini` won't be tracked by Git, so feel free to put your custom configurations in it.
 
 ### Building Distributions (Kits)
 
