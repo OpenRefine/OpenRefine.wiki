@@ -19,7 +19,7 @@ default "Code").
   - [Preferences - we have an issue to document these better](https://github.com/OpenRefine/OpenRefine/issues/1677)
   - [[Documentation For Users]]
   - [[General Refine Expression Language\(GREL\) Reference|Documentation-For-Users\#reference]]
-  - [[Common-Use-Case-Examples]]
+  - [[Common Use Case Examples]]
 
 ### Get help:
 
