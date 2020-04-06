@@ -1,12 +1,12 @@
-*Understanding expressions.*
+*Understanding expressions*
 
 ## Introduction
 
 OpenRefine supports "expressions" mostly to transform existing data or
 to create new data based on existing data, much like how spreadsheet
 software supports "formulas". There are, however, significant
-differences between \[DocumentationForUsers\#Expressions OpenRefine's
-expressions\] and typical spreadsheet formulas.
+differences between [OpenRefine's
+expressions](DocumentationForUsers#Expressions) and typical spreadsheet formulas.
 
 ### \[\[Variables\]\]
 
