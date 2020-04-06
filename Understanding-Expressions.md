@@ -12,9 +12,8 @@ expressions\] and typical spreadsheet formulas.
 
 Consider this sample data set
 
-|     |            |       |
+| ID  | friend     | age   |
 | --- | ---------- | ----- |
-| \=  | \=friend   | \=age |
 | 1\. | John Smith | 28    |
 | 2\. | Jane Doe   | 33    |
 
@@ -137,7 +136,7 @@ The dot notation can also be used to access member fields:
 For member fields whose names are not words (e.g., they contain spaces
 or other characters), use the bracket notation:
 
-|                       |                                                                      |
+| example               | description                                                          |
 | --------------------- | -------------------------------------------------------------------- |
 | `cells["First Name"]` | access the cell in the column called "First Name" of the current row |
 
