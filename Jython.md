@@ -3,7 +3,7 @@
 #### Tutorials
 
   - [[Using Jython with Java libraries|Jython\#tutorial---working-with-phone-numbers-using-java-libraries-inside-python]]
-  - [[PIP - Extending Jython with pypi modules|Extending-Jython-with-pypi-modules]
+  - [[PIP - Extending Jython with pypi modules|Extending-Jython-with-pypi-modules]]
   - [[Using Jython and BeautifulSoup to handle Entity Extraction and HTML markup removal|StrippingHTML]]
 
 Full docs on the Jython language are at its official site
