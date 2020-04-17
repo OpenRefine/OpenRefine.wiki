@@ -28,6 +28,7 @@ To see what functions are supported by OpenRefine's build system, type
 ### Building
 To build the OpenRefine application from source type:
 ```shell
+./refine clean
 ./refine build
 ```
 
