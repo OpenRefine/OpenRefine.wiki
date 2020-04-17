@@ -242,6 +242,10 @@ could save a **permalink** to the current state of the application (much
 like you can save permalinks in any decent web application). Find the
 "permalink" after the project's name, at the top.
 
-Other facets to be documented: - Timeline - select by date - Scatterplot
-- plot x/y graph and select by rectangular area - Duplicates - Word,
-Text Length, Character code, etc
+## Timeline, Scatterplot, Duplicates, Word and other Facets
+Theses facets still need to be documented.
+
+- Timeline: select by date
+- Scatterplot: plot x/y graph and select by rectangular area
+- Duplicates 
+- Word, Text Length, Character code, etc
