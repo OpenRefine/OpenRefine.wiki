@@ -5,10 +5,11 @@
 Each cell in an OpenRefine project contains a value of a specific
 'type'. The types supported are:
 
-  - String
-  - Number
-  - Date
-  - Boolean
+  - string
+  - number
+  - boolean
+  - date
+  - array
   - error
   - null
 
