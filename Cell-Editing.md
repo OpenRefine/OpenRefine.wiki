@@ -24,8 +24,10 @@ transformation in OpenRefine.
 value' (see <https://techterms.com/definition/null> for a slightly
 fuller definition).
 
+The `type(a value)` function can give you information about the type of a variable or the value of a cell.
+
 Further details of our Data Model are in a section on this wiki page:
-[Server-Side-Architecture#data-model](Server-Side-Architecture\#data-model)
+[Server Side Architecture](Server-Side-Architecture\#data-model)
 
 ## Editing One Cell at A Time
 
