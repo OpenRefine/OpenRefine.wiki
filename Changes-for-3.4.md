@@ -39,6 +39,7 @@
 * Fixed detection of XML files from their MIME type when downloading them from a URL ([#2420](https://github.com/OpenRefine/OpenRefine/issues/2420))
 * A bug preventing users from logging in to Wikidata due to a change on Wikidata's side on 2010-04-08 was fixed ([#2526](https://github.com/OpenRefine/OpenRefine/issues/2526))
 * Columns named « toString » or other Javascript object methads are no longer displayed as collapsed ([#2451](https://github.com/OpenRefine/OpenRefine/issues/2451))
+* Pressing Enter in the Wikidata login and edit summary forms submits the corresponding dialogs ([#2459](https://github.com/OpenRefine/OpenRefine/issues/2459))
 
 ## For developers
 
