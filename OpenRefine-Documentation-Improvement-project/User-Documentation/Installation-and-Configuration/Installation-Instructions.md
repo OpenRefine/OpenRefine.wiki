@@ -10,10 +10,11 @@
   * [Prepare for upgrading](#prepare-for-upgrading)
   * [Perform the upgrade](#perform-the-upgrade)
 - [ALTERNATIVES](#alternatives)
+  * [Nightly Releases](#nightly-releases)
   * [Development Version](#development-version)
   * [Running As a Server](#running-as-a-server)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small
 
 
 # INSTALL
@@ -118,6 +119,11 @@ This will start OpenRefine and open your browser to its starting page.
 6. (Optional) Begin to import your OpenRefine .tar.gz Projects that you intend to work with, 1 by 1 while verifying things are OK. 
 
 # ALTERNATIVES
+## Nightly Releases
+
+We provide snapshot releases of the latest development version of OpenRefine, which contain the latest features implemented but might also be less stable.  
+* https://github.com/OpenRefine/OpenRefine-nightly-releases
+
 ## Development Version
 
 If you want to try the very latest developments in OpenRefine, you can try installing the current development version. The development version hasn't had the same level of testing that the release
