@@ -1,27 +1,32 @@
-- [How to install and run Refine](#how-to-install-and-run-refine)
+- [INSTALL](#install)
   * [Requirements](#requirements)
+  * [Recommended Browsers](#recommended-browsers)
   * [Release Version](#release-version)
-  * [Windows](#windows)
-  * [macOS](#macos)
-    + [Obtaining server logs on Mac](#obtaining-server-logs-on-mac)
-  * [Linux](#linux)
-  * [Running As a Server](#running-as-a-server)
+    + [Windows](#windows)
+    + [macOS](#macos)
+      - [Obtaining server logs on Mac](#obtaining-server-logs-on-mac)
+    + [Linux](#linux)
+- [UPGRADE](#upgrade)
+  * [Prepare for upgrading](#prepare-for-upgrading)
+  * [Perform the upgrade](#perform-the-upgrade)
+- [ALTERNATIVES](#alternatives)
   * [Development Version](#development-version)
+  * [Running As a Server](#running-as-a-server)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
-## How to install and run Refine
 
+# INSTALL
 OpenRefine is a desktop application in that you download it, install it, and run it on your own computer. However, unlike most other desktop applications, it runs as a small web server on your own computer and you point your web browser at that web server in order to use Refine. So, think of Refine as a personal and private web application.
 
-### Requirements
+## Requirements
 1. [[Java JRE/JDK installed|Setup-JAVA]]  (If you are running a 64 bit operating system, then it's recommended that you install 64 bit Java)
 
 2. **A Supported OS**:  Windows, Linux, macOS
 
 NOTE: On Windows we do NOT support Cygwin, MSYS2, or Git Bash for running OpenRefine, instead just use Windows Terminal
 
-### Recommended Browsers
+## Recommended Browsers
 
 OpenRefine works best on browsers based on Webkit, such as:
 * Google Chrome
@@ -31,7 +36,7 @@ OpenRefine works best on browsers based on Webkit, such as:
 
 We are aware of some minor rendering and performance issues on other browsers such as Firefox.
 
-### Release Version
+## Release Version
 
 * OpenRefine requires you to have a working Java JRE, otherwise you will not be able to start OpenRefine. (the commmand window will just open and close quickly after you double click on OpenRefine.exe)
 * [Download OpenRefine here](https://github.com/OpenRefine/OpenRefine/releases).
@@ -100,7 +105,31 @@ This will start OpenRefine and open your browser to its starting page.
 
 **Shut down:** Press ```Ctrl-C``` in the shell.
 
-### Running As a Server
+# UPGRADE
+
+## Prepare for upgrading ###
+1. [Backup your OpenRefine data in your workspace](https://github.com/OpenRefine/OpenRefine/wiki/FAQ-Where-Is-Data-Stored)
+2. (Optional) Export existing OpenRefine Project(s) that you want to continue to work with after upgrade (create *.tar.gz files)
+
+## Perform the upgrade ###
+3. Install OpenRefine [latest release](https://github.com/OpenRefine/OpenRefine/releases/latest)
+4. Install updated extensions (RDF, etc.)
+5. Copy your previously backed up OpenRefine workspace directory back into place, following reverse of step 1.
+6. (Optional) Begin to import your OpenRefine .tar.gz Projects that you intend to work with, 1 by 1 while verifying things are OK. 
+
+# ALTERNATIVES
+## Development Version
+
+If you want to try the very latest developments in OpenRefine, you can try installing the current development version. The development version hasn't had the same level of testing that the release
+version has, but we generally try to keep it in good shape.  It will have bug
+fixes which are not yet available in the release version, but may also have
+new bugs as well.
+
+The installation process for the Development version is more complex as the software has not been prepared for general distribution.
+
+* [Step-by-step to get & build the development version](Building-OpenRefine-From-Source).
+
+## Running As a Server
 
 By default (and for security reasons), Refine only listens to TCP requests coming from localhost (127.0.0.1), on port 3333 (by default). If you want to share your Refine instance with colleagues and respond to TCP requests to any IP address of the machine, run Refine like this from the command line:
 
@@ -132,13 +161,3 @@ On macOS, you can add a specific entry to the Info.plist file located within the
 
 Please note that if your machine has an external IP (is exposed to the Internet), you should not do this, or should protect it behind a proxy or firewall, e.g. `nginx`.
 
-### Development Version
-
-If you want to try the very latest developments in OpenRefine, you can try installing the current development version. The development version hasn't had the same level of testing that the release
-version has, but we generally try to keep it in good shape.  It will have bug
-fixes which are not yet available in the release version, but may also have
-new bugs as well.
-
-The installation process for the Development version is more complex as the software has not been prepared for general distribution.
-
-* [Step-by-step to get & build the development version](Building-OpenRefine-From-Source).
