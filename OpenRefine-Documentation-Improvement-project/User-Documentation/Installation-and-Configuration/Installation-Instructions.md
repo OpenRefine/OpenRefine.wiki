@@ -121,7 +121,7 @@ This will start OpenRefine and open your browser to its starting page.
 # ALTERNATIVES
 ## Nightly Releases
 
-We provide snapshot releases of the latest development version of OpenRefine, which contain the latest features implemented but might also be less stable.  
+We provide easy to install packaged snapshot releases of the latest development version of OpenRefine, which contain the latest features implemented but might also be less stable.  You should [backup your workspace](https://github.com/OpenRefine/OpenRefine/wiki/FAQ-Where-Is-Data-Stored) before trying one.
 * https://github.com/OpenRefine/OpenRefine-nightly-releases
 
 ## Development Version
