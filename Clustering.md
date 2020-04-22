@@ -59,5 +59,4 @@ be similar. How conservative or liberal the feature should work depends
 on your data, but it is safer to be conservative and cautious in
 merging. Of course, you can always undo each cluster and edit operation.
 
-For more of the theory behind clustering, see [[Clustering In
-Depth|Clustering In Depth]].
+For more of the theory behind clustering, see [Clustering In Depth](https://github.com/OpenRefine/OpenRefine/wiki/Clustering-In-Depth).
