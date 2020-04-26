@@ -42,6 +42,7 @@
 * Pressing Enter in the Wikidata login and edit summary forms submits the corresponding dialogs ([#2459](https://github.com/OpenRefine/OpenRefine/issues/2459))
 * The datatype of a cell is correctly pre-filled when editing its value ([#2424](https://github.com/OpenRefine/OpenRefine/issues/2424))
 * The MIME types used for Excel export have been fixed ([#2595](https://github.com/OpenRefine/OpenRefine/issues/2595))
+* XLSX exports are no longer limited to 256 columns ([#2600](https://github.com/OpenRefine/OpenRefine/issues/2600))
 
 ## For developers
 
