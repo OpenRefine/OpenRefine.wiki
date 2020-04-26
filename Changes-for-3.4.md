@@ -1,5 +1,6 @@
 ## New features
 
+* We now offer a Windows package with embedded Java runtime engine (no need to install Java with this one) ([#2272](https://github.com/OpenRefine/OpenRefine/issues/2272))
 * Importing data from SQLite is now possible ([#2323](https://github.com/OpenRefine/OpenRefine/pull/2323))
 * Modal dialogs can now be closed with the ESC key ([#1018](https://github.com/OpenRefine/OpenRefine/issues/1018))
 * A `cell.error` field has been added, to fetch the error message stored in a cell ([#525](https://github.com/OpenRefine/OpenRefine/issues/525))
