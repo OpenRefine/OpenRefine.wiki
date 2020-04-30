@@ -1,4 +1,4 @@
-- [INSTALL](#install)
+- [Install](#install)
   * [Requirements](#requirements)
   * [Recommended Browsers](#recommended-browsers)
   * [Release Version](#release-version)
@@ -6,10 +6,10 @@
     + [macOS](#macos)
       - [Obtaining server logs on Mac](#obtaining-server-logs-on-mac)
     + [Linux](#linux)
-- [UPGRADE](#upgrade)
+- [Upgrade](#upgrade)
   * [Prepare for upgrading](#prepare-for-upgrading)
   * [Perform the upgrade](#perform-the-upgrade)
-- [ALTERNATIVES](#alternatives)
+- [Alternatives](#alternatives)
   * [Nightly Releases](#nightly-releases)
   * [Development Version](#development-version)
   * [Running As a Server](#running-as-a-server)
@@ -17,7 +17,7 @@
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 
-# INSTALL
+# Install
 OpenRefine is a desktop application in that you download it, install it, and run it on your own computer. However, unlike most other desktop applications, it runs as a small web server on your own computer and you point your web browser at that web server in order to use Refine. So, think of Refine as a personal and private web application.
 
 ## Requirements
@@ -106,7 +106,7 @@ This will start OpenRefine and open your browser to its starting page.
 
 **Shut down:** Press ```Ctrl-C``` in the shell.
 
-# UPGRADE
+# Upgrade
 
 ## Prepare for upgrading ###
 1. [Backup your OpenRefine data in your workspace](https://github.com/OpenRefine/OpenRefine/wiki/FAQ-Where-Is-Data-Stored)
@@ -118,7 +118,7 @@ This will start OpenRefine and open your browser to its starting page.
 5. Copy your previously backed up OpenRefine workspace directory back into place, following reverse of step 1.
 6. (Optional) Begin to import your OpenRefine .tar.gz Projects that you intend to work with, 1 by 1 while verifying things are OK. 
 
-# ALTERNATIVES
+# Alternatives
 ## Nightly Releases
 
 We provide easy to install packaged snapshot releases of the latest development version of OpenRefine, which contain the latest features implemented but might also be less stable.  You should [backup your workspace](https://github.com/OpenRefine/OpenRefine/wiki/FAQ-Where-Is-Data-Stored) before trying one.
