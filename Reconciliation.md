@@ -7,7 +7,7 @@
 - [Keep all the suggestions made](#keep-all-the-suggestions-made)
 - [Wikidata specific](#wikidata-specific)
   * [Property paths](#property-paths)
-  * [Labels, Descriptions, Aliases and Sitelinks](#labels--descriptions--aliases-and-sitelinks)
+  * [Labels, Descriptions, Aliases and Sitelinks](#labels-descriptions-aliases-and-sitelinks)
   * [Comparing values](#comparing-values)
   * [Language settings](#language-settings)
 - [Additional Resources](#additional-resources)
