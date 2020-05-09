@@ -1,3 +1,19 @@
+# Table of Contents
+- [Basics](#basics)
+- [Restricting matches by type](#restricting-matches-by-type)
+- [Reconciling with additional columns](#reconciling-with-additional-columns)
+- [Reconciling via unique identifiers](#reconciling-via-unique-identifiers)
+- [Fetching extra data from the reconciled database](#fetching-extra-data-from-the-reconciled-database)
+- [Keep all the suggestions made](#keep-all-the-suggestions-made)
+- [Wikidata specific](#wikidata-specific)
+  * [Property paths](#property-paths)
+  * [Labels, Descriptions, Aliases and Sitelinks](#labels--descriptions--aliases-and-sitelinks)
+  * [Comparing values](#comparing-values)
+  * [Language settings](#language-settings)
+- [Additional Resources](#additional-resources)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+
 *This page is also available in
 [Japanese](http://qiita.com/yayamamo/items/eade3e5788e6f359bce7).*
 
@@ -5,8 +21,7 @@
 
 **NOTE:** OpenRefine Reconciliation does **NOT** work against a **SPARQL
 endpoint** at [this time](https://github.com/OpenRefine/OpenRefine/issues/1212), but
-instead only a [Reconciliation Service
-Api](Reconciliation%20Service%20API).
+instead only a [Reconciliation Service Api](Reconciliation%20Service%20API).
 
 -----
 
@@ -163,7 +178,7 @@ except when no items of the given type could be found for the particular
 name. In this case, items with no type can be returned: they will have a
 low score and will not be matched automatically.
 
-## Refining by property
+## Reconciling with additional columns
 
 Names are ambiguous, and sometimes your dataset contains other columns
 that can help identify which item is being referred to. The
@@ -199,7 +214,96 @@ first row, there is a slight mismatch between the sport in the table
 match does not reach the perfect score (100) and is therefore not
 matched automatically.
 
-## Advanced usage: property paths
+## Reconciling via unique identifiers
+
+Many Wikidata items come with external unique identifiers, so if you
+have some in your dataset they can be very useful to get a precise
+reconciliation. When a Wikidata property corresponding to a unique
+identifier is used, the reconciliation interface uses a different
+matching strategy. It first retrieves any items with this identifier and
+gives it the perfect matching score (100). All the other properties are
+ignored, including the original name in the column being reconciled. If
+no item bears the supplied unique identifier, the reconciliation
+interface falls back on the standard strategy, using string search and
+fuzzy matching.
+
+**Note:** Sometimes the same external identifier is assigned to
+different Wikidata items (in which case the conflict will be flagged in
+Wikidata as a uniqueness constraint violation). In this case, the
+multiple items are returned but are not automatically matched.
+
+**Note:** It is important to supply the unique identifiers in the same
+format as they are stored on Wikidata. Matching of identifiers is done
+with strict string equality. Case differences, spaces or leading zeros
+all matter. Check the documentation of the relevant Wikidata property
+for the expected format.
+
+This alternative matching strategy is only used for unique identifiers
+belonging to the reconciled items. For instance, while the
+[ISO%203166-1%20alpha-2%20code%20\(P297\)](https://www.wikidata.org/wiki/Property:P297)
+is a unique identifier for countries, it will not be used as a unique
+identifier for cities reconciled with the SPARQL property path
+`P17/P297` demonstrated above.
+
+However, disjunctions of unique identifiers can be still used: for
+instance, suppose you have a column containing sometimes a
+[DOI%20\(P356\)](https://www.wikidata.org/wiki/Property:P356), and
+sometimes a
+[CiteSeerX%20ID%20\(P3784\)](https://www.wikidata.org/wiki/Property:P3784).
+If you are confident that such ids are not ambiguous (which is the case
+in this example as the formats are incompatible), then you can reconcile
+with this column mapped to `(P356|P3784)`. For each row, any item with
+the given value as either a DOI or a CiteSeerX id will be matched,
+ignoring the other values.
+
+## Fetching extra data from the reconciled database
+
+One reason to reconcile a dataset to some database is that it allows you
+to pull data from the database into OpenRefine. There are essentially
+two ways to do this.
+
+  - If the reconciliation service supports the [Data Extension
+    API](Data%20Extension%20API), then you can use the "Add columns from
+    reconciled values" action to augment your OpenRefine project with
+    new columns: ![Screencast of the data extension
+    workflow](https://camo.githubusercontent.com/50b7b519f055af6a8d81951f7a7f652c49e704e6/687474703a2f2f70696e746f63682e756c6d696e666f2e66722f393264636464323066332f7265636f726465642e676966)
+  - If the reconciliation service does not support this feature, look
+    out for a generic web API for that data source. You can use the "Add
+    column by fetching URLs" operation to call this API with the ids
+    obtained from the reconciliation process. For instance, if you have
+    used the OpenCorporates service, you can use
+    [their%20API](https://api.opencorporates.com/documentation/API-Reference)
+    to fetch JSON-formatted data about the reconciled companies. The
+    GREL expression
+    `"https://api.opencorporates.com/companies/"+cell.recon.match.id`
+    will be translated to URLs like
+    <https://api.opencorporates.com/companies/17087985>, whose content
+    can then be parsed in OpenRefine.
+
+## Keep all the suggestions made
+
+To keep all suggestion made by the reconciliation service and not match
+against the best one:
+
+1.  Before starting reconciliation un-check option Auto-match candidates
+    with high confidence in Reconcile dialog (it's at the bottom).
+    1.  After reconciliation you should be able to see all three
+        suggested reconciliation candidates. This step is optional - it
+        is just for you to see what will be extracted.
+2.  After reconciliation click on the reconciled column and choose Add
+    column based on this column.
+    1.  Put following expression in the Expression field if you want the
+        value: `cell.recon.candidates[0].name`
+    2.  if you want a link to Wikidata use this expression:
+        `cell.recon.candidates[0].id`
+    3.  To get all of the IDs at the same time use the expression:
+        `cell.recon.candidates.join(',')` , which will give you a comma
+        separated list of all the IDs. Then use the command "Split
+        multi-valued cells" to split the identifiers into individual
+        rows.
+
+## Wikidata specific
+### Property paths
 
 **This feature is specific to the reconciliation interface for
 Wikidata.**
@@ -258,12 +362,12 @@ They can be accessed as follows:
 
 (L for label , D for description, A for aliases, S for sitelink)
 
-  - `Len` for English label
-  - `Dfi` for Finnish description
-  - `Apt` for Portuguese aliases
-  - `Sdewiki` for German Wikipedia page titles
+  - `Len` for Label in English
+  - `Dfi` for Description in Finnish
+  - `Apt` for Alias in Portuguese
+  - `Sdewiki` for Sitelink in German Wikipedia page titles
 
-The lowercase letters are Wikimedia language codes which select in which
+The lowercase letters are Wikimedia language codes which select which
 language the terms will be fetched. No language fall-back is performed
 when retrieving the values.
 
@@ -314,95 +418,7 @@ autocompletion first):
 ![(the reconciliation parameters: P569@month and
 P569@day)](https://i.imgur.com/pK0zlds.png)
 
-## Reconciling via unique identifiers
-
-Many Wikidata items come with external unique identifiers, so if you
-have some in your dataset they can be very useful to get a precise
-reconciliation. When a Wikidata property corresponding to a unique
-identifier is used, the reconciliation interface uses a different
-matching strategy. It first retrieves any items with this identifier and
-gives it the perfect matching score (100). All the other properties are
-ignored, including the original name in the column being reconciled. If
-no item bears the supplied unique identifier, the reconciliation
-interface falls back on the standard strategy, using string search and
-fuzzy matching.
-
-**Note:** Sometimes the same external identifier is assigned to
-different Wikidata items (in which case the conflict will be flagged in
-Wikidata as a uniqueness constraint violation). In this case, the
-multiple items are returned but are not automatically matched.
-
-**Note:** It is important to supply the unique identifiers in the same
-format as they are stored on Wikidata. Matching of identifiers is done
-with strict string equality. Case differences, spaces or leading zeros
-all matter. Check the documentation of the relevant Wikidata property
-for the expected format.
-
-This alternative matching strategy is only used for unique identifiers
-belonging to the reconciled items. For instance, while the
-[ISO%203166-1%20alpha-2%20code%20\(P297\)](https://www.wikidata.org/wiki/Property:P297)
-is a unique identifier for countries, it will not be used as a unique
-identifier for cities reconciled with the SPARQL property path
-`P17/P297` demonstrated above.
-
-However, disjunctions of unique identifiers can be still used: for
-instance, suppose you have a column containing sometimes a
-[DOI%20\(P356\)](https://www.wikidata.org/wiki/Property:P356), and
-sometimes a
-[CiteSeerX%20ID%20\(P3784\)](https://www.wikidata.org/wiki/Property:P3784).
-If you are confident that such ids are not ambiguous (which is the case
-in this example as the formats are incompatible), then you can reconcile
-with this column mapped to `(P356|P3784)`. For each row, any item with
-the given value as either a DOI or a CiteSeerX id will be matched,
-ignoring the other values.
-
-## Fetching values from the reconciled database
-
-One reason to reconcile a dataset to some database is that it allows you
-to pull data from the database into OpenRefine. There are essentially
-two ways to do this.
-
-  - If the reconciliation service supports the [Data Extension
-    API](Data%20Extension%20API), then you can use the "Add columns from
-    reconciled values" action to augment your OpenRefine project with
-    new columns: ![Screencast of the data extension
-    workflow](https://camo.githubusercontent.com/50b7b519f055af6a8d81951f7a7f652c49e704e6/687474703a2f2f70696e746f63682e756c6d696e666f2e66722f393264636464323066332f7265636f726465642e676966)
-  - If the reconciliation service does not support this feature, look
-    out for a generic web API for that data source. You can use the "Add
-    column by fetching URLs" operation to call this API with the ids
-    obtained from the reconciliation process. For instance, if you have
-    used the OpenCorporates service, you can use
-    [their%20API](https://api.opencorporates.com/documentation/API-Reference)
-    to fetch JSON-formatted data about the reconciled companies. The
-    GREL expression
-    `"https://api.opencorporates.com/companies/"+cell.recon.match.id`
-    will be translated to URLs like
-    <https://api.opencorporates.com/companies/17087985>, whose content
-    can then be parsed in OpenRefine.
-
-## Keep all the suggestions made
-
-To keep all suggestion made by the reconciliation service and not match
-against the best one:
-
-1.  Before starting reconciliation un-check option Auto-match candidates
-    with high confidence in Reconcile dialog (it's at the bottom).
-    1.  After reconciliation you should be able to see all three
-        suggested reconciliation candidates. This step is optional - it
-        is just for you to see what will be extracted.
-2.  After reconciliation click on the reconciled column and choose Add
-    column based on this column.
-    1.  Put following expression in the Expression field if you want the
-        value: `cell.recon.candidates[0].name`
-    2.  if you want a link to Wikidata use this expression:
-        `cell.recon.candidates[0].id`
-    3.  To get all of the IDs at the same time use the expression:
-        `cell.recon.candidates.join(',')` , which will give you a comma
-        separated list of all the IDs. Then use the command "Split
-        multi-valued cells" to split the identifiers into individual
-        rows.
-
-## Language settings for Wikidata reconciliation
+### Language settings
 
 You can install a version of the Wikidata reconciliation service that
 uses your language.
