@@ -13,4 +13,6 @@ The following pages provide an overview of GREL:
 * [[GREL-Date functions|GREL Date functions]]
 * [[GREL-Other functions|GREL Other functions]]: including JSON and Jsoup
 
+Please note that the GREL function's and control's naming is case sensitive: the isError control can't be called iserror…
+
 For more information about GREL, see these: [[Documentation for Users: External sites|Documentation-For-Users#external-sites]]
