@@ -10,6 +10,8 @@ affect the environment bindings. Functions, on the other hand, can't do
 either. Each control decides which of their arguments to evaluate to
 value, and how.
 
+Please note that the GREL control's naming is case sensitive: the `isError` control can't be called `iserror`…
+
 ### if(expression o, expression eTrue, expression eFalse)
 
 Expression `o` is evaluated to a value. If that value is true, then
