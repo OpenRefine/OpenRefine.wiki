@@ -10,6 +10,8 @@ Function invocation in OpenRefine expression language has 2 forms:
 The second is a shortcut to make expressions easier to read. It's only
 syntactic sugar.
 
+Please note that the GREL function naming is case sensitive: the `match` function can't be called `Match`…
+
 ### Functions by Type
 
   - [GREL Boolean Functions](GREL%20Boolean%20Functions)
