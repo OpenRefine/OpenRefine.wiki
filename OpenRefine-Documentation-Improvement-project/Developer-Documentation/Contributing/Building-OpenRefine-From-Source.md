@@ -105,3 +105,33 @@ Once the TestNG launching plugin is installed in your Eclipse, right click on th
 ### Test coverage in Eclipse
 
 It is possible to analyze test coverage in Eclipse with the `EclEmma Java Code Coverage` plugin. It will add a `Coverage as…` menu similar to the `Run as…` and `Debug as…` menus which will then display the covered and missed lines in the source editor.
+
+## Building, Testing and Running OpenRefine from IntelliJ idea
+
+At the command line, go to a directory you want to save the OpenRefine project and execute the following command to clone the repository:
+
+```shell
+git clone https://github.com/OpenRefine/OpenRefine.git
+```
+
+Then, open the IntelliJ idea and go to `file -> open` and select the location of the cloned repository.
+
+![file new](https://user-images.githubusercontent.com/42637982/81498266-8da63b80-92e1-11ea-9bdd-1e84aed00dc0.png)
+
+It will prompt you to add as a maven project as the source code contains a pom.xml file in it. Allow `auto-import` so that it can add it as a maven project. 
+If it doesn't prompt something like this then you can go on the right side of the IDE and click on maven then, click on `reimport all the maven projects` that will add all the dependencies and jar files required for the project.
+
+![maven](https://user-images.githubusercontent.com/42637982/81498350-06a59300-92e2-11ea-8027-dea7c4f86fb5.png)
+
+After this, you will be able to properly build, test, and run the OpenRefine project from the terminal. 
+But if you will go to any of the test folders and open some file it will show you some import errors because the project isn't yet set up at the module level.
+
+For removing those errors, and enjoying the features of the IDE like ctrl + click, etc you need to set up the project at the module level too. Open the different modules like `extensions/wikidata`, `main` as a project in the IDE. Then, right-click on the project folder and open the module settings.
+
+![moduleset](https://user-images.githubusercontent.com/42637982/81498475-dca0a080-92e2-11ea-8304-c93607c91d61.png)
+
+In the module settings, add the source folder and test source folders of that module. 
+
+![main module](https://user-images.githubusercontent.com/42637982/81498510-09ed4e80-92e3-11ea-82e3-ab3cd1238cac.png)
+
+Then, do the same thing for the main OpenRefine project and now you are good to go.
