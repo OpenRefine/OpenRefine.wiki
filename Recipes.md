@@ -385,9 +385,9 @@ Negative values should be errors.
 datePart ("time") expresses each date in milliseconds since January 1,
 1970 (Unix Epoch).
 
-### Convert Epoch time to Date/Time as String
+### Convert Epoch/Unix time to Date/Time as String
 
-For a string holding an Epoch time (number of seconds that have elapsed
+For a string holding an Epoch time/Unix time (number of seconds that have elapsed
 since January 1, 1970 midnight UTC/GMT) convert into an ISO8601 string.
 This can be done using a
 [Jython transformation:](https://github.com/OpenRefine/OpenRefine/wiki/Jython)
