@@ -405,8 +405,8 @@ This creates a String. You can subsequently transform this string with
 
 `value.toDate().datePart("time")`
 
-Date value:
-`2017-08-17 04:36:00`
+Date string value:
+`"2017-08-17 04:36:00"`
 
 Output:
 `1502944560`
