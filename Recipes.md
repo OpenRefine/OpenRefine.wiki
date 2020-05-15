@@ -365,6 +365,10 @@ You can do this with this expression:
 
 # 3\. DATES
 
+GREL has many Date Functions that can work together.
+
+For details see: [[GREL Date Functions]]
+
 ### Comparing Dates in columns
 
 1\. The diff function can be used for comparing dates:
@@ -396,6 +400,16 @@ time.localtime(epochlong)); return datetimestamp
 
 This creates a String. You can subsequently transform this string with
 `value.toDate()` To convert it to an OpenRefine Date
+
+### How to convert Date string back to Unix time
+
+`value.toDate().datePart("time")`
+
+Date value:
+`2017-08-17 04:36:00`
+
+Output:
+`1502944560`
 
 # 4\. JSON
 
