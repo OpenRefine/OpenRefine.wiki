@@ -280,8 +280,6 @@ two ways to do this.
     <https://api.opencorporates.com/companies/17087985>, whose content
     can then be parsed in OpenRefine.
 
-Note: Labels and descriptions from Wikidata can be pulled via language codes preceded by the letter "L" for labels or "D" for descriptions. Eg: "Den" for English-language description.
-
 ## Keep all the suggestions made
 
 To keep all suggestion made by the reconciliation service and not match
