@@ -44,6 +44,7 @@
 * The datatype of a cell is correctly pre-filled when editing its value ([#2424](https://github.com/OpenRefine/OpenRefine/issues/2424))
 * The MIME types used for Excel export have been fixed ([#2595](https://github.com/OpenRefine/OpenRefine/issues/2595))
 * XLSX exports are no longer limited to 256 columns ([#2600](https://github.com/OpenRefine/OpenRefine/issues/2600))
+* The `type` GREL function returns `boolean` for boolean values ([#2150](https://github.com/OpenRefine/OpenRefine/issues/2510))
 
 ## For developers
 
