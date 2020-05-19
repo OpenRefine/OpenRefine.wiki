@@ -56,9 +56,14 @@ Here is the list of pattern letters:
 | Z      | Time zone                                        | RFC 822 time zone  | \-0800                                |
 | X      | Time zone                                        | ISO 8601 time zone | \-08; -0800; -08:00                   |
 
-**NOTE:Convert UNIX time to a date object**
-One manipulation often required is getting dateTime values in UNIX time. This can be easily done with this GREL code:
-`toDate("01/01/1970 00:00:00","dd/MM/YYYY H:m:s").inc(value,"seconds")`
+**NOTE: Convert UNIX time to a date object**
+
+One manipulation often required is getting dateTime values in UNIX time. 
+
+This can be easily done with this GREL code:
+
+`toDate("01/01/1970 00:00:00", "dd/MM/YYYY H:m:s").inc(value, "seconds")`
+
 where `value` contains the UNIX time.
 
 ### toString(o, optional string format)
