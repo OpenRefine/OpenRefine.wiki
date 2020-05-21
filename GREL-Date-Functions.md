@@ -62,7 +62,7 @@ One manipulation often required is getting dateTime values in UNIX time.
 
 This can be easily done with this GREL code:
 
-`toDate("01/01/1970 00:00:00", "dd/MM/YYYY H:m:s").inc(value, "seconds")`
+`"01/01/1970 00:00:00".toDate("dd/MM/YYYY H:m:s").inc(value, "seconds")`
 
 where `value` contains the UNIX time.
 
