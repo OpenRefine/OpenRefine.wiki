@@ -3,7 +3,7 @@
 * We now offer a Windows package with embedded Java runtime engine (no need to install Java with this one) ([#2272](https://github.com/OpenRefine/OpenRefine/issues/2272))
 * Importing data from SQLite is now possible ([#1951](https://github.com/OpenRefine/OpenRefine/issues/1951))
 * Modal dialogs can now be closed with the ESC key ([#1018](https://github.com/OpenRefine/OpenRefine/issues/1018))
-* A `cell.error` field has been added, to fetch the error message stored in a cell ([#525](https://github.com/OpenRefine/OpenRefine/issues/525))
+* A `cell.errorMessage` field has been added, to fetch the error message stored in a cell (it was originally `cell.error` in 3.4 beta) ([#525](https://github.com/OpenRefine/OpenRefine/issues/525))
 * Google OAuth credentials for Google Sheets and Google Drive integration are configurable ([#2383](https://github.com/OpenRefine/OpenRefine/issues/2383))
 * A new menu item was created to extract entity identifiers from a reconciled column ([#1975](https://github.com/OpenRefine/OpenRefine/issues/1975))
 * It is now possible to quote all cell values in the custom tabular exporter ([#1869](https://github.com/OpenRefine/OpenRefine/issues/1869))
