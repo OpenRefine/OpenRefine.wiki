@@ -102,9 +102,9 @@ supported are:
 | year         | Year                                                | Number             | value.datePart("year") -\> 2014                                |
 | months       | Month                                               | Number             | value.datePart("months") -\> 2                                 |
 | month        | Month                                               | Number             | value.datePart("month") -\> 2                                  |
-| weeks        | Week (of the year)                                  | Number             | value.datePart("weeks") -\> 2                                  |
-| week         | Week (of the year)                                  | Number             | value.datePart("week") -\> 3                                   |
-| w            | Week (of the year)                                  | Number             | value.datePart("w") -\> 3                                      |
+| weeks        | Week of the month                                  | Number             | value.datePart("weeks") -\> 3                                  |
+| week         | Week of the month                                  | Number             | value.datePart("week") -\> 3                                   |
+| w            | Week of the month                                  | Number             | value.datePart("w") -\> 3                                      |
 | weekday      | Day of the week                                     | String             | value.datePart("weekday") -\> Friday                           |
 | hours        | Hour                                                | Number             | value.datePart("hours") -\> 5                                  |
 | hour         | Hour                                                | Number             | value.datePart("hour") -\> 5                                   |
