@@ -133,7 +133,7 @@ system - so they can be used to join your data painlessly.
 
 ### SPARQL endpoints
 
-The [RDF%20Extension](https://github.com/stkenny/rdf-extension) by DERI
+The [RDF%20Extension](https://github.com/stkenny/grefine-rdf-extension) by DERI
 at NUI Galway includes reconciliation against any SPARQL endpoint or RDF
 dump file and publishing of the results in RDF. See the
 [documentation](http://lab.linkeddata.deri.ie/2010/grefine-rdf-extension/)
