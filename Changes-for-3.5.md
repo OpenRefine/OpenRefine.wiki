@@ -2,7 +2,7 @@
 
 * The `cross` function now accepts implicit project and column names ([#2504](https://github.com/OpenRefine/OpenRefine/issues/2504))
 * The left panel can be collapsed ([#1038](https://github.com/OpenRefine/OpenRefine/issues/1038))
-* Support for more Wikidata constraints was added (multi-value constraint, difference within range constraint) ([#2354](https://github.com/OpenRefine/OpenRefine/issues/2354))
+* Support for more Wikidata constraints was added (multi-value constraint, difference within range constraint, conflicts with constraint) ([#2354](https://github.com/OpenRefine/OpenRefine/issues/2354))
 
 ## Bug fixes
 
