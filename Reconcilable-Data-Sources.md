@@ -136,7 +136,7 @@ system - so they can be used to join your data painlessly.
 The [RDF Extension](https://github.com/stkenny/grefine-rdf-extension) by DERI
 at NUI Galway includes reconciliation against any SPARQL endpoint or RDF
 dump file and publishing of the results in RDF. See the
-[documentation](http://lab.linkeddata.deri.ie/2010/grefine-rdf-extension/)
+[documentation](https://github.com/stkenny/grefine-rdf-extension/wiki)
 for details.
 
 For instance you can use this method to reconcile against the Library of
