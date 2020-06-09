@@ -94,7 +94,7 @@ for interesting entries" for government or private data.
 
 Nomisma provides data about numismatics:
 
-  - [Blog%20post](https://numishare.blogspot.co.uk/2017/10/nomisma-launches-openrefine.html)
+  - [Blog post](https://numishare.blogspot.co.uk/2017/10/nomisma-launches-openrefine.html)
   - [Endpoint](http://nomisma.org/apis/reconcile)
 
 ### Ordnance Survey
@@ -104,11 +104,11 @@ provides reconciliation endpoints for various datasets.
 
   - [Documentation](http://data.ordnancesurvey.co.uk/docs/reconciliation)
   - [Tutorial](https://johngoodwin225.wordpress.com/2013/04/25/ordnance-survey-linked-data-and-the-reconciliation-api/)
-  - [Example%20endpoint%20for%20UK%20postcodes](http://data.ordnancesurvey.co.uk/datasets/code-point-open/apis/reconciliation)
+  - [Example endpoint for UK postcodes](http://data.ordnancesurvey.co.uk/datasets/code-point-open/apis/reconciliation)
 
 ### FundRef
 
-[The%20FundRef%20Reconciliation%20Service](https://www.crossref.org/labs/fundref-reconciliation-service/)
+[The FundRef Reconciliation Service](https://www.crossref.org/labs/fundref-reconciliation-service/)
 is designed to help publishers (or anybody) more easily clean-up their
 funder data and map it to the FundRef Registry. It was built on FundRef
 Metadata Search.
@@ -128,12 +128,12 @@ CSV file. It uses fuzzy matching to match entries in one dataset to
 entries in another dataset, helping to introduce unique IDs into the
 system - so they can be used to join your data painlessly.
 
-  - [Official%20Website](http://okfnlabs.org/reconcile-csv/)
-  - [GitHub%20Project](https://github.com/okfn/reconcile-csv)
+  - [Official Website](http://okfnlabs.org/reconcile-csv/)
+  - [GitHub Project](https://github.com/okfn/reconcile-csv)
 
 ### SPARQL endpoints
 
-The [RDF%20Extension](https://github.com/stkenny/grefine-rdf-extension) by DERI
+The [RDF Extension](https://github.com/stkenny/grefine-rdf-extension) by DERI
 at NUI Galway includes reconciliation against any SPARQL endpoint or RDF
 dump file and publishing of the results in RDF. See the
 [documentation](http://lab.linkeddata.deri.ie/2010/grefine-rdf-extension/)
@@ -141,7 +141,7 @@ for details.
 
 For instance you can use this method to reconcile against the Library of
 Congress Subject Headings (LCSH), as described by the
-[Free%20Your%20Metadata%20group](http://freeyourmetadata.org/reconciliation/).
+[Free Your Metadata group](http://freeyourmetadata.org/reconciliation/).
 
 ### conciliator
 
@@ -153,12 +153,12 @@ at <http://refine.codefork.com>
 
 ### JournalTOCs
 
-Use [JournalTOCs%20API](http://www.journaltocs.ac.uk/develop.php) to
+Use [JournalTOCs API](http://www.journaltocs.ac.uk/develop.php) to
 create your own cool web applications that integrate content from freely
 available journal TOCs. Most of JournalTOCs API calls are free and don't
 require any registration process.
 
-  - [GitHub%20Project](https://github.com/lawlesst/journaltocs-reconcile)
+  - [GitHub Project](https://github.com/lawlesst/journaltocs-reconcile)
 
 ### FAST (Faceted Application of Subject Terminology)
 
@@ -167,8 +167,8 @@ one of the library domain’s most widely-used subject terminology
 schemas. The development of FAST has been a collaboration of OCLC
 Research and the Library of Congress. Work on FAST began in late 1998.
 
-  - [Official%20Website](http://www.oclc.org/research/activities/fast.html?urlm=159754)
-  - [GitHub%20Project](https://github.com/lawlesst/fast-reconcile)
+  - [Official Website](http://www.oclc.org/research/activities/fast.html?urlm=159754)
+  - [GitHub Project](https://github.com/lawlesst/fast-reconcile)
 
 ### Nomenklatura
 
@@ -183,8 +183,8 @@ master data to match against and it provides a simple user interface and
 API which you can then use do matching (the API is compatible with Open
 Refine’s reconciliation function).
 
-  - [Official%20Website](http://okfnlabs.org/projects/nomenklatura/index.html)
-  - [GitHub%20Project](https://github.com/pudo/nomenklatura)
+  - [Official Website](http://okfnlabs.org/projects/nomenklatura/index.html)
+  - [GitHub Project](https://github.com/pudo/nomenklatura)
 
 ## Deprecated or defunct
 
@@ -201,8 +201,8 @@ was shut down with the rest of Freebase later on.
 
 The Kasabi reconciliation services used to provide reconciliation
 against any database published on the Kasabi platform.
-[Former%20documentation](https://web.archive.org/web/20120525002556/http://kasabi.com/doc/api/reconciliation).
-[They%20suggest%20some%20alternatives](http://blog.kasabi.com/2012/07/30/so-long-and-thanks-for-all-the-data/)
+[Former documentation](https://web.archive.org/web/20120525002556/http://kasabi.com/doc/api/reconciliation).
+[They suggest some alternatives](http://blog.kasabi.com/2012/07/30/so-long-and-thanks-for-all-the-data/)
 
 ## Wish List
 
@@ -211,13 +211,13 @@ within OpenRefine. If you would like to help with coding a reconciling
 extension for any, please contact our mailing list. We would love to see
 some of these happen\!
 
-  - [Historical%20Newspapers](http://chroniclingamerica.loc.gov/about/api/)
+  - [Historical Newspapers](http://chroniclingamerica.loc.gov/about/api/)
     - Library of Congress' Chronicling America provides JSON, RDF, XML &
     Linked Data with an easy to use API.
-  - [Chemical%20Identifier%20Resolver](http://cactus.nci.nih.gov/chemical/structure/documentation)
+  - [Chemical Identifier Resolver](http://cactus.nci.nih.gov/chemical/structure/documentation)
     - Over 96 million chemical structures hosted by NCI/NIH, provides
     names, conversions, & various formats even XML output.
-  - [Global%20Research%20Identifier%20Database%20\(GRID\)](https://grid.ac/downloads)
+  - [Global Research Identifier Database \(GRID\)](https://grid.ac/downloads)
     - Catalog of the world's research organisations, provides names,
     geographic data, id links to other databases, and
     inter-organizational relationships.
