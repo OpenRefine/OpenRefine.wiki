@@ -4,6 +4,7 @@
 * The left panel can be collapsed ([#1038](https://github.com/OpenRefine/OpenRefine/issues/1038))
 * Support for more Wikidata constraints was added (multi-value constraint, difference within range constraint, conflicts with constraint) ([#2354](https://github.com/OpenRefine/OpenRefine/issues/2354))
 * Splitting multi-valued cells is now possible by transition between uppercase/lowercase ([#2238](https://github.com/OpenRefine/OpenRefine/issues/2238))
+* When importing multiple archive files, importers can store the filename of the archive file each row was extracted from ([#1963](https://github.com/OpenRefine/OpenRefine/issues/1963))
 
 ## Bug fixes
 
