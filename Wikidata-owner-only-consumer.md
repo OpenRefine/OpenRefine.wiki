@@ -5,15 +5,16 @@ For official introduction of owner-only consumers, see https://www.mediawiki.org
 Here are the steps to register an owner-only consumer and use it in the OpenRefine Wikidata extension.
 
 1. Visit https://meta.wikimedia.org/wiki/Special:OAuthConsumerRegistration/propose. You need to login to Wikidata first to use that page. 
-2. Set  "Application name" to any name you like, such as "Foo's owner-only consumer".
-3. Set "Consumer version" to "1.0".
-4. Set the "OAuth protocol version" to "OAuth 1.0a".
-5. Set the "Application description" to any description you like, for example, you can still set it to "Foo's owner-only consumer".
-6. **DO** check "This consumer is for use only by Foo".
-7. Set "Applicable project" to "*".
-8. Check "Request authorization for specific permissions".
-9. For Applicable grants, check "High-volume editing", "Edit existing pages" and "Create, edit, and move pages".
-10. Check "By submitting blah blah.." and click "Propose consumer".
+1. Set  "Application name" to any name you like, such as "Foo's owner-only consumer".
+1. Set "Consumer version" to "1.0".
+1. Set the "OAuth protocol version" to "OAuth 1.0a".
+1. Set the "Application description" to any description you like, for example, you can still set it to "Foo's owner-only consumer".
+1. **DO** check "This consumer is for use only by Foo".
+1. Set "Applicable project" to "*". [_Will it work if we limit it to www.wikidata.org?_]
+1. Check "Request authorization for specific permissions".
+1. For Applicable grants, check "High-volume editing", "Edit existing pages" and "Create, edit, and move pages".
+1. Read the agreement which begins "By submitting this application,..." and click the checkbox next to it to agree to the terms
+1. Click the "Propose consumer" button at the bottom of the page
 
 The final register form should look like this:
 
