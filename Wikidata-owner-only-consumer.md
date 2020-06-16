@@ -10,7 +10,7 @@ Here are the steps to register an owner-only consumer and use it in the OpenRefi
 1. Set the "OAuth protocol version" to "OAuth 1.0a".
 1. Set the "Application description" to any description you like, for example, you can still set it to "Foo's owner-only consumer".
 1. **DO** check "This consumer is for use only by Foo".
-1. Set "Applicable project" to "*". [_Will it work if we limit it to www.wikidata.org?_]
+1. Set "Applicable project" to "www.wikidata.org".
 1. Check "Request authorization for specific permissions".
 1. For Applicable grants, check "High-volume editing", "Edit existing pages" and "Create, edit, and move pages".
 1. Read the agreement which begins "By submitting this application,..." and click the checkbox next to it to agree to the terms
