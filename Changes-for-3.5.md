@@ -5,6 +5,7 @@
 * Support for more Wikidata constraints was added (multi-value constraint, difference within range constraint, conflicts with constraint) ([#2354](https://github.com/OpenRefine/OpenRefine/issues/2354))
 * Splitting multi-valued cells is now possible by transition between uppercase/lowercase ([#2238](https://github.com/OpenRefine/OpenRefine/issues/2238))
 * When importing multiple archive files, importers can store the filename of the archive file each row was extracted from ([#1963](https://github.com/OpenRefine/OpenRefine/issues/1963))
+* It is now possible to go to a page of the project table directly ([#2638](https://github.com/OpenRefine/OpenRefine/issues/2638))
 
 ## Bug fixes
 
