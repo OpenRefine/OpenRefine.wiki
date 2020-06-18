@@ -35,7 +35,7 @@ The line `-Xmx1024M` defines the amount of memory available to OpenRefine in Meg
 When starting OpenRefine with openrefine.exe, the version of Java used is that set via the Java control panel (see ["How do I enable the latest Java version on my Windows system?"](https://www.java.com/en/download/help/update_runtime_settings.xml) on the Java website.) The version being used *must* be 64-bit otherwise OpenRefine will not start.
 
 #### Using refine.bat
-On Windows, OpenRefine can also be run by using the file `refine.bat` which is in the main OpenRefine folder. If you start OpenRefine using refine.bat, the memory available to OpenRefine can be specified either through command line options, or through the refine.ini file.
+On Windows, OpenRefine can also be run by using the file `refine.bat` which is in the main OpenRefine folder. If you start OpenRefine using refine.bat, the memory available to OpenRefine can be specified either through command line options, or through the **refine.ini** file.
 
 To set the maximum amount of memory on the command line when starting OpenRefine with refine.bat, open a Windows "command prompt", 'cd' to the folder where OpenRefine is installed, then type
 
@@ -43,7 +43,7 @@ To set the maximum amount of memory on the command line when starting OpenRefine
 
 where "2048m" is the maximum amount of memory (in Mb) that you want OpenRefine to use.
 
-To change your default, you can edit refine.ini to specify the memory. You will need to edit the line that reads `REFINE_MEMORY=1024M`.  Note that this file is only read, if you use refine.bat, not openrefine.exe directly.
+To change your default, you can edit **refine.ini** to specify the memory. You will need to edit the line that reads `REFINE_MEMORY=1024M`.  Note that this file is only read, if you use refine.bat, not openrefine.exe directly.
 
 Once again you need to ensure that a 64-bit version of Java is used if you want to increase the memory to 2048Mb (2Gb) or above. When running OpenRefine from refine.bat, the version of Java used is specified using the JAVA_HOME environment variable. See [these instructions on setting the JAVA_HOME environment variable](http:confluence.atlassian.com/display/DOC/Setting+the+JAVA\_HOME+Variable+in+Windows).
 
@@ -67,9 +67,9 @@ If you have downloaded the ".tar.gz" package and you start OpenRefine from the c
 ```./refine -m 1024m```
 
 The number doesn't need to be a multiple of 1024, but always check that your computer is working properly, leaving a fair amount of RAM for the browser and the operating system to function. 
-To make the change permanent/default, edit the refine.ini file and specify the new value.
+To make the change permanent/default, edit the **refine.ini** file and specify the new value.
 
-If you don't want to set this option on the command line each time, you can also set it in the 'refine.ini' file. Edit the line
+If you don't want to set this option on the command line each time, you can also set it in the **refine.ini** file. Edit the line
 
 ```REFINE_MEMORY=1024M```
 
