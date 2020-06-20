@@ -106,6 +106,11 @@ Once the TestNG launching plugin is installed in your Eclipse, right click on th
 
 It is possible to analyze test coverage in Eclipse with the `EclEmma Java Code Coverage` plugin. It will add a `Coverage as…` menu similar to the `Run as…` and `Debug as…` menus which will then display the covered and missed lines in the source editor.
 
+### Debug with Eclipse
+Here's an example of putting configuration in Eclipse for debugging, like putting values for the Google Data extension. Other type of configurations that can be set are memory, Wikidata login information and more. 
+
+![image](https://user-images.githubusercontent.com/12217525/85179447-04bee000-b24f-11ea-95da-15ad4fb3bc05.png)
+
 ## Building, Testing and Running OpenRefine from IntelliJ idea
 
 At the command line, go to a directory you want to save the OpenRefine project and execute the following command to clone the repository:
@@ -135,3 +140,4 @@ In the module settings, add the source folder and test source folders of that mo
 ![main module](https://user-images.githubusercontent.com/42637982/81498510-09ed4e80-92e3-11ea-82e3-ab3cd1238cac.png)
 
 Then, do the same thing for the main OpenRefine project and now you are good to go.
+
