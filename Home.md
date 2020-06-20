@@ -51,4 +51,4 @@ default "Code").
 
 ### Sponsorship
   - OpenRefine is [currently funded Chan Zuckerberg Initiative (CZI)](http://openrefine.org/blog/2019/11/14/czi-eoss.html)
-  - OpenRefine was funded in 2018 by [Google News Initiative](https://newsinitiative.withgoogle.com|)
+  - OpenRefine was funded in 2018 by [Google News Initiative](https://newsinitiative.withgoogle.com)
