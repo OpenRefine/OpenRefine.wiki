@@ -10,7 +10,7 @@ Click to help translate --> [Weblate](https://hosted.weblate.org/engage/openrefi
  
 Localized strings are entered in a .json file, one per language. They are located in the folder `main/webapp/modules/core/langs/` in a file named `translation-xx`.json, where xx is the language code (i.e. fr for French).
 
-### Simple case ###
+### Simple case of localized string ###
 This is an example of a simple string, with the start of the JSON file. This example is for French.
 ```
 {
