@@ -1,6 +1,6 @@
 ## List of known extensions
 
-[Listing of known extensions on our website](https://openrefine.org/download.html#list-of-extensions)
+* [Listing of known extensions on our website](https://openrefine.org/download.html#list-of-extensions)
 
 ## How to install extensions
 
