@@ -6,7 +6,33 @@ You can help translate OpenRefine into your language by visiting [Weblate](https
 
 Click to help translate --> [Weblate](https://hosted.weblate.org/engage/openrefine/?utm_source=widget)
 
-## Front End 
+## User entry of language data ##
+ 
+Localized strings are entered in a .json file, one per language. They are located in the folder « main/webapp/modules/core/langs/ » in a file named « translation-xx.json », where xx is the language code (i.e. fr for French).
+
+### Simple case ###
+This is an example of a simple string, with the start of the JSON file. This example is for French.
+```
+{
+    "name": "Français",
+    "core-index/help": "Aide",
+    (… more lines)
+}
+```
+
+So the key `core-index/help` will render as `"Aide"` in French.
+
+### Localization with a parametrized value ###
+In this example, the name of the column (represented by `$1` in this example), will be substituted with the string of the name of the column.
+
+`"core-facets/edit-facet-title": "Cliquez ici pour éditer le nom de la facette\nColonne : $1",`
+
+### Localization with a singular/plural value ###
+In this example, one of the parameter will have a different string depending if the value is 1 or another value.
+In this example, the string for page, the second parameter, $2, will have an « s » or not depanding on the value of $2.
+`"core-views/goto-page": "$1 de $2 {{plural:$2|page|pages}}"`
+
+## Front End Coding
 
 The OpenRefine front end has been localized using [the recurser jquery-i18n plugin](https://github.com/recurser/jquery-i18n). The localized text is stored in a JSON dictionary on the server and retrieved with a new OpenRefine command.
 
@@ -69,6 +95,6 @@ To support a new language file, the developer should add a corresponding entry t
 <option value="<locale>">[Language Label]</option>
 ```
 
-## Server / Back end
+## Server / Backend Coding
 
 Currently no back end functions are translated, so things like error messages, undo history, etc may appear in English form.
