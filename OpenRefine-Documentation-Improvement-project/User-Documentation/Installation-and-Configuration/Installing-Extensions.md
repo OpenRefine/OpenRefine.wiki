@@ -1,3 +1,7 @@
+## List of known extensions
+
+[Listing of known extensions on our website](https://openrefine.org/download.html#list-of-extensions)
+
 ## How to install extensions
 
 Extensions can be installed in two locations. Either in the OpenRefine "workspace" directory (where all the OpenRefine project files are stored) or in the directory in which you have installed OpenRefine itself. In both cases extensions are installed by copying files into a directory called "extensions".
