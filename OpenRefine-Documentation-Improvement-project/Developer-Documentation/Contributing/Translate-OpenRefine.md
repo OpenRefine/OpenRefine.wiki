@@ -29,7 +29,8 @@ In this example, the name of the column (represented by `$1` in this example), w
 
 ### Localization with a singular/plural value ###
 In this example, one of the parameter will have a different string depending if the value is 1 or another value.
-In this example, the string for page, the second parameter, $2, will have an « s » or not depanding on the value of $2.
+In this example, the string for page, the second parameter, `$2`, will have an « s » or not depending on the value of `$2`.
+
 `"core-views/goto-page": "$1 de $2 {{plural:$2|page|pages}}"`
 
 ## Front End Coding
