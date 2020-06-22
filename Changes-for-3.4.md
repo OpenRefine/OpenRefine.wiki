@@ -47,6 +47,7 @@
 * The `type` GREL function returns `boolean` for boolean values ([#2150](https://github.com/OpenRefine/OpenRefine/issues/2510))
 * A data corruption issue affecting expression history, saved reconciliation services and preferences has been fixed ([#2543](https://github.com/OpenRefine/OpenRefine/issues/2543), [#2544](https://github.com/OpenRefine/OpenRefine/issues/2544), [#2627](https://github.com/OpenRefine/OpenRefine/issues/2627))
 * The preferences page displays correctly in languages other than English ([#2765](https://github.com/OpenRefine/OpenRefine/issues/2765))
+* Encoding detection issues at import-time have been fixed ([#486](https://github.com/OpenRefine/OpenRefine/issues/486))
 
 ## For developers
 
