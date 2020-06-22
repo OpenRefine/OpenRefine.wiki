@@ -181,7 +181,7 @@ using the various `for-` controls, e.g.,
 
 The `forEach` control has this syntax
 
-`for (` array\_subexpr `,` element\_var\_name `,` element\_subexpr `)`
+`forEach(` array\_subexpr `,` element\_var\_name `,` element\_subexpr `)`
 
 The array\_subexpr sub-expression is evaluated to an array. For each
 element in that array, element\_subexpr sub-expression will be evaluated
