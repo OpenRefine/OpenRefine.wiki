@@ -195,8 +195,7 @@ This would then complete the table as so:
 
 -----
 
-A tutorial of the below HTML functions is shown [ StrippingHTML
-](here.%20)
+A tutorial of the below HTML functions is shown in [StrippingHTML](https://github.com/OpenRefine/OpenRefine/wiki/StrippingHTML)
 
 ### parseHtml(string s)
 
@@ -206,8 +205,7 @@ You can then extract or `.select()` which portions of the HTML document
 you need for further splitting, partitioning, etc.
 
 An example of extracting all table rows `<tr>` from a `<div>` using
-`parseHtml().select()` together is described more in [ StrippingHTML
-](Extract%20HTML%20attributes,%20text,%20links%20with%20integrated%20GREL%20commands%20).
+`parseHtml().select()` together is described more in depth at [StrippingHTML](https://github.com/OpenRefine/OpenRefine/wiki/StrippingHTML).
 
 ### parseXml(string s)
 
