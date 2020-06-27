@@ -16,21 +16,22 @@ Example: `"expressions":["code":"value.toString()"]`
 - globalExpressions (https://github.com/OpenRefine/OpenRefine/blob/master/main/src/com/google/refine/commands/expr/GetExpressionHistoryCommand.java#L81)
 
 Language
-- userLang (Default is `en` for English)
+- `userLang` (Default is `en` for English)
 
 Facets
-- ui.browsing.listFacet.limit
-- ui.browsing.pageSize
+- `ui.browsing.listFacet.limit`
+- `ui.browsing.pageSize`
 
 Google Drive Timeouts
-- googleConnectTimeOut
-- googleReadTimeOut
+- `googleConnectTimeOut`
+- `googleReadTimeOut`
 
 Export Template
-- exporters.templating.template
+- e`xporters.templating.template`
 
-Reconciliation (Json Array)
-- reconciliation.standardServices
+Reconciliation
+- `reconciliation.standardServices`  (Json Array)
+- `cell-ui.previewMatchedCells` (boolean)
 
 Metadata (Json Array)
 - USER_NAME
