@@ -27,7 +27,7 @@ Google Drive Timeouts
 - `googleReadTimeOut`
 
 Export Template
-- e`xporters.templating.template`
+- `exporters.templating.template`
 
 Reconciliation
 - `reconciliation.standardServices`  (Json Array)
