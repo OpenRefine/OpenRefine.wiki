@@ -16,7 +16,7 @@ default "Code").
 ### Get started:
 
   - [[Installation Instructions]]
-  - [Preferences - we have an issue to document these better](https://github.com/OpenRefine/OpenRefine/issues/1677)
+  - [[Preferences]]
   - [[Documentation For Users]]
   - [[General Refine Expression Language\(GREL\) Reference|Documentation-For-Users\#reference]]
   - [[Common Use Case Examples]]
