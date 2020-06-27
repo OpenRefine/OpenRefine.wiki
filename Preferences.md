@@ -33,7 +33,7 @@ Reconciliation
 - `reconciliation.standardServices`  (Json Array)
 - `cell-ui.previewMatchedCells` (boolean)
 
-Metadata (Json Array)
+Metadata (Json Array) (These fields not currently available)
 - USER_NAME
 - projectName
 - projectTags
