@@ -15,6 +15,8 @@ Example: `"expressions":["code":"value.toString()"]`
 - scripting.expressions (https://github.com/OpenRefine/OpenRefine/blob/master/main/src/com/google/refine/commands/expr/LogExpressionCommand.java#L57)
 - globalExpressions (https://github.com/OpenRefine/OpenRefine/blob/master/main/src/com/google/refine/commands/expr/GetExpressionHistoryCommand.java#L81)
 
+## Preferences
+
 Language
 - `userLang` (Default is `en` for English)
 
@@ -33,6 +35,11 @@ Reconciliation
 - `reconciliation.standardServices`  (Json Array)
 - `cell-ui.previewMatchedCells` (boolean)
 
+
+Wikidata (Json Array)
+- `"wikidata_credentials":["username", "password"]`
+
+## Deprecated Preferences
 Metadata (Json Array) (These fields not currently available)
 - USER_NAME
 - projectName
@@ -46,5 +53,3 @@ Metadata (Json Array) (These fields not currently available)
 - customMetadataColumns
 - ??? @jackyq2015 will have to document these.
 
-Wikidata (Json Array)
-- `"wikidata_credentials":["username", "password"]`
