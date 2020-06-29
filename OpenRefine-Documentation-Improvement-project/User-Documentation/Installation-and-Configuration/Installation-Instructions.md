@@ -52,7 +52,16 @@ We are aware of some minor rendering and performance issues on other browsers su
 
 **Install:** Once you have downloaded the .zip file, uncompress it into a folder wherever you want (such as in ```C:\Open-Refine```).
 
-**Run:** Run the ```.exe``` file in that folder. You should see the Command window in which OpenRefine runs. By default, the Command window has a black background and text in monospace font in it.
+**Run:**
+- Run the ```.exe``` file in that folder.
+- On Windows 10 you will get an additional warning from Microsoft Defender SmartScreen.
+
+![Annotation 2020-06-29 084909](https://user-images.githubusercontent.com/986438/86014442-f5c1f580-b9e5-11ea-8d31-78fdae9f0fa1.png)
+![Annotation 2020-06-29 085540](https://user-images.githubusercontent.com/986438/86014993-a4fecc80-b9e6-11ea-97ba-331696d20eec.png)
+- Click <u>More info</u> and then **Run anyway**
+- You should see the Command window in which OpenRefine runs. By default, the Command window has a black background and text in monospace font in it.
+
+![Annotation 2020-06-29 090127](https://user-images.githubusercontent.com/986438/86015567-5bfb4800-b9e7-11ea-8451-fbbbd186075e.png)
 
 **Shut down:** When you need to shut down OpenRefine, switch to that Command window, and press ```Ctrl-C```. Wait until there's a message that says the shutdown is complete. That window might close automatically, or you can close it yourself. If you get asked, "Terminate all batch processes? Y/N", just press Y.
 
