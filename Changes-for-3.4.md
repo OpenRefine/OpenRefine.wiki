@@ -44,6 +44,7 @@
 * The datatype of a cell is correctly pre-filled when editing its value ([#2424](https://github.com/OpenRefine/OpenRefine/issues/2424))
 * The MIME types used for Excel export have been fixed ([#2595](https://github.com/OpenRefine/OpenRefine/issues/2595))
 * XLSX exports are no longer limited to 256 columns ([#2600](https://github.com/OpenRefine/OpenRefine/issues/2600))
+* A data loss issue when importing multiple tables into a single project has been fixed ([#1792](https://github.com/OpenRefine/OpenRefine/issues/1792))
 * The `type` GREL function returns `boolean` for boolean values ([#2150](https://github.com/OpenRefine/OpenRefine/issues/2510))
 * A data corruption issue affecting expression history, saved reconciliation services and preferences has been fixed ([#2543](https://github.com/OpenRefine/OpenRefine/issues/2543), [#2544](https://github.com/OpenRefine/OpenRefine/issues/2544), [#2627](https://github.com/OpenRefine/OpenRefine/issues/2627))
 * The preferences page displays correctly in languages other than English ([#2765](https://github.com/OpenRefine/OpenRefine/issues/2765))
