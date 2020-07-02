@@ -265,3 +265,6 @@ Libraries using the [OpenRefine API](OpenRefine-API):
 
 ### Java
 * [refine-java](https://github.com/dtap-gmbh/refine-java)
+
+### Bash
+* [openrefine-bash-curl.sh](https://gist.github.com/felixlohmeier/d76bd27fbc4b8ab6d683822cdf61f81d) (templates for shell scripts)
