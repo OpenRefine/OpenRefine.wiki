@@ -50,6 +50,7 @@
 * The preferences page displays correctly in languages other than English ([#2765](https://github.com/OpenRefine/OpenRefine/issues/2765))
 * Encoding detection issues at import-time have been fixed ([#486](https://github.com/OpenRefine/OpenRefine/issues/486))
 * Many issues with the Google Sheets exporter have been fixed ([#2760](https://github.com/OpenRefine/OpenRefine/issues/2760), [#2306](https://github.com/OpenRefine/OpenRefine/issues/2306), [#2785](https://github.com/OpenRefine/OpenRefine/issues/2785), [#2786](https://github.com/OpenRefine/OpenRefine/issues/2786))
+* The Mac package is now signed again.
 
 ## For developers
 
