@@ -32,13 +32,6 @@ OpenRefine project data is stored in the 'workspace directory'. A default worksp
   ./refine -p 3333 -i 0.0.0.0 -m 6000M -d /where/you/want/the/workspace
 ```
 
-  * Alternatively, you can update and add a preference at [http://127.0.0.1:3333/preferences](http://127.0.0.1:3333/preferences) ,
-
-```
-  KEY = refine.data_dir
-  VALUE = T:\MyOpenRefineDataFolder
-```
-
 - On **Windows**, add this line to the file openrefine.l4j.ini, then save : 
 
 ``` -Drefine.data_dir=T:\MyOpenRefineDataFolder ```
