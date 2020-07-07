@@ -19,7 +19,7 @@
 * Encoding issues for the HTML exporter have been fixed ([#1197](https://github.com/OpenRefine/OpenRefine/issues/1197))
 * Exporting a project to Google Drive uses the correct content type ([#2797](https://github.com/OpenRefine/OpenRefine/issues/2797))
 * Import of dates from ODS files has been fixed ([#2224](https://github.com/OpenRefine/OpenRefine/issues/2224))
-
+* HTTP errors are correctly reported when creating a project from a URL ([#2837](https://github.com/OpenRefine/OpenRefine/issues/2837))
 
 ## For developers
 
