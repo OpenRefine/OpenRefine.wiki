@@ -17,14 +17,6 @@
 *This page is also available in
 [Japanese](http://qiita.com/yayamamo/items/eade3e5788e6f359bce7).*
 
------
-
-**NOTE:** OpenRefine Reconciliation does **NOT** work against a **SPARQL
-endpoint** at [this time](https://github.com/OpenRefine/OpenRefine/issues/1212), but
-instead only a [Reconciliation Service Api](Reconciliation%20Service%20API).
-
------
-
 Reconciliation is a semi-automated process of matching text names to
 database IDs (keys). This is semi-automated because in some cases,
 machine alone is not sufficient and human judgement is essential. For
@@ -60,13 +52,13 @@ Wikidata. To do so, invoke the column's drop-down menu and pick
 cells in that column, then use filters and facets to isolate them first.
 
 ![Screenshot of the reconciliation
-menu](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_column.png)
+menu](https://wdreconcile.toolforge.org/static/screenshot_column.png)
 
 In the Reconcile dialog box, pick *Wikidata Reconciliation Service* on
 the left. That service comes by default, but you can install more
 services (see below to get a version of this service in your language).
 If this service is not in the list, you can add it with the URL
-<https://openrefine-wikidata.toolforge.org/en/api>.
+<https://wdreconcile.toolforge.org/en/api>.
 
 There are a few options to configure the reconciliation process, which
 will help you get more reliable matches. These options are covered in
@@ -74,7 +66,7 @@ the next sections. To start the reconciliation process, click the *Start
 Reconciling* button.
 
 ![Screenshot of the reconciliation
-dialog](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_start.png)
+dialog](https://wdreconcile.toolforge.org/static/screenshot_start.png)
 
 This process will take a while depending on how much data you have.
 Currently, the Wikidata reconciliation service processes about 3 rows
