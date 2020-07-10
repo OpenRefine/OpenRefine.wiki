@@ -12,7 +12,8 @@
   * [Language settings](#language-settings)
 - [Additional Resources](#additional-resources)
 
-<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
+<!--
+ Table of contents generated with markdown-toc http://ecotrust-canada.github.io/markdown-toc/ -->
 
 *This page is also available in
 [Japanese](http://qiita.com/yayamamo/items/eade3e5788e6f359bce7).*
@@ -24,10 +25,10 @@ example, given "Ocean's Eleven" as the name of a film, should it be
 matched to
 
   - the original 1960 "Ocean's Eleven"
-    ([Wikidata%20item%20Q464933)](https://www.wikidata.org/wiki/Q464933),
+    ([Wikidata item Q464933](https://www.wikidata.org/wiki/Q464933)),
     or
   - the 2001 remake "Ocean's Eleven" starring George Clooney
-    ([Wikidata%20item%20Q205447)](https://www.wikidata.org/wiki/Q205447)?
+    ([Wikidata item Q205447](https://www.wikidata.org/wiki/Q205447))?
 
 While we talk about "databases" here, perhaps a more accurate term would
 be "name registries". And conceptually, "reconciliation" isn't a new
@@ -114,41 +115,41 @@ selection.
 One simple way to improve the quality of the matches is to restrict them
 to a given type. If your dataset contains universities, then you know
 that "Heidelberg" does not refer to the
-[city%20of%20Heidelberg%20\(Q2966\)](https://www.wikidata.org/wiki/) but
+[city of Heidelberg (Q2966)](https://www.wikidata.org/wiki/) but
 rather the
-[university%20of%20Heidelberg%20\(Q151510\)](https://www.wikidata.org/wiki/Q151510).
+[university of Heidelberg (Q151510)](https://www.wikidata.org/wiki/Q151510).
 
 In Wikidata, types are items themselves. For instance, the
-[university%20of%20Ljubljana%20\(Q1377\)](https://www.wikidata.org/wiki/Q1377)
+[university of Ljubljana (Q1377)](https://www.wikidata.org/wiki/Q1377)
 has type
-[public%20university%20\(Q875538\)](https://www.wikidata.org/wiki/Q875538),
+[public university (Q875538)](https://www.wikidata.org/wiki/Q875538),
 which is witnessed by a statement on
 [Q1377](https://www.wikidata.org/wiki/Q1377) using the
-[instance%20of%20\(P31\)](https://www.wikidata.org/wiki/Property:P31)
+[instance of (P31)](https://www.wikidata.org/wiki/Property:P31)
 property.
 
 Types are organized into an ontology, by specifying which types are
 subclasses of the others, using the
-[subclass%20of%20\(P279\)](https://www.wikidata.org/wiki/Property:P279)
+[subclass of (P279)](https://www.wikidata.org/wiki/Property:P279)
 property. For instance,
-[public%20university%20\(Q875538\)](https://www.wikidata.org/wiki/Q875538)
+[public university (Q875538)](https://www.wikidata.org/wiki/Q875538)
 is a subclass of
-[university%20\(Q3918\)](https://www.wikidata.org/wiki/Q3918).
+[university (Q3918)](https://www.wikidata.org/wiki/Q3918).
 
 ![(diagram explaining types in
 Wikidata)](https://tools.wmflabs.org/openrefine-wikidata/static/explanation_types_wikidata.svg)
 
 One useful tool to visualize the subclasses of a given type is the
-[Wikidata%20Graph%20Builder](https://angryloki.github.io/wikidata-graph-builder/).
+[Wikidata Graph Builder](https://angryloki.github.io/wikidata-graph-builder/).
 For instance, here are
-[all%20the%20subclasses%20of%20academic%20institution%20\(Q4671277\)](https://angryloki.github.io/wikidata-graph-builder/?property=P279\&item=Q4671277\&mode=reverse).
+[all the subclasses of academic institution (Q4671277)](https://angryloki.github.io/wikidata-graph-builder/?property=P279\&item=Q4671277\&mode=reverse).
 
 The reconciliation dialog allows you to select a type for your rows.
 This will restrict the matches to items which are instances of any
 subclass of the given type. For instance, if you select
-[public%20institution%20\(Q875538\)](https://www.wikidata.org/wiki/Q875538),
+[public institution (Q875538)](https://www.wikidata.org/wiki/Q875538),
 then
-[university%20of%20Ljubljana%20\(Q1377\)](https://www.wikidata.org/wiki/Q1377)
+[university of Ljubljana (Q1377)](https://www.wikidata.org/wiki/Q1377)
 will be a possible match, because of the path depicted above.
 
 By default, OpenRefine will propose you some types based on the first
@@ -156,11 +157,11 @@ few items of your dataset. It is quite likely that these types will be
 too specific for your needs. You can specify a broader type that will
 encompass more items. For instance, if you have a dataset of
 universities, it might be better to pick
-[educational%20institution%20\(Q2385804\)](https://www.wikidata.org/wiki/Q2385804)
+[educational institution (Q2385804)](https://www.wikidata.org/wiki/Q2385804)
 rather than
-[university%20\(Q3918\)](https://www.wikidata.org/wiki/Q3918), for
+[university (Q3918)](https://www.wikidata.org/wiki/Q3918), for
 instance if some entry happens to be marked as a
-[college%20\(Q189004\)](https://www.wikidata.org/wiki/Q189004) in
+[college (Q189004)](https://www.wikidata.org/wiki/Q189004) in
 Wikidata.
 
 Some items are not marked as the instances of anything, because no one
@@ -185,8 +186,8 @@ If you want to use the second column in the reconciliation process, you
 need to identify how this additional information is represented in
 Wikidata. So you need to find out which Wikidata property is used to
 link sportspeople to the sport they play. Looking at
-[Usain%20Bolt%20\(Q1189\)](https://www.wikidata.org/wiki/Q1189) it seems
-that [sport%20\(P641\)](https://www.wikidata.org/wiki/Property:P641) can
+[Usain Bolt (Q1189)](https://www.wikidata.org/wiki/Q1189) it seems
+that [sport (P641)](https://www.wikidata.org/wiki/Property:P641) can
 be used for that.
 
 In the reconciliation dialog, tick the box to include your column and
@@ -232,16 +233,16 @@ for the expected format.
 
 This alternative matching strategy is only used for unique identifiers
 belonging to the reconciled items. For instance, while the
-[ISO%203166-1%20alpha-2%20code%20\(P297\)](https://www.wikidata.org/wiki/Property:P297)
+[ISO 3166-1 alpha-2 code (P297)](https://www.wikidata.org/wiki/Property:P297)
 is a unique identifier for countries, it will not be used as a unique
 identifier for cities reconciled with the SPARQL property path
 `P17/P297` demonstrated above.
 
 However, disjunctions of unique identifiers can be still used: for
 instance, suppose you have a column containing sometimes a
-[DOI%20\(P356\)](https://www.wikidata.org/wiki/Property:P356), and
+[DOI (P356)](https://www.wikidata.org/wiki/Property:P356), and
 sometimes a
-[CiteSeerX%20ID%20\(P3784\)](https://www.wikidata.org/wiki/Property:P3784).
+[CiteSeerX ID (P3784)](https://www.wikidata.org/wiki/Property:P3784).
 If you are confident that such ids are not ambiguous (which is the case
 in this example as the formats are incompatible), then you can reconcile
 with this column mapped to `(P356|P3784)`. For each row, any item with
@@ -264,7 +265,7 @@ two ways to do this.
     column by fetching URLs" operation to call this API with the ids
     obtained from the reconciliation process. For instance, if you have
     used the OpenCorporates service, you can use
-    [their%20API](https://api.opencorporates.com/documentation/API-Reference)
+    [their API](https://api.opencorporates.com/documentation/API-Reference)
     to fetch JSON-formatted data about the reconciled companies. The
     GREL expression
     `"https://api.opencorporates.com/companies/"+cell.recon.match.id`
@@ -309,9 +310,9 @@ codes)](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_city_cou
 
 To fetch the country code from an item representing a city, you need to
 follow two properties. First, follow
-[country%20\(P17\)](https://www.wikidata.org/wiki/Property:P17) to get
+[country (P17)](https://www.wikidata.org/wiki/Property:P17) to get
 to the item for the country in which this city is located, then follow
-[ISO%203166-1%20alpha-2%20code%20\(P297\)](https://www.wikidata.org/wiki/Property:P297)
+[ISO 3166-1 alpha-2 code (P297)](https://www.wikidata.org/wiki/Property:P297)
 to get the two-letter code string.
 
 ![(an example dataset with cities and country
@@ -319,7 +320,7 @@ codes)](https://tools.wmflabs.org/openrefine-wikidata/static/sparql_path_1.svg)
 
 This is supported by the reconciliation interface, with a syntax
 inspired by
-[SPARQL%20property%20paths](https://www.w3.org/TR/sparql11-property-paths/):
+[SPARQL property paths](https://www.w3.org/TR/sparql11-property-paths/):
 just type the sequence of property identifiers separated by slashes,
 such as `P17/P297`:
 
@@ -344,9 +345,9 @@ path. For instance, the following property paths are equivalent:
   - `(.|P749)/P17`
 
 They fetch the
-[country%20\(P17\)](https://www.wikidata.org/wiki/Property:P17) of an
+[country (P17)](https://www.wikidata.org/wiki/Property:P17) of an
 item or that of its
-[parent%20organization%20\(P749\)](https://www.wikidata.org/wiki/Property:P17).
+[parent organization (P749)](https://www.wikidata.org/wiki/Property:P17).
 
 ### Labels, Descriptions, Aliases and Sitelinks
 
