@@ -66,7 +66,7 @@ In the Reconcile dialog box, pick *Wikidata Reconciliation Service* on
 the left. That service comes by default, but you can install more
 services (see below to get a version of this service in your language).
 If this service is not in the list, you can add it with the URL
-<https://tools.wmflabs.org/openrefine-wikidata/en/api>.
+<https://openrefine-wikidata.toolforge.org/en/api>.
 
 There are a few options to configure the reconciliation process, which
 will help you get more reliable matches. These options are covered in
