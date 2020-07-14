@@ -22,6 +22,7 @@
 * HTTP errors are correctly reported when creating a project from a URL ([#2837](https://github.com/OpenRefine/OpenRefine/issues/2837))
 * The form to add a new reconciliation is submitted when pressing Enter ([#2905](https://github.com/OpenRefine/OpenRefine/issues/2905))
 * Dates are correctly imported from XLS files ([#1908](https://github.com/OpenRefine/OpenRefine/issues/1908))
+* The service panel in the reconciliation dialog closes properly when a service is picked ([#2913](https://github.com/OpenRefine/OpenRefine/issues/2913), [#1658](https://github.com/OpenRefine/OpenRefine/issues/1658))
 
 ## For developers
 
