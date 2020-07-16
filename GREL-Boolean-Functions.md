@@ -15,8 +15,7 @@ first one) is true.
 
 ### not(boolean b)
 
-Logically NOT a boolean to yield another boolean. For example, `not(1
-> 7)` returns `true` because `1 > 7` itself is false.
+Logically NOT a boolean to yield another boolean. For example, `not(1 > 7)` returns `true` because `1 > 7` itself is false.
 
 ### xor(boolean b1, boolean b2, ...etc)
 
