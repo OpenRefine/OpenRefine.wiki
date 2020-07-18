@@ -1,6 +1,6 @@
 This describes OpenRefine's internal client/server protocol.
 
-**NOTE: ** This protocol is subject to change at any time and is not versioned. Use at your own risk!
+**NOTE:** This protocol is subject to change without warning at any time (and has in the past) and is not versioned. Use at your own risk!
 
 ## Create project:
 
