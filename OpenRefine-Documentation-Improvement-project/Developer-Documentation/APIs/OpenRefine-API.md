@@ -1,4 +1,6 @@
-This is a generic API reference for interacting with OpenRefine's HTTP API.
+This describes OpenRefine's internal client/server protocol.
+
+**NOTE: ** This protocol is subject to change at any time and is not versioned. Use at your own risk!
 
 ## Create project:
 
