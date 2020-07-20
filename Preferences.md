@@ -13,7 +13,7 @@ Timeout for Google Drive authorization|googleConnectTimeOut|Number (microseconds
 Export Template|exporters.templating.template|
 ?|reconciliation.standardServices|
 ?|cell-ui.previewMatchedCells|
-Wikidata credentials|"wikidata_credentials":["username", "password"]|
+Wikidata credentials|wikidata_credentials|["username", "password"]|none|
 
 We may not need the "example" category but I think as we advance into more niche preferences it may prove its usefulness.
 
