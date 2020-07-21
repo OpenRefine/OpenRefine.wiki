@@ -8,7 +8,7 @@ Rows per page|ui.browsing.pageSize|Number|10|(not functional until v3.5)|
 Timeout for Google Drive import|googleReadTimeOut|Number (microseconds?)|180000 (actually set to "3*60000" in the code)|500000
 Timeout for Google Drive authorization|googleConnectTimeOut|Number (microseconds?)|180000 (actually set to "3*60000" in the code)|500000
 Maximum lag for Wikidata edit retries|wikibase.upload.maxLag|Number (seconds)|5|
-the following rows|aren't publicly|editable values
+_the following rows_|_aren't publicly_|_editable values_
 ?|scripting.starred-expressions||
 ?|scripting.expressions|
 ?|globalExpressions|
