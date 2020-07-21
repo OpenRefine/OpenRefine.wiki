@@ -9,13 +9,13 @@ Timeout for Google Drive import|googleReadTimeOut|Number (microseconds?)|180000 
 Timeout for Google Drive authorization|googleConnectTimeOut|Number (microseconds?)|180000 (actually set to "3*60000" in the code)|500000
 Maximum lag for Wikidata edit retries|wikibase.upload.maxLag|Number (seconds)|5|
 the following rows|aren't publicly|editable values
-_?|scripting.starred-expressions||_
-_?|scripting.expressions|_
-_?|globalExpressions|_
-_Export Template|exporters.templating.template|_
-_?|reconciliation.standardServices|_
-_?|cell-ui.previewMatchedCells|_
-_Wikidata credentials|wikidata_credentials|["username", "password"]|Not actually used by users - only users to erase credentials?|_
+?|scripting.starred-expressions||
+?|scripting.expressions|
+?|globalExpressions|
+Export Template|exporters.templating.template|
+?|reconciliation.standardServices|
+?|cell-ui.previewMatchedCells|
+Wikidata credentials|wikidata_credentials|["username", "password"]|Not actually used by users - only users to erase credentials?|
 
 We may not need the "example" category but I think as we advance into more niche preferences it may prove its usefulness.
 
