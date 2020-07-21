@@ -16,7 +16,7 @@ _the following rows_|_aren't publicly_|_editable values_
 Export Template|exporters.templating.template|
 ?|reconciliation.standardServices|
 ?|cell-ui.previewMatchedCells|
-Wikidata credentials|wikidata_credentials|["username", "password"]|Not actually used by users - only users to erase credentials?|
+Wikidata credentials|wikidata_credentials|["username", "password"]|Not actually used by users - only used to erase credentials?|
 
 We may not need the "example" category but I think as we advance into more niche preferences it may prove its usefulness.
 
