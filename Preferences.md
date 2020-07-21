@@ -55,7 +55,8 @@ Wikidata (Json Array)
 
 
 
-## Deprecated Preferences
+## Project metadata fields
+<!-- these fields do not belong here - project metadata fields are different from preferences -->
 Metadata (Json Array) (These fields not currently available)
 - USER_NAME
 - projectName
