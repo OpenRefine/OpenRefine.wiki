@@ -7,6 +7,7 @@ Maximum facets | ui.browsing.listFacet.limit | Number | 2000 | 5000
 Rows per page|ui.browsing.pageSize|Number|10||
 Timeout for Google Drive import|googleReadTimeOut|Number (microseconds?)|180000 (actually set to "3*60000" in the code)|500000
 Timeout for Google Drive authorization|googleConnectTimeOut|Number (microseconds?)|180000 (actually set to "3*60000" in the code)|500000
+Maximum lag for Wikidata edit retries|wikibase.upload.maxLag|Number (seconds)|5|
 ?|scripting.starred-expressions||
 ?|scripting.expressions|
 ?|globalExpressions|
