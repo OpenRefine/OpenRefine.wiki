@@ -4,7 +4,7 @@ Setting | Key | Value syntax | Default | Example
 -- | -- | -- | -- | --
 Interface language | userLang | ISO 639-1 two-digit code | en | fr
 Maximum facets | ui.browsing.listFacet.limit | Number | 2000 | 5000
-Rows per page|ui.browsing.pageSize|Number|10|(not functional until v3.5)|
+Rows per page|ui.browsing.pageSize|Array (integers)|[5,10,25,50]|(not functional until v3.5)
 Timeout for Google Drive import|googleReadTimeOut|Number (microseconds?)|180000 (actually set to "3*60000" in the code)|500000
 Timeout for Google Drive authorization|googleConnectTimeOut|Number (microseconds?)|180000 (actually set to "3*60000" in the code)|500000
 Maximum lag for Wikidata edit retries|wikibase.upload.maxLag|Number (seconds)|5|
