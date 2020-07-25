@@ -24,6 +24,7 @@
 * Dates are correctly imported from XLS files ([#1908](https://github.com/OpenRefine/OpenRefine/issues/1908))
 * The service panel in the reconciliation dialog closes properly when a service is picked ([#2913](https://github.com/OpenRefine/OpenRefine/issues/2913), [#1658](https://github.com/OpenRefine/OpenRefine/issues/1658))
 * Format detection was improved ([#2850](https://github.com/OpenRefine/OpenRefine/issues/2850))
+* The Import project UI is properly validated before being submitted ([#2369](https://github.com/OpenRefine/OpenRefine/issues/2369))
 
 ## For developers
 
