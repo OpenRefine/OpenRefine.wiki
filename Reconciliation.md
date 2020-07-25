@@ -81,20 +81,20 @@ the cells.
     match is correct: you should not have to check it manually.
 
 ![(Screenshot of a matched
-item)](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_match.png)
+item)](https://openrefine-wikidata.toolforge.org/static/screenshot_match.png)
 
   - Or a few candidates are displayed, together with their
     reconciliation score, with light blue links. You need to pick
     manually the correct one. For each matching decision you make, you
     have two options: either match this cell only (![button to perform a
     single
-    match](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_single_match.png)),
+    match](https://openrefine-wikidata.toolforge.org/static/screenshot_single_match.png)),
     or also use the same identifier for all other cells containing the
     same unreconciled value (![button to perform a multiple
-    match](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_bulk_match.png)).
+    match](https://openrefine-wikidata.toolforge.org/static/screenshot_bulk_match.png)).
 
 ![(Screenshot of an unmatched
-item)](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_disambig.png)
+item)](https://openrefine-wikidata.toolforge.org/static/screenshot_disambig.png)
 
 In addition to changing the ways the reconciled cells are displayed,
 OpenRefine also automatically creates two facets for you to use to
@@ -137,7 +137,7 @@ is a subclass of
 [university (Q3918)](https://www.wikidata.org/wiki/Q3918).
 
 ![(diagram explaining types in
-Wikidata)](https://tools.wmflabs.org/openrefine-wikidata/static/explanation_types_wikidata.svg)
+Wikidata)](https://openrefine-wikidata.toolforge.org/static/explanation_types_wikidata.svg)
 
 One useful tool to visualize the subclasses of a given type is the
 [Wikidata Graph Builder](https://angryloki.github.io/wikidata-graph-builder/).
@@ -180,7 +180,7 @@ account in the matching scores. For instance, say you have a dataset of
 sportspeople with a column indicating which sport they play.
 
 ![(example
-dataset)](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_name_sport.png)
+dataset)](https://openrefine-wikidata.toolforge.org/static/screenshot_name_sport.png)
 
 If you want to use the second column in the reconciliation process, you
 need to identify how this additional information is represented in
@@ -194,12 +194,12 @@ In the reconciliation dialog, tick the box to include your column and
 bind it to the relevant Wikidata property.
 
 ![(dialog to bind a column to a
-property)](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_name_sport_dialog.png)
+property)](https://openrefine-wikidata.toolforge.org/static/screenshot_name_sport_dialog.png)
 
 The reconciliation service will then fuzzy-match on both columns.
 
 ![(example
-dataset)](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_name_sport_disambiguated.png)
+dataset)](https://openrefine-wikidata.toolforge.org/static/screenshot_name_sport_disambiguated.png)
 
 As you can see, the score is boosted when the sport matches. In the
 first row, there is a slight mismatch between the sport in the table
@@ -306,7 +306,7 @@ disambiguating column is not direct: it is not represented as a property
 itself. Let us consider this dataset of cities:
 
 ![(an example dataset with cities and country
-codes)](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_city_country.png)
+codes)](https://openrefine-wikidata.toolforge.org/static/screenshot_city_country.png)
 
 To fetch the country code from an item representing a city, you need to
 follow two properties. First, follow
@@ -316,7 +316,7 @@ to the item for the country in which this city is located, then follow
 to get the two-letter code string.
 
 ![(an example dataset with cities and country
-codes)](https://tools.wmflabs.org/openrefine-wikidata/static/sparql_path_1.svg)
+codes)](https://openrefine-wikidata.toolforge.org/static/sparql_path_1.svg)
 
 This is supported by the reconciliation interface, with a syntax
 inspired by
@@ -325,14 +325,14 @@ just type the sequence of property identifiers separated by slashes,
 such as `P17/P297`:
 
 ![(inputting a property path in the reconciliation
-interface)](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_city_country_dialog.png)
+interface)](https://openrefine-wikidata.toolforge.org/static/screenshot_city_country_dialog.png)
 
 This additional information allows to distinguish between namesakes, to
 some extent. As "Cambridge, US" is still ambiguous, there are multiple
 items with a perfect matching score, but "Oxford, GB" successfully
 disambiguates one particular city from its namesakes. ![(the
 disambiguated
-dataset)](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_city_country_disambiguated.png)
+dataset)](https://openrefine-wikidata.toolforge.org/static/screenshot_city_country_disambiguated.png)
 
 The endpoint currently supports two property combinators: `/`, to
 concatenate two paths as above, and `|`, to compute the union of the
@@ -403,7 +403,7 @@ only have the month and day. First, split the birthday dates in two
 columns, for month and day.
 
 ![(the initial
-dataset)](https://tools.wmflabs.org/openrefine-wikidata/static/screenshot_birthdates.png)
+dataset)](https://openrefine-wikidata.toolforge.org/static/screenshot_birthdates.png)
 
 Reconcile using the following parameters (`P569` can be found with the
 autocompletion first):
@@ -421,7 +421,7 @@ the domain name of your Wikipedia (for instance "fr" if your Wikipedia
 is <https://fr.wikipedia.org/wiki/>).
 
 Then, open the reconciliation dialog and click *Add Standard Service*.
-The URL is `https://tools.wmflabs.org/openrefine-wikidata/fr/api` where
+The URL is `https://openrefine-wikidata.toolforge.org/fr/api` where
 "fr" is replaced by your language code.
 
 When reconciling using this interface, items and properties will be
