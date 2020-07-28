@@ -39,9 +39,9 @@ mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/stagin
 mvn gpg:sign-and-deploy-file -Durl=https://oss.sonatype.org/service/local/staging/deploy/maven2/ -DrepositoryId=ossrh -DpomFile=pom.xml -Dfile=arithcode-1.2-sources.jar -Dclassifier=sources
 ```
 - Review and make sure they meet all the requirements: https://central.sonatype.org/pages/requirements.html
-- Close the staging repo and check that it passed the requirements check
-- Promote or drop the staging repo
-
+- Close the staging repository and check that it passed the requirements check. This will take a few minutes.
+- If one or more checks fails, drop the staging repository, fix the error(s) and retry.
+- Release the staging repository to Maven Central (presuming that it passes all checks). This can take some time to show up in Search on Maven Central.
 
 Resources:
 - https://central.sonatype.org/pages/apache-maven.html
