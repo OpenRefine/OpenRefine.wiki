@@ -58,6 +58,11 @@ We are aware of some minor rendering and performance issues on other browsers su
 
 ![Annotation 2020-06-29 084909](https://user-images.githubusercontent.com/986438/86014442-f5c1f580-b9e5-11ea-8d31-78fdae9f0fa1.png)
 ![Annotation 2020-06-29 085540](https://user-images.githubusercontent.com/986438/86014993-a4fecc80-b9e6-11ea-97ba-331696d20eec.png)
+
+- If you would like to permanently bypass the SmartScreen security warning just for OpenRefine than you can add it to the SmartScreen safe list by right-clicking OpenRefine.exe and clicking Unblock as shown:
+
+![Annotation 2020-07-28 132129_LI](https://user-images.githubusercontent.com/986438/88705848-b31f3600-d0d5-11ea-80e4-228ded36bfd2.jpg)
+
 - Click <u>More info</u> and then **Run anyway**
 - You should see the Command window in which OpenRefine runs. By default, the Command window has a black background and text in monospace font in it.
 
