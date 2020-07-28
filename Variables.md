@@ -66,7 +66,7 @@ A `cell.recon` object has a few fields
 | `cell.recon.judgment`   | a string that is one of: "matched", "new", "none"                    |                                                                  |
 | `cell.recon.matched`    | a boolean, true if judgment is "matched"                             |                                                                  |
 | `cell.recon.match`      | null, or the recon candidate that has been matched against this cell | `.id` `.name` `.type`                                            |
-| `cell.recon.best`       | null, or the best recon candidate                                    | `.id` `.name` `.type` `.score`                                   |
+| `cell.recon.best`       | null, or the highest scoring recon candidate from the reconciliation service | `.id` `.name` `.type` `.score`                                   |
 | `cell.recon.features`   | an object encapsulating reconciliation features                      | `.typeMatch` `.nameMatch` `.nameLevenshtein` `.nameWordDistance` |
 | `cell.recon.candidates` | an object encapsulating the default 3 candidates                     | `.id` `.name` `.type` `.score`                                   |
 
