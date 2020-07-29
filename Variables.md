@@ -2,14 +2,14 @@
 
 ## Variables
 
-| variable name | meaning                                                                                                                       |
-| ------------- | ----------------------------------------------------------------------------------------------------------------------------- |
-| `value`       | the value of the cell in the base column of the current row; can be `null`                                                    |
-| `row`         | the current row; an object with more fields, with details below                                                               |
-| `cells`       | the cells of the current row, with fields that correspond to the column names; more details below                             |
-| `cell`        | the cell in the base column of the current row; an object with more fields, with details below                                |
-| `recon`       | the recon object of a cell returned from a reconciliation service or provider; an object with more fields, with details below |
-| `record`      | one or more rows grouped together to form a record; an object with more fields, with details below                            |
+| variable name | meaning                                                                                                                  |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| `value`       | the value of the cell in the base column of the current row; can be `null`                                               |
+| `row`         | the current row; an object with more fields, with details below                                                          |
+| `cells`       | the cells of the current row, with fields that correspond to the column names; more details below                        |
+| `cell`        | the cell in the base column of the current row; an object with fields; more details below                                |
+| `recon`       | the recon object of a cell returned from a reconciliation service or provider; an object with fields; more details below |
+| `record`      | one or more rows grouped together to form a record; an object with fields; more details below                            |
 
 ### Row
 
@@ -50,10 +50,14 @@ large quantities of cell values in one shot.
 
 ### Cell
 
-A `cell` object has two fields
+A `cell` object contains all the data of a cell and stored as a single object that has two fields.
 
-| field name   | meaning                                                                              |
-| ------------ | ------------------------------------------------------------------------------------ |
+**NOTE:** You can use `cell` on it's own in the Expression editor to copy all the contents of a column to another column (although
+the preview will only show a small representation `[object Cell]`, it will actually copy all the cell's data! Try this with "Edit Column -> Add Column based on this column ...")
+
+| field name   | meaning                                                                              | deeper fields
+| ------------ | ------------------------------------------------------------------------------------ | ----------------------------
+| `cell`       | an object containing the entire contents of the cell (including `cell.value` and `cell.recon`) | `.value` `.recon`
 | `cell.value` | the value in the cell, which can be null, a string, a number, a boolean, or an error |
 | `cell.recon` | an object encapsulating the reconciliation results for that cell                     |
 
@@ -62,7 +66,7 @@ A `cell` object has two fields
 A `cell.recon` object has a few fields
 
 | field name              | meaning                                                              | deeper fields                                                    |
-| ----------------------- | -------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| ----------------------- | -------------------------------------------------------------------- | --------------------------------------------- |
 | `cell.recon.judgment`   | a string that is one of: "matched", "new", "none"                    |                                                                  |
 | `cell.recon.matched`    | a boolean, true if judgment is "matched"                             |                                                                  |
 | `cell.recon.match`      | null, or the recon candidate that has been matched against this cell | `.id` `.name` `.type`                                            |
