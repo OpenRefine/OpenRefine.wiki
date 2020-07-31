@@ -263,24 +263,15 @@ The first value in the Cluster is determined by two steps:
   - b) The order of the items in the Cluster after sorting by the count
     of the occurrences of each value
 
-(a) is achieved via a Collections.sort - which is
-["guaranteed to be stable: equal elements will not be reordered as a result of the sort."](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html\#sort(java.util.List,%20java.util.Comparator)
-(b) is achieved by different methods depending on whether you are doing
-a Nearest Neighbour or Key Collisions (aka Binning) cluster
+(a) is achieved via a Collections.sort - which is ["guaranteed to be stable: equal elements will not be reordered as a result of the sort."](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html\#sort(java.util.List,%20java.util.Comparator))<br/>
+(b) is achieved by different methods depending on whether you are doing a Nearest Neighbour or Key Collisions (aka Binning) cluster
 
-If you are using Key Collision/Binning then the Cluster is created using
-a TreeMap which by default \[\["is sorted according to the natural
-ordering of its
-keys"|<https://docs.oracle.com/javase/7/docs/api/java/util/TreeMap.html>\].
-The key is the string in the cell - so that means it will sort by
-natural ordering of the strings in the cluster - which means that it
-uses a
-['lexicographical' order](ttp://docs.oracle.com/javase/7/docs/api/java/lang/String.html\#compareTo%28java.lang.String%29)
-- basically based on the Unicode values in the string
+If you are using Key Collision/Binning then the Cluster is created using a TreeMap which by default ["is sorted according to the natural
+ordering of its keys"](https://docs.oracle.com/javase/7/docs/api/java/util/TreeMap.html).<br/>
+The key is the string in the cell - so that means it will sort by natural ordering of the strings in the cluster - which means that it
+uses a ['lexicographical' order](http://docs.oracle.com/javase/7/docs/api/java/lang/String.html\#compareTo%28java.lang.String%29) - basically based on the Unicode values in the string
 
-If you are using a Nearest Neighbour sort the Cluster is created in a
-different way which is (as yet) undocumented. Testing indicates that it
-may be something like reverse natural ordering.
+If you are using a Nearest Neighbour sort the Cluster is created in a different way which is (as yet) undocumented. Testing indicates that it may be something like reverse natural ordering.
 
 # Final Notes
 
