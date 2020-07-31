@@ -194,7 +194,7 @@ are not as useful.
 
 It's worth noting that there are many flavors of edit-based distance
 functions (say, the
-[Damerau-Levenshtein%20distance](http://en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein\_distance),
+[Damerau-Levenshtein distance](http://en.wikipedia.org/wiki/Damerau%E2%80%93Levenshtein\_distance),
 which considers 'transposition' as a single operation) but in practice,
 for clustering purposes, they tend to be equally functional (as long as
 the user has control over the distance threshold).
@@ -202,9 +202,9 @@ the user has control over the distance threshold).
 ### PPM
 
 This distance is an implementation of
-[a%20seminal%20paper](http://arxiv.org/abs/cs/0111054) about the use of
+[a seminal paper](http://arxiv.org/abs/cs/0111054) about the use of
 the
-[Kolmogorov%20complexity](http://en.wikipedia.org/wiki/Kolmogorov\_complexity)
+[Kolmogorov complexity](http://en.wikipedia.org/wiki/Kolmogorov\_complexity)
 to estimate 'similarity' between strings and has been widely applied to
 the comparison of strings originating from DNA sequencing.
 
@@ -264,7 +264,7 @@ The first value in the Cluster is determined by two steps:
     of the occurrences of each value
 
 (a) is achieved via a Collections.sort - which is
-["guaranteed%20to%20be%20stable:%20equal%20elements%20will%20not%20be%20reordered%20as%20a%20result%20of%20the%20sort."](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html\#sort(java.util.List,%20java.util.Comparator)
+["guaranteed to be stable: equal elements will not be reordered as a result of the sort."](https://docs.oracle.com/javase/7/docs/api/java/util/Collections.html\#sort(java.util.List,%20java.util.Comparator)
 (b) is achieved by different methods depending on whether you are doing
 a Nearest Neighbour or Key Collisions (aka Binning) cluster
 
@@ -275,7 +275,7 @@ keys"|<https://docs.oracle.com/javase/7/docs/api/java/util/TreeMap.html>\].
 The key is the string in the cell - so that means it will sort by
 natural ordering of the strings in the cluster - which means that it
 uses a
-['lexicographical'%20order](ttp://docs.oracle.com/javase/7/docs/api/java/lang/String.html\#compareTo%28java.lang.String%29)
+['lexicographical' order](ttp://docs.oracle.com/javase/7/docs/api/java/lang/String.html\#compareTo%28java.lang.String%29)
 - basically based on the Unicode values in the string
 
 If you are using a Nearest Neighbour sort the Cluster is created in a
@@ -304,11 +304,11 @@ may be something like reverse natural ordering.
 # Suggested Reading
 
 A lot of the code that OpenRefine uses for clustering originates from
-research done by the [SIMILE%20Project](http://simile.mit.edu/) at MIT
+research done by the [SIMILE Project](http://simile.mit.edu/) at MIT
 which later
-[graduated%20as%20the%20Vicino%20project](http://code.google.com/p/simile-vicino/)
+[graduated as the Vicino project](http://code.google.com/p/simile-vicino/)
 ('vicino', pronounced "vitch-ee-no", means 'near' in Italian).
 
 For more information on clustering methods and related research we
 suggest you look at the
-[bibliography%20of%20the%20Vicino%20project](http://code.google.com/p/simile-vicino/source/browse/\#svn/trunk/papers).
+[bibliography of the Vicino project](http://code.google.com/p/simile-vicino/source/browse/\#svn/trunk/papers).
