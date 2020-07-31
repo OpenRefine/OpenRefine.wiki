@@ -254,8 +254,8 @@ gather enough statistics to start performing well.
 For each cluster identified, one value is chosen as the initial 'New
 Cell Value' to use as the common value for all values in the cluster.
 The value chosen is the first value in the Cluster (see the
-ClusteringDialog.prototype.\_updateData function in
-/main/webapp/modules/core/scripts/dialogs/clustering-dialog.js)
+`ClusteringDialog.prototype.\_updateData` function in
+[/main/webapp/modules/core/scripts/dialogs/clustering-dialog.js](https://github.com/OpenRefine/OpenRefine/blob/master/main/webapp/modules/core/scripts/dialogs/clustering-dialog.js))
 
 The first value in the Cluster is determined by two steps:
 
