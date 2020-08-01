@@ -26,6 +26,7 @@
 * Format detection was improved ([#2850](https://github.com/OpenRefine/OpenRefine/issues/2850))
 * The Import project UI is properly validated before being submitted ([#2369](https://github.com/OpenRefine/OpenRefine/issues/2369))
 * The "Back" button in the importer configuration view displays correctly ([#2980](https://github.com/OpenRefine/OpenRefine/issues/2980))
+* The number of clustering options displayed in the clustering dialog is capped to make sure they are displayed after a reasonable amount of time ([#695](https://github.com/OpenRefine/OpenRefine/issues/695))
 
 ## For developers
 
