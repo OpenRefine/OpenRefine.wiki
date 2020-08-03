@@ -18,7 +18,7 @@ Informally, the main function of any reconciliation service is to find good cand
 
 A standard reconciliation service is a HTTP-based RESTful JSON-formatted API. It consists of various endpoints, each of which fulfills a specific function. Only the first one is mandatory.
 
-* The root URL. This is the URL that users will need to add the service to OpenRefine. For instance, the Wikidata reconciliation interface in English has the following URL: [https://openrefine-wikidata.toolforge.org/en/api](https://openrefine-wikidata.toolforge.org/en/api)
+* The root URL. This is the URL that users will need to add the service to OpenRefine. For instance, the Wikidata reconciliation interface in English has the following URL: https://openrefine-wikidata.toolforge.org/en/api
 * _Optional._ The suggest API, which enables autocompletion at various places in OpenRefine;
 * _Optional._ The preview API, which lets users preview the reconciled items directly from OpenRefine;
 * _Optional._ The data extension API, which lets users add columns from reconciled values based on the properties of the items in the reconciliation service.
@@ -57,8 +57,8 @@ The last two parameters are mainly useful to assert that the identifiers returne
 
 Here are two live examples:
 
-1. [https://openrefine-wikidata.toolforge.org/en/api](https://openrefine-wikidata.toolforge.org/en/api)
-2. [http://refine.codefork.com/reconcile/viaf](http://refine.codefork.com/reconcile/viaf)
+1. https://openrefine-wikidata.toolforge.org/en/api
+2. http://refine.codefork.com/reconcile/viaf
 
 ```json
 {
@@ -112,8 +112,8 @@ A call to a reconciliation service API for a single query looks like either of t
 
 If the query parameter is a string, then it's an abbreviation of `query={"query":...string...}`. Here are two live examples:
 
-1. [https://openrefine-wikidata.toolforge.org/en/api?query=boston](https://openrefine-wikidata.toolforge.org/en/api?query=boston)
-2. [https://openrefine-wikidata.toolforge.org/en/api?query={%22query%22:%22boston%22,%22type%22:%22Q515%22}](https://openrefine-wikidata.toolforge.org/en/api?query={%22query%22:%22boston%22,%22type%22:%22Q515%22})
+1. https://openrefine-wikidata.toolforge.org/en/api?query=boston
+2. https://openrefine-wikidata.toolforge.org/en/api?query={%22query%22:%22boston%22,%22type%22:%22Q515%22}
 
 ### Query JSON Object
 
@@ -231,19 +231,19 @@ From OpenRefine 2.8 it is possible to fetch values from reconcilied sources nati
 
 # Examples
 
-We've cloned a number of the Refine reconciliation services as a way of providing them visibility. They can be found at [https://github.com/OpenRefine](https://github.com/OpenRefine)
+We've cloned a number of the Refine reconciliation services as a way of providing them visibility. They can be found at https://github.com/OpenRefine
 
 Some examples of reconciliation services which have made code available include:
 
-* [https://github.com/dergachev/redmine-reconcile](https://github.com/dergachev/redmine-reconcile) - Python & Flask implementation that just returns the given name/number with a base url prepended
-* [https://github.com/okfn/helmut](https://github.com/okfn/helmut) - A generic Refine reconciliation API implementation using Python & Flask
-* [https://github.com/mblwhoi/reconciliation_service_skeleton](https://github.com/mblwhoi/reconciliation_service_skeleton) - Skeleton for Standalone Python & Flask Reconciliation Service for Refine
-* [https://github.com/mikejs/reconcile-demo](https://github.com/mikejs/reconcile-demo) 
-* [https://github.com/rdmpage/phyloinformatics/tree/master/services) - PHP examples [reconciliation\_\*.php](https://github.com/rdmpage/phyloinformatics/tree/master/services)
+* https://github.com/dergachev/redmine-reconcile - Python & Flask implementation that just returns the given name/number with a base url prepended
+* https://github.com/okfn/helmut - A generic Refine reconciliation API implementation using Python & Flask
+* https://github.com/mblwhoi/reconciliation_service_skeleton - Skeleton for Standalone Python & Flask Reconciliation Service for Refine
+* https://github.com/mikejs/reconcile-demo
+* https://github.com/rdmpage/phyloinformatics/tree/master/services - PHP examples [reconciliation\_\*.php](https://github.com/rdmpage/phyloinformatics/tree/master/services)
 * [http://lucene.apache.org/solr/ and Python Django](https://github.com/opensemanticsearch/open-semantic-entity-search-api) - Open Source REST-API for Named Entity Extraction, Normalization, Reconciliation, Recommendation, Named Entity Disambiguation and Named Entity Linking of named entities in full-text documents by SKOS thesaurus, RDF ontologies, SQL databases and lists of names (powered by Apache Solr)
-* [https://github.com/granoproject/grano-reconcile](https://github.com/granoproject/grano-reconcile) - python example
-* [https://github.com/codeforkjeff/conciliator](https://github.com/codeforkjeff/conciliator) - a Java framework for creating reconciliation services over the top of existing data sources. The code includes reconciliation services layered over [the Virtual International Authority File (VIAF)](http://viaf.org), [ORCID](http://orcid.org), [the Open Library](http://openlibrary.org) and [Apache Solr](http://lucene.apache.org/solr/).
-* The open-reconcile project provides a complete Java based reconciliation service which queries a SQL database. [https://code.google.com/p/open-reconcile](https://code.google.com/p/open-reconcile)
+* https://github.com/granoproject/grano-reconcile - python example
+* https://github.com/codeforkjeff/conciliator - a Java framework for creating reconciliation services over the top of existing data sources. The code includes reconciliation services layered over [the Virtual International Authority File (VIAF)](http://viaf.org), [ORCID](http://orcid.org), [the Open Library](http://openlibrary.org) and [Apache Solr](http://lucene.apache.org/solr/).
+* The open-reconcile project provides a complete Java based reconciliation service which queries a SQL database. https://code.google.com/p/open-reconcile
 * The [RDF Extension](http://refine.deri.ie) incorporates, among other things, reconciliation support with different approaches:
   * a service to reconciliate against querying a SPARQL endpoint
   * reconcile against a provided RDF file
