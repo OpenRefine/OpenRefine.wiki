@@ -1,4 +1,4 @@
-In 2018 we are making important changes to OpenRefine to modernize it, for the benefit of users and contributors. This page describes the changes that impact developers of extensions or forks and is intended to minimize the effort required on their end to follow the transition. The instructions are written specifically with extension maintainers in mind, but fork maintainers should also find it useful.
+In 2018 we made important changes to OpenRefine to modernize it, for the benefit of users and contributors. This page describes the changes that impact developers of extensions or forks and is intended to minimize the effort required on their end to follow the transition. The instructions are written specifically with extension maintainers in mind, but fork maintainers should also find it useful.
 
 This document describes the migrations in the order they are committed to the master branch. This means that it should be possible to perform each migration in turn, with the ability to run the software between each stage by checking out the appropriate git commit.
 
@@ -9,7 +9,7 @@ This document describes the migrations in the order they are committed to the ma
 
 ## Migrating from Ant to Maven
 
-### Why are we doing this change?
+### Why did we make this change?
 
 Ant is a fairly old (antique?) build system that does not incorporate any dependency management.
 By migrating to Maven we are making it easier for developers to extend OpenRefine with new libraries, and  stop having to ship dozens of .jar files in the repository. Using the Maven repository also encourages developers to add dependencies to released versions of libraries instead of custom snapshots that are hard to update.
@@ -21,10 +21,11 @@ https://github.com/OpenRefine/OpenRefine/commit/47323a9e750a3bc9d43af606006b5eb2
 
 ### How to migrate an extension
 
-You will need to write a `pom.xml` in the root folder of your extension to configure the compilation process with Maven. Sample `pom.xml` files for extensions can be found in the extensions that are shipped with OpenRefine (`gdata`, `database`, `jython`, `pc-axis` and `wikidata`). A sample extension (`sample`) is also provided, with a minimal build file.
+Migrating your extension's build system is optional. Extensions built using Ant will continue to work with OpenRefine.
+
+If you decide to migrate to Maven, you will need to write a `pom.xml` in the root folder of your extension to configure the compilation process with Maven. Sample `pom.xml` files for extensions can be found in the extensions that are shipped with OpenRefine (`gdata`, `database`, `jython`, `pc-axis` and `wikidata`). A sample extension (`sample`) is also provided, with a minimal build file.
 
 For any library that your extension depends on, you should try to find a matching artifact in the Maven Central repository. If you can find such an artifact, delete the `.jar` file from your extension and add the dependency in your `pom.xml` file. If you cannot find such an artifact, it is still possible to incorporate your own `.jar` file using `maven-install-plugin` that you can configure in your `pom.xml` file as follows:
-
 
       <plugin>
         <groupId>org.apache.maven.plugins</groupId>
@@ -61,7 +62,7 @@ And add the dependency to the `<dependencies>` section as usual:
 
 ## Migrating to Wikimedia's i18n jQuery plugin
 
-### Why are we doing this change?
+### Why did we make this change?
 
 This adds various important localization features, such as the ability to handle plurals or interpolation. This also restores the language fallback (displaying strings in English if they are not available in the target language) which did not work with the previous set up.
 
@@ -71,7 +72,7 @@ The migration was made between 3.1-beta and 3.1, with this commit: https://githu
 
 ### How to migrate an extension
 
-You will need to update your translation files, merging nested objets in one global object, concatenating keys. You can do this by running the following Python script on all your JSON translation files:
+If your extension was not localized or you used your own i18n package, you don't have to do anything. If you did depend on OpenRefine's i18n package, you will need to update your translation files, merging nested objects in one global object, concatenating keys. You can do this by running the following Python script on all your JSON translation files:
 
     import json
     import sys
@@ -102,12 +103,11 @@ You can then chase down the places where you are concatenating translated string
 
 ## Migrating from org.json to Jackson
 
-### Why are we doing this change?
+### Why did we make this change?
 
-The org.json (or json-java) library has multiple drawbacks.
-* First, it has limited functionality - all the serialization and deserialization has to be done explicitly - an important proportion of OpenRefine's code was dedicated to implementing these;
-* Second, its implementation is not optimized for speed - multiple projects have reported speedups when migrating to more modern JSON libraries;
-* Third, and this was the decisive factor to initiate the migration: [its license](https://json.org/license) is the MIT license with an additional condition which makes it non-free. Getting rid of this dependency was required by the Software Freedom Conservancy as a prerequisite to become a fiscal sponsor for the project.
+* The org.json (or json-java) library has a non-free [license](https://json.org/license) and etting rid of this dependency was required by the Software Freedom Conservancy as a prerequisite to become a fiscal sponsor for the project.
+* It also has limited functionality - all the serialization and deserialization has to be done explicitly - an important proportion of OpenRefine's code was dedicated to implementing these;
+* Its implementation is not optimized for speed - multiple projects have reported speedups when migrating to more modern JSON libraries
 
 ### When was the migration made?
 
@@ -115,10 +115,25 @@ This change was made between 3.1 and 3.2-beta, with this commit: https://github.
 
 ### How to migrate an extension or fork
 
+If you don't have any imports of `org.json.JSON*` or `com.google.refine.Jsonizable` interface, you don't need to do anything.
+
+If you do, it's possible that you can use higher level interfaces that avoid the need to use any JSON package directly. For example `Command.getEngine()` can replace all this:
+
+            Engine engine = new Engine(project);
+            JSONObject engineConfig = null;
+            try {
+                engineConfig = ParsingUtilities.evaluateJsonStringToObject(request.getParameter("engine"));
+            } catch (JSONException e) {
+                // ignore
+            }
+            engine.initializeFromJSON(engineConfig);
+
+and you can use `Command.respondJSON()` to serialize simple response objects.
+
 You will need to use the Jackson library to serialize the classes that implement interfaces or extend classes exposed by OpenRefine.
 The interface `Jsonizable` was deleted. Any class that used to implement this now needs to be serializable by Jackson, producing the same format as the previous serialization code. This applies to any operation, facet, overlay model or GREL function. If you are new to Jackson, have a look at [this tutorial](https://www.baeldung.com/jackson) to learn how to annotate your class for serialization. Once this is done, you can remove the `void write(JSONWriter writer, Properties options)` method from your class. Note that it is important that you do this migration for all classes implementing the `Jsonizable` interface that are exposed to OpenRefine's core.
 
-We encourage you to migrate out of org.json completely, but this is only required for the classes that interact with OpenRefine's core.
+We encourage you to migrate out of org.json completely, but this is only required for the classes that interact with OpenRefine's core. If you want to continue to use previous library, you will need to include its JAR with your extension.
 
 #### General notes about migrating
 
