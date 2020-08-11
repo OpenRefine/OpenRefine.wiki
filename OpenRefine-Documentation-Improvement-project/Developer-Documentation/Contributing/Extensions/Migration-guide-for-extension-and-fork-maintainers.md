@@ -3,10 +3,10 @@ Starting with OpenRefine 3.0 we've made some significant changes to OpenRefine t
 This document describes the migrations in reverse order in which they were committed to the master branch, with the most recent at the top. This means that it should be possible to perform each migration in turn, with the ability to run the software between each stage by checking out the appropriate git commit.
 
 **Table of contents:**
-* [Migrating from org.json to Jackson](#migrating-from-orgjson-to-jackson)
-* [Migrating to Wikimedia's i18n jQuery plugin](#migrating-to-wikimedias-i18n-jquery-plugin)
-* [Migrating from Ant to Maven](#migrating-from-ant-to-maven)
-* Migration from java.util.Date to Java 7 date types
+* [Migrating from org.json to Jackson](#migrating-from-orgjson-to-jackson) - OpenRefine 3.2
+* [Migrating to Wikimedia's i18n jQuery plugin](#migrating-to-wikimedias-i18n-jquery-plugin) - OpenRefine 3.1
+* [Migrating from Ant to Maven](#migrating-from-ant-to-maven) - OpenRefine 3.1
+* [Migration from java.util.Date to Java 7 date types](#migrating-from-javautildate-to-java-7-date-types) - OpenRefine 3.0
 
 ## Migrating from org.json to Jackson
 
