@@ -11,7 +11,7 @@ This document describes the migrations in the order they are committed to the ma
 
 ### Why did we make this change?
 
-Ant is a fairly old (antique?) build system that does not incorporate any dependency management.
+Ant is an older build system that does not incorporate any dependency management.
 By migrating to Maven we are making it easier for developers to extend OpenRefine with new libraries, and  stop having to ship dozens of .jar files in the repository. Using the Maven repository also encourages developers to add dependencies to released versions of libraries instead of custom snapshots that are hard to update.
 
 ### When was this change made?
@@ -133,7 +133,7 @@ and you can use `Command.respondJSON()` to serialize simple response objects.
 You will need to use the Jackson library to serialize the classes that implement interfaces or extend classes exposed by OpenRefine.
 The interface `Jsonizable` was deleted. Any class that used to implement this now needs to be serializable by Jackson, producing the same format as the previous serialization code. This applies to any operation, facet, overlay model or GREL function. If you are new to Jackson, have a look at [this tutorial](https://www.baeldung.com/jackson) to learn how to annotate your class for serialization. Once this is done, you can remove the `void write(JSONWriter writer, Properties options)` method from your class. Note that it is important that you do this migration for all classes implementing the `Jsonizable` interface that are exposed to OpenRefine's core.
 
-We encourage you to migrate out of org.json completely, but this is only required for the classes that interact with OpenRefine's core. If you want to continue to use previous library, you will need to include its JAR with your extension.
+We encourage you to migrate out of org.json completely, but this is only required for the classes that interact with OpenRefine's core. If you want to continue to use previous library, you will need to include its JAR in the `module/MOD-INF/lib/` directory for your extension. For OpenRefine 2.8 and before, we used a patched version of json-20100208 which is available [here](https://github.com/OpenRefine/OpenRefine/blob/8d1f2d44b90f3422356a21dac6574bc2128dc65b/main/webapp/WEB-INF/lib/json-20100208.jar). OpenRefine 3.0 and 3.1 used json-20160810 available [here](https://github.com/OpenRefine/OpenRefine/raw/c4b0ff6bea1278032855c56bb8c6393619c42acd/main/webapp/WEB-INF/lib/json-20160810.jar).
 
 #### General notes about migrating
 
