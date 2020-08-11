@@ -1,105 +1,12 @@
-In 2018 we made important changes to OpenRefine to modernize it, for the benefit of users and contributors. This page describes the changes that impact developers of extensions or forks and is intended to minimize the effort required on their end to follow the transition. The instructions are written specifically with extension maintainers in mind, but fork maintainers should also find it useful.
+Starting with OpenRefine 3.0 we've made some significant changes to OpenRefine to modernize it, for the benefit of users and contributors. This page describes the changes that impact developers of extensions or forks and is intended to minimize the effort required on their end to follow the transition. The instructions are written specifically with extension maintainers in mind, but fork maintainers should also find it useful.
 
-This document describes the migrations in the order they are committed to the master branch. This means that it should be possible to perform each migration in turn, with the ability to run the software between each stage by checking out the appropriate git commit.
+This document describes the migrations in reverse order in which they were committed to the master branch, with the most recent at the top. This means that it should be possible to perform each migration in turn, with the ability to run the software between each stage by checking out the appropriate git commit.
 
 **Table of contents:**
-* [Migrating from Ant to Maven](#migrating-from-ant-to-maven)
-* [Migrating to Wikimedia's i18n jQuery plugin](#migrating-to-wikimedias-i18n-jquery-plugin)
 * [Migrating from org.json to Jackson](#migrating-from-orgjson-to-jackson)
-
-## Migrating from Ant to Maven
-
-### Why did we make this change?
-
-Ant is an older build system that does not incorporate any dependency management.
-By migrating to Maven we are making it easier for developers to extend OpenRefine with new libraries, and  stop having to ship dozens of .jar files in the repository. Using the Maven repository also encourages developers to add dependencies to released versions of libraries instead of custom snapshots that are hard to update.
-
-### When was this change made?
-
-The migration was done between 3.0 and 3.1-beta with this commit:
-https://github.com/OpenRefine/OpenRefine/commit/47323a9e750a3bc9d43af606006b5eb20ca397b8
-
-### How to migrate an extension
-
-Migrating your extension's build system is optional. Extensions built using Ant will continue to work with OpenRefine.
-
-If you decide to migrate to Maven, you will need to write a `pom.xml` in the root folder of your extension to configure the compilation process with Maven. Sample `pom.xml` files for extensions can be found in the extensions that are shipped with OpenRefine (`gdata`, `database`, `jython`, `pc-axis` and `wikidata`). A sample extension (`sample`) is also provided, with a minimal build file.
-
-For any library that your extension depends on, you should try to find a matching artifact in the Maven Central repository. If you can find such an artifact, delete the `.jar` file from your extension and add the dependency in your `pom.xml` file. If you cannot find such an artifact, it is still possible to incorporate your own `.jar` file using `maven-install-plugin` that you can configure in your `pom.xml` file as follows:
-
-      <plugin>
-        <groupId>org.apache.maven.plugins</groupId>
-        <artifactId>maven-install-plugin</artifactId>
-        <version>2.5.2</version>
-        <executions>
-            <execution>
-                <id>install-wdtk-datamodel</id>
-                <phase>process-resources</phase>
-                <configuration>
-                    <file>${basedir}/lib/my-proprietary-library.jar</file>
-                    <repositoryLayout>default</repositoryLayout>
-                    <groupId>com.my.company</groupId>
-                    <artifactId>my-library</artifactId>
-                    <version>0.5.3-SNAPSHOT</version>
-                    <packaging>jar</packaging>
-                    <generatePom>true</generatePom>
-                </configuration>
-                <goals>
-                    <goal>install-file</goal>
-                </goals>
-            </execution>
-            <!-- if you need to add more than one jar, add more execution blocks here -->
-        </executions>
-      </plugin>
-
-And add the dependency to the `<dependencies>` section as usual:
-
-     <dependency>
-         <groupId>com.my.company</groupId>
-         <artifactId>my-library</artifactId>
-         <version>0.5.3-SNAPSHOT</version>
-     </dependency>
-
-## Migrating to Wikimedia's i18n jQuery plugin
-
-### Why did we make this change?
-
-This adds various important localization features, such as the ability to handle plurals or interpolation. This also restores the language fallback (displaying strings in English if they are not available in the target language) which did not work with the previous set up.
-
-### When was the migration made?
-
-The migration was made between 3.1-beta and 3.1, with this commit: https://github.com/OpenRefine/OpenRefine/commit/22322bd0272e99869ab8381b1f28696cc7a26721
-
-### How to migrate an extension
-
-If your extension was not localized or you used your own i18n package, you don't have to do anything. If you did depend on OpenRefine's i18n package, you will need to update your translation files, merging nested objects in one global object, concatenating keys. You can do this by running the following Python script on all your JSON translation files:
-
-    import json
-    import sys
-
-    with open(sys.argv[1], 'r') as f:
-        j = json.loads(f.read())
-
-    result = {}
-    def translate(obj, path):
-        res = {}
-        if type(obj) == str:
-            result['/'.join(path)] = obj
-        else:
-            for k, v in obj.items():
-                new_path = path + [k]
-                translate(v, new_path)
- 
-    translate(j, [])
-
-    with open(sys.argv[1], 'w') as f:
-        f.write(json.dumps(result, ensure_ascii=False, indent=4))
-
-Then your javascript files which retrieve the translated strings should be updated: `$.i18n._('core-dialogs')['cancel']` becomes `$.i18n('core-dialogs/cancel')`. You can do this with the following `sed` script:
-
-     sed -i "s/\$\.i18n._(['\"]\([A-Za-z0-9/_\\-]*\)['\"])\[['\"]\([A-Za-z0-9\-\_]*\)[\"']\]/$.i18n('\1\/\2')/g" my_javascript_file.js
-
-You can then chase down the places where you are concatenating translated strings, and replace that with more flexible patterns using [the plugin's features](https://github.com/wikimedia/jquery.i18n#jqueryi18n-plugin).
+* [Migrating to Wikimedia's i18n jQuery plugin](#migrating-to-wikimedias-i18n-jquery-plugin)
+* [Migrating from Ant to Maven](#migrating-from-ant-to-maven)
+* Migration from java.util.Date to Java 7 date types
 
 ## Migrating from org.json to Jackson
 
@@ -185,3 +92,112 @@ Example: `WikibaseSchema` [before](https://github.com/OpenRefine/OpenRefine/blob
 Any class that is stored in OpenRefine's preference now needs to implement the `com.google.refine.preferences.PreferenceValue` interface. The static `load` method and the `write` method used previously for deserialization should be deleted and regular Jackson serialization and deserialization should be implemented instead. Note that you do not need to explicitly serialize the class name, this is already done for you by the interface.
 
 Example: `TopList` [before](https://github.com/OpenRefine/OpenRefine/blob/3.1/main/src/com/google/refine/preference/TopList.java) and [after](https://github.com/OpenRefine/OpenRefine/blob/3.2-beta/main/src/com/google/refine/preference/TopList.java)
+
+## Migrating to Wikimedia's i18n jQuery plugin
+
+### Why did we make this change?
+
+This adds various important localization features, such as the ability to handle plurals or interpolation. This also restores the language fallback (displaying strings in English if they are not available in the target language) which did not work with the previous set up.
+
+### When was the migration made?
+
+The migration was made between 3.1-beta and 3.1, with this commit: https://github.com/OpenRefine/OpenRefine/commit/22322bd0272e99869ab8381b1f28696cc7a26721
+
+### How to migrate an extension
+
+If your extension was not localized or you used your own i18n package, you don't have to do anything. If you did depend on OpenRefine's i18n package, you will need to update your translation files, merging nested objects in one global object, concatenating keys. You can do this by running the following Python script on all your JSON translation files:
+
+    import json
+    import sys
+
+    with open(sys.argv[1], 'r') as f:
+        j = json.loads(f.read())
+
+    result = {}
+    def translate(obj, path):
+        res = {}
+        if type(obj) == str:
+            result['/'.join(path)] = obj
+        else:
+            for k, v in obj.items():
+                new_path = path + [k]
+                translate(v, new_path)
+ 
+    translate(j, [])
+
+    with open(sys.argv[1], 'w') as f:
+        f.write(json.dumps(result, ensure_ascii=False, indent=4))
+
+Then your javascript files which retrieve the translated strings should be updated: `$.i18n._('core-dialogs')['cancel']` becomes `$.i18n('core-dialogs/cancel')`. You can do this with the following `sed` script:
+
+     sed -i "s/\$\.i18n._(['\"]\([A-Za-z0-9/_\\-]*\)['\"])\[['\"]\([A-Za-z0-9\-\_]*\)[\"']\]/$.i18n('\1\/\2')/g" my_javascript_file.js
+
+You can then chase down the places where you are concatenating translated strings, and replace that with more flexible patterns using [the plugin's features](https://github.com/wikimedia/jquery.i18n#jqueryi18n-plugin).
+
+## Migrating from Ant to Maven
+
+### Why did we make this change?
+
+Ant is an older build system that does not incorporate any dependency management.
+By migrating to Maven we are making it easier for developers to extend OpenRefine with new libraries, and  stop having to ship dozens of .jar files in the repository. Using the Maven repository also encourages developers to add dependencies to released versions of libraries instead of custom snapshots that are hard to update.
+
+### When was this change made?
+
+The migration was done between 3.0 and 3.1-beta with this commit:
+https://github.com/OpenRefine/OpenRefine/commit/47323a9e750a3bc9d43af606006b5eb20ca397b8
+
+### How to migrate an extension
+
+Migrating your extension's build system is optional. Extensions built using Ant will continue to work with OpenRefine.
+
+If you decide to migrate to Maven, you will need to write a `pom.xml` in the root folder of your extension to configure the compilation process with Maven. Sample `pom.xml` files for extensions can be found in the extensions that are shipped with OpenRefine (`gdata`, `database`, `jython`, `pc-axis` and `wikidata`). A sample extension (`sample`) is also provided, with a minimal build file.
+
+For any library that your extension depends on, you should try to find a matching artifact in the Maven Central repository. If you can find such an artifact, delete the `.jar` file from your extension and add the dependency in your `pom.xml` file. If you cannot find such an artifact, it is still possible to incorporate your own `.jar` file using `maven-install-plugin` that you can configure in your `pom.xml` file as follows:
+
+      <plugin>
+        <groupId>org.apache.maven.plugins</groupId>
+        <artifactId>maven-install-plugin</artifactId>
+        <version>2.5.2</version>
+        <executions>
+            <execution>
+                <id>install-wdtk-datamodel</id>
+                <phase>process-resources</phase>
+                <configuration>
+                    <file>${basedir}/lib/my-proprietary-library.jar</file>
+                    <repositoryLayout>default</repositoryLayout>
+                    <groupId>com.my.company</groupId>
+                    <artifactId>my-library</artifactId>
+                    <version>0.5.3-SNAPSHOT</version>
+                    <packaging>jar</packaging>
+                    <generatePom>true</generatePom>
+                </configuration>
+                <goals>
+                    <goal>install-file</goal>
+                </goals>
+            </execution>
+            <!-- if you need to add more than one jar, add more execution blocks here -->
+        </executions>
+      </plugin>
+
+And add the dependency to the `<dependencies>` section as usual:
+
+     <dependency>
+         <groupId>com.my.company</groupId>
+         <artifactId>my-library</artifactId>
+         <version>0.5.3-SNAPSHOT</version>
+     </dependency>
+
+## Migrating from java.util.Date to Java 7 date types
+
+Before OpenRefine 3.0 `java.util.Date` was used for all internal date processing. In OpenRefine 3.0, this was changed to use LocalDateTime for project creation and modification times (but with the additional convention/requirement that UTC is assumed) and OffsetDateTime for OpenRefine's date datetype in `Cell`s, but again, also with the requirement that the offset be zero (ie UTC or Zulu time).
+
+We've realized in retrospect that both changes were ill-advised and that the Java 7 type `Instant` would be more appropriate for the current usage styles. In the future we may also be more flexible in supporting `LocalDate`, `LocalDateTime`, and `OffsetDateTime` with the offset preserved.
+
+If you are an extension writer using OpenRefine's date datatypes, we encourage you get get in touch to plan/coordinate these changes.
+
+### Why did we make this change?
+
+### When was this change made?
+
+### How to migrate an extension
+ 
