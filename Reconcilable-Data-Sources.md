@@ -183,8 +183,13 @@ master data to match against and it provides a simple user interface and
 API which you can then use do matching (the API is compatible with Open
 Refine’s reconciliation function).
 
-  - [Official Website](http://okfnlabs.org/projects/nomenklatura/index.html)
-  - [GitHub Project](https://github.com/pudo/nomenklatura)
+The project was initially developed at Open Knowledge Labs. After being 
+abandoned, it found a new home with UNICEF, thereby becoming a neat parallel
+of their work in the real world.
+
+  - [Current Repository](https://github.com/unicef/nomenklatura)
+  - [Original Website](http://okfnlabs.org/projects/nomenklatura/index.html)
+  - [Archived GitHub Project](https://github.com/pudo/nomenklatura)
 
 ## Deprecated or defunct
 
