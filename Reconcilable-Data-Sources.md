@@ -12,8 +12,9 @@ You can alternatively extend your data by
 ## Hosted services
 
 These services can directly be added to OpenRefine using their URL by
-clicking Reconcile -\> Add Standard Service. A
-[more comprehensive list](https://reconciliation-api.github.io/testbench/)
+clicking Reconcile -\> Add Standard Service.
+
+A [more comprehensive list](https://reconciliation-api.github.io/testbench/)
 is maintained on Wikidata.
 
 ### Wikidata
