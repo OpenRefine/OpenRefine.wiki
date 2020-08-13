@@ -12,7 +12,7 @@ This document describes the migrations in reverse order in which they were commi
 
 ### Why did we make this change?
 
-* The org.json (or json-java) library has a non-free [license](https://json.org/license) and etting rid of this dependency was required by the Software Freedom Conservancy as a prerequisite to become a fiscal sponsor for the project.
+* The org.json (or json-java) library has a non-free [license](https://json.org/license) and removing this dependency was required by the Software Freedom Conservancy as a prerequisite to become a fiscal sponsor for the project.
 * It also has limited functionality - all the serialization and deserialization has to be done explicitly - an important proportion of OpenRefine's code was dedicated to implementing these;
 * Its implementation is not optimized for speed - multiple projects have reported speedups when migrating to more modern JSON libraries
 
