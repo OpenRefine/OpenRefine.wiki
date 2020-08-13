@@ -117,6 +117,16 @@ Metadata Search.
   - [Documentation](https://www.crossref.org/labs/fundref-reconciliation-service/)
   - [Endpoint](http://recon.labs.crossref.org/reconcile)
 
+### Integrated Authority File (GND) via lobid-gnd
+
+The Integrated Authority File (GND) contains more than 8 Million authority records. It is used for cataloging in libraries as well as in archives, museums and other contexts. 
+
+The GND contains authority records for persons, corporate bodies, congresses, places, subject headings and works. It is maintained cooperatively by the German National Library (DNB), German-speaking library networks, the German Union Catalogue of Serials (ZDB) and many other institutions.
+
+lobid-gnd provides a search interface for exploring GND, an integration in OpenRefine, and a general web API based on JSON-LD to enable use of the data in different contexts. The data is based on the RDF version of the GND (updated daily) and EntityFacts (updated quarterly).
+
+Reconciliation endpoint with documentation: http://lobid.org/gnd/reconcile/
+
 ## Local services
 
 You can run software alongside OpenRefine to provide other
