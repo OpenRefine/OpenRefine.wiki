@@ -3,10 +3,15 @@ Starting with OpenRefine 3.0 we've made some significant changes to OpenRefine t
 This document describes the migrations in reverse order in which they were committed to the master branch, with the most recent at the top. This means that it should be possible to perform each migration in turn, with the ability to run the software between each stage by checking out the appropriate git commit.
 
 **Table of contents:**
+* [CSRF token required for POST to API](#csrf-token-required-on-all-post-api-calls) - OpenRefine 3.3
 * [Migrating from org.json to Jackson](#migrating-from-orgjson-to-jackson) - OpenRefine 3.2
 * [Migrating to Wikimedia's i18n jQuery plugin](#migrating-to-wikimedias-i18n-jquery-plugin) - OpenRefine 3.1
 * [Migrating from Ant to Maven](#migrating-from-ant-to-maven) - OpenRefine 3.1
 * [Migration from java.util.Date to Java 7 date types](#migrating-from-javautildate-to-java-7-date-types) - OpenRefine 3.0
+
+## CSRF token required on all POST API calls
+
+Starting with OpenRefine 3.3, all POST methods to the server API require a CSRF token which can be fetched using the new `get-csrf-token` command. If you're extension uses any `POST`s, it may need to be updated. If your extension adds any commands which are implemented as POSTs, we encourage you to evaluate whether they need to be protected with CSRF tokens.
 
 ## Migrating from org.json to Jackson
 
