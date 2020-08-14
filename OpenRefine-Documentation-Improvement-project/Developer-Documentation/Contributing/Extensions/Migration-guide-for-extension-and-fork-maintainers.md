@@ -7,7 +7,7 @@ This document describes the migrations in reverse order in which they were commi
 * [Migrating from org.json to Jackson](#migrating-from-orgjson-to-jackson) - OpenRefine 3.2
 * [Migrating to Wikimedia's i18n jQuery plugin](#migrating-to-wikimedias-i18n-jquery-plugin) - OpenRefine 3.1
 * [Migrating from Ant to Maven](#migrating-from-ant-to-maven) - OpenRefine 3.1
-* [Migration from java.util.Date to Java 7 date types](#migrating-from-javautildate-to-java-7-date-types) - OpenRefine 3.0
+* [Migration from java.util.Date to Java 8 date types](#migrating-from-javautildate-to-java-7-date-types) - OpenRefine 3.0
 
 ## CSRF token required on all POST API calls
 
@@ -194,7 +194,7 @@ And add the dependency to the `<dependencies>` section as usual:
          <version>0.5.3-SNAPSHOT</version>
      </dependency>
 
-## Migrating from java.util.Date to Java 7 date types
+## Migrating from java.util.Date to Java 8 date types
 
 Before OpenRefine 3.0 `java.util.Date` was used for all internal date processing. In OpenRefine 3.0, this was changed to use LocalDateTime for project creation and modification times (but with the additional convention/requirement that UTC is assumed) and OffsetDateTime for OpenRefine's date datetype in `Cell`s, but again, also with the requirement that the offset be zero (ie UTC or Zulu time).
 
