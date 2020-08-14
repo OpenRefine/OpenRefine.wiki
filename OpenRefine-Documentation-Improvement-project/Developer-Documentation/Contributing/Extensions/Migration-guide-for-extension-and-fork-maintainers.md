@@ -62,13 +62,15 @@ Before undertaking the migration, we recommend that you write some tests which s
 
 #### For functions and controls
 
-Before the migration, you had to explicitly define JSON serialization of functions with a `write` method. You should now override the getters returning the various documentation fields (`description`, `params`, `returns`)
+Before the migration, you had to explicitly define JSON serialization of functions with a `write` method. You should now override the getters returning the various documentation fields (`description`, `params`, `returns`). NOTE: Because `getParams()` has a default implementation, it may not get added automatically by your IDE, but you should implement it if your function has any parameters.
 
 Example: `Cos` function [before](https://github.com/OpenRefine/OpenRefine/blob/3.1/main/src/com/google/refine/expr/functions/math/Cos.java) and [after](https://github.com/OpenRefine/OpenRefine/blob/3.2-beta/main/src/com/google/refine/expr/functions/math/Cos.java).
 
 #### For operations
 
-Before the JSON migration we refactored engine-dependent operations so that the engine configuration is represented by an `EngineConfig` object instead of a `JSONObject`. Therefore the constructor for your operation should be updated to use this new class. Your constructor should also be annotated to be used during deserialization.
+The method `static public AbstractOperation reconstruct()` is no longer used and can be removed.  Instead your constructor should be annotated with `@JsonCreator` so that Jackson knows to use it during deserialization. You should also add the `@JsonProperty("<JSONKEY>")` annotation to your getters (creating them, if necessary) to deserialize any parameters that you used to deserialize in your `reconstruct()` method.
+
+For `EngineDependentOperation`s, we refactored them before the JSON migration so that the engine configuration is represented by an `EngineConfig` object instead of a `JSONObject`. Therefore the constructor for your operation should be updated to use this new class.
 
 Note that you do not need to explicitly serialize the operation type, this is already done for you by `AbstractOperation`.
 
