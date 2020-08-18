@@ -119,4 +119,4 @@ The default reconciliation service endpoint of the Wikibase instance. The endpoi
 
 As mentioned above, the manifest should be in the format specified by [wikibase-manifest-schema-v1.json](https://github.com/afkbrb/wikibase-manifest/blob/master/wikibase-manifest-schema-v1.json). You can check the format by adding the manifest directly to OpenRefine, and OpenRefine will complain if there is anything wrong with the format.
 
-![test-validate-manifest-format](https://user-images.githubusercontent.com/29347603/90505616-7d75e600-e185-11ea-98ef-24d832d08140.gif)
+![test-validate-manifest-format](https://user-images.githubusercontent.com/29347603/90506110-52d85d00-e186-11ea-8077-683d2f234c46.gif)
