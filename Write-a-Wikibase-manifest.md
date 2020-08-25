@@ -2,7 +2,7 @@ This is a tutorial on how to write a manifest for a given Wikibase instance.
 
 ## Before you start
 
-Before you start writing a manifest for a given Wikibase, you should take a look at [wikibase-manifest](https://github.com/afkbrb/wikibase-manifest) to check if there is already a manifest for the Wikibase.
+Before you start writing a manifest for a given Wikibase, you should take a look at [wikibase-manifests](https://github.com/OpenRefine/wikibase-manifest) to check if there is already a manifest for the Wikibase.
 
 If there is no manifest for the given Wikibase, then you can write one according to the following tutorial.
 
