@@ -118,6 +118,8 @@ Character indexes start from zero. Negative character indexes are
 understood as counting from the end of the string. For example,
 `substring("profound", 1, -1)` returns the string `rofoun`.
 
+Strings also support indexing/slicing using square bracket notation. "mystring"[0,4] returns "mystr".
+
 ### slice(s, number from, optional number to)
 
 See `substring` function above.
