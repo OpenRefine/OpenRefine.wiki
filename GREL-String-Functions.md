@@ -27,6 +27,14 @@ letters).
 100.0  ->  100
 ```
 
+#### Date formatting:
+(See also: [[GREL Date Functions]])
+
+`value.toString("MMM-dd-yyyy")`
+```
+[date 2024-10-15T00:00:00Z]  ->  Oct-15-2024
+```
+
 NOTE: The deliberate decision in OpenRefine is that using **toString on
 null results in the string "null"**
 
