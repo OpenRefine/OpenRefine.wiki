@@ -17,6 +17,16 @@ the string "asdfsd" into a Date or a Number, because OpenRefine has no
 way of knowing how to make a Date or Number from a random collection of
 letters).
 
+#### Number formatting:
+
+`value.toString("%.0f")`
+```
+3.2    ->  3
+0.8    ->  1
+0.15   ->  0
+100.0  ->  100
+```
+
 NOTE: The deliberate decision in OpenRefine is that using **toString on
 null results in the string "null"**
 
