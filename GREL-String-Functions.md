@@ -8,7 +8,7 @@ See also: [[GREL Functions]]
 
 Returns the length of `s` as a number.
 
-### toString(value)
+### toString(o, string format (optional)))
 
 The `toString` function will work on any value type (String, Number,
 Date, Boolean, error, null) and gives a String version of that value.
