@@ -34,6 +34,8 @@ argument is not included in the returned output, this is the same as
 
 ### inArray(array a, string s)
 
+_Since: 3.2_
+
 Returns `true` if the array contains the string, `false` otherwise.
 
 ### reverse(array a)
