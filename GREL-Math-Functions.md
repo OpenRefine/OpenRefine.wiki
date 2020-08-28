@@ -61,6 +61,8 @@ The Square Root of any numeric value is expressed `pow(value, 0.5)`
 
 ### randomNumber(number lower_bound, number upper_bound)
 
+_Since: 3.2_
+
 Returns a random integer in the interval between the lower and upper bounds (inclusive).
 
 ### sum(array a)
