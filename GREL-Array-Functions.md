@@ -32,6 +32,10 @@ Note: "E" is not returned in the 2nd example because the optional `to`
 argument is not included in the returned output, this is the same as
 `slice()` handling.
 
+### inArray(array a, string s)
+
+Returns `true` if the array contains the string, `false` otherwise.
+
 ### reverse(array a)
 
 Reverses array `a`. For example, `reverse([ 0, 1, 2, 3])` returns the
