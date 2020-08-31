@@ -10,6 +10,7 @@
 * The pagination sizes offered by the UI can now be configured by setting the `ui.browsing.pageSize` preference to values such as `[100,500,1000,2000]` ([#2624](https://github.com/OpenRefine/OpenRefine/issues/2624))
 * Format detection at the import stage was improved ([#2805](https://github.com/OpenRefine/OpenRefine/issues/2805), [#2800](https://github.com/OpenRefine/OpenRefine/issues/2800))
 * The split/join multivalued cells dialogs now remember the last separator used ([#2197](https://github.com/OpenRefine/OpenRefine/issues/2197))
+* The `forEach` GREL function works on JSON objects ([#3149](https://github.com/OpenRefine/OpenRefine/issues/3149))
 
 ## Incompatible changes
 
