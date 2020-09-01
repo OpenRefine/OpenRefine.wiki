@@ -125,7 +125,14 @@ When that command is applied, the result is
 | lamp  | mary      | 50 Broadway Ave. |
 | clock | john      | 120 Main St.     |
 
-#### Advanced cross() usage
+
+In case the `cross()` function finds multiple matching rows, you can combine `cross()` with the `forEach()` function to iterate over the array and the `forNonBlank()` function to prevent errors caused by null values present in the looked up column, e.g.
+
+``` 
+  forEach(cell.cross("My Address Book", "friend"),r,forNonBlank(r.cells["address"].value,v,v,"")).join("|")
+```
+
+#### Using cross() within a single project
 
   - To perform a cross or lookup between 2 columns (B and C) in the same
     project, you can create a new column "match" based on the expression
@@ -140,27 +147,17 @@ Original:
     118 11089385   22412115
     798 11079851   22412115
 
-GREL:
+GREL (from column B using "add column based on this column"):
 
     forEach(cross(cell,"my_project","C"),v,v.cells["A"].value).join(',')
 
 Result:
 
     A   B          match      C 
-    098 11079851              11079851
-    110 11089385   098        25853201
-    118 11089385   118,798    22412115
-    798 11079851              22412115
-
-  - Combine with the `forEach()` function to iterate over the array and
-    the `forNonBlank()` function to prevent errors caused by null values
-    present in the looked up column, e.g.
-
-<!-- end list -->
-
-``` 
-  forEach(cell.cross("My Address Book", "friend"),r,forNonBlank(r.cells["address"].value,v,v,"")).join("|")
-```
+    098 11079851   098        11079851
+    110 11089385              25853201
+    118 11089385              22412115
+    798 11079851   098        22412115
 
 _Also note that felixlohmeier has written a nice enhanced cross function that can do a cross with repeating values in the same cell (i.e. comma delimiter list)._ [https://gist.github.com/felixlohmeier/a5a893190e4aa8e26091664908d04e20](https://gist.github.com/felixlohmeier/a5a893190e4aa8e26091664908d04e20)
 
