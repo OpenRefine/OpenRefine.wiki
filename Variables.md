@@ -70,7 +70,6 @@ A `cell.recon` object has a few fields
 | `cell.recon.judgment`   | a string that is one of: "matched", "new", "none"                    |                                                                  |
 | `cell.recon.judgmentAction`   | a string that is one of: "single", "similar" (single means the reconcilation judgement was only applied to that cell, while similar means the judgement was applied to all similar cells                     |                                                                  |
 | `cell.recon.judgmentHistory`   | a number that is the epoch timestamp (in milliseconds) of when the reconcilation judgement was made for the cell                    |                                                                  |
-
 | `cell.recon.matched`    | a boolean, true if judgment is "matched"                             |                                                                  |
 | `cell.recon.match`      | null, or the recon candidate that has been matched against this cell | `.id` `.name` `.type`                                            |
 | `cell.recon.best`       | null, or the highest scoring recon candidate from the reconciliation service | `.id` `.name` `.type` `.score`                                   |
