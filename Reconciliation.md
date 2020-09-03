@@ -290,7 +290,7 @@ against the best one:
     2.  if you want a link to Wikidata use this expression:
         `cell.recon.candidates[0].id`
     3.  To get all of the IDs at the same time use the expression:
-        `cell.recon.candidates.join(',')` , which will give you a comma
+        `forEach(cell.recon.candidates,c,c.id).join(",")` , which will give you a comma
         separated list of all the IDs. Then use the command "Split
         multi-valued cells" to split the identifiers into individual
         rows.
