@@ -60,7 +60,7 @@ the preview will only show a small representation `[object Cell]`, it will actua
 | `cell`              | an object containing the entire contents of the cell (including `cell.value` and `cell.recon`) | `.value` `.recon` `.errorMessage`
 | `cell.value`        | the value in the cell, which can be null, a string, a number, a boolean, or an error |
 | `cell.recon`        | an object encapsulating the reconciliation results for that cell                     |
-| `cell.errorMessage` | returns the message of an EvalError instead of the error object itself. Use `cell.value` to return the error object |
+| `cell.errorMessage` | returns the message of an EvalError instead of the error object itself. Use `cell.value` to return the error object if needed |
                     
 ### Recon
 
