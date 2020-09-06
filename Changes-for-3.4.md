@@ -56,6 +56,7 @@
 * Export of multinational characters outside the Basic Multilingual Plane (BMP) fixed ([#1197](https://github.com/OpenRefine/OpenRefine/issues/1197))
 * References to Freebase in messages and code were removed ([#2029](https://github.com/OpenRefine/OpenRefine/issues/2029), [#1973](https://github.com/OpenRefine/OpenRefine/issues/1973), [#2345](https://github.com/OpenRefine/OpenRefine/issues/2345))
 * Redirects are correctly followed during reconciliation ([#2906](https://github.com/OpenRefine/OpenRefine/issues/2906))
+* A race condition making it impossible to edit the Wikidata schema has been fixed ([#2803](https://github.com/OpenRefine/OpenRefine/issues/2803))
 
 ## For developers
 
