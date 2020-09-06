@@ -55,12 +55,13 @@ A `cell` object contains all the data of a cell and stored as a single object th
 **NOTE:** You can use `cell` on it's own in the Expression editor to copy all the contents of a column to another column (although
 the preview will only show a small representation `[object Cell]`, it will actually copy all the cell's data! Try this with "Edit Column -> Add Column based on this column ...")
 
-| field name   | meaning                                                                              | deeper fields
-| ------------ | ------------------------------------------------------------------------------------ | ----------------------------
-| `cell`       | an object containing the entire contents of the cell (including `cell.value` and `cell.recon`) | `.value` `.recon`
-| `cell.value` | the value in the cell, which can be null, a string, a number, a boolean, or an error |
-| `cell.recon` | an object encapsulating the reconciliation results for that cell                     |
-
+| field name          | meaning                                                                              | deeper fields
+| ------------        | ------------------------------------------------------------------------------------ | ----------------------------
+| `cell`              | an object containing the entire contents of the cell (including `cell.value` and `cell.recon`) | `.value` `.recon` `.errorMessage`
+| `cell.value`        | the value in the cell, which can be null, a string, a number, a boolean, or an error |
+| `cell.recon`        | an object encapsulating the reconciliation results for that cell                     |
+| `cell.errorMessage` | returns the message of an EvalError instead of the error object itself. Use `cell.value` to return the error object |
+                    
 ### Recon
 
 A `cell.recon` object has a few fields
