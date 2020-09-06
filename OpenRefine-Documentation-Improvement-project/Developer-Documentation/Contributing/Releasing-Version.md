@@ -34,7 +34,7 @@ Apple code signing
 ==================
 
 We have code signing certificates for our iOS distributions. To use them, follow these steps:
-* Request advisory-committee@openrefine.org to be added to the Apple team: you need to provide the email address that corresponds to your AppleID account;
+* Request advisory.committee@openrefine.org to be added to the Apple team: you need to provide the email address that corresponds to your AppleID account;
 * Create a certificate signing request from your Mac: https://help.apple.com/developer-account/#/devbfa00fef7
 * Go to https://developer.apple.com/account/resources/certificates/add and select "Apple Distribution" as certificate type
 * Upload the certificate signing request in the form
