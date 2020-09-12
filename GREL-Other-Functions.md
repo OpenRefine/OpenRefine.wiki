@@ -14,6 +14,8 @@ has a `value` field.
 
 ### coalesce(o1, o2, o3, ...)
 
+*OpenRefine 3.0 onwards only*
+
 Returns the first non-null from a series of values (the list of
 `objects` o1, o2, o3 ...).
 
@@ -21,8 +23,6 @@ Example of use is: `coalesce(value,"")`
 
 This would return an empty string "" if the value was null, but
 otherwise, return the value.
-
-*OpenRefine 3.0 onwards only*
 
 ### jsonize(value)
 
@@ -88,6 +88,10 @@ to first do a few things, such as**
 
   - trim() your key column before doing cross()
   - Deduplicate values in your key column if necessary
+
+----
+
+#### Example:
 
 OK, with that out the way, let's show you an example of how to use the
 cross() function. Consider 2 projects with the following data:
@@ -215,7 +219,13 @@ you need for further splitting, partitioning, etc.
 
 returns an element from an HTML doc element using selector syntax.
 
-Example:
+This function can be used with most of the Jsoup selector syntax as
+documented here:
+<http://jsoup.org/cookbook/extracting-data/selector-syntax>
+
+----
+
+#### Example:
 
 `value.parseHtml().select("div#content")[0].select("tr").toString()`
 
@@ -226,9 +236,7 @@ data, like CDATA HTML, etc.
 
 `value.parseHtml().select("description")[0].htmlText().parseHtml().select("tr:contains(satellite)")`
 
-This function can be used with most of the Jsoup selector syntax as
-documented here:
-<http://jsoup.org/cookbook/extracting-data/selector-syntax>
+----
 
 ### htmlAttr(Element e, String s)
 
@@ -242,6 +250,64 @@ returns a value from an attribute on an XML Element.
 
 returns the text from within an HTML element (including all child
 elements).
+
+----
+
+#### Example HTML
+```html
+<div class="commentthread_comment_text" id="comment_content_2577697791650773248">
+  Me : Make a 2nd game ?
+ <br>Dev : Nah man , too much work.
+ <br>Me : So what's it gonna be ?
+ <br>Dev : REMASTER !!!!
+ <br>
+```
+
+and apply new GREL function `htmlText()`
+```
+value.parseHtml().select("div.commentthread_comment_text")[0].htmlText()
+```
+
+parse and output, removes any new lines and consecutive whitespaces found:
+
+```
+Me : Make a 2nd game ? Dev : Nah man , too much work. Me : So what's it gonna be ? Dev : REMASTER !!!!
+```
+----
+
+### wholeText(Element e)
+
+*OpenRefine 3.5 onwards only*
+
+Selects the (unencoded) text of an element and its children,
+including any newlines and spaces, and returns unencoded, un-normalized text
+
+----
+
+#### Example HTML
+```html
+<div class="commentthread_comment_text" id="comment_content_2577697791650773248">
+  Me : Make a 2nd game ?
+ <br>Dev : Nah man , too much work.
+ <br>Me : So what's it gonna be ?
+ <br>Dev : REMASTER !!!!
+ <br>
+```
+
+and apply GREL function `wholeText()`
+```
+value.parseHtml().select("div.commentthread_comment_text")[0].wholeText()
+```
+
+parse and output stays consistent as original, keeping any new lines and whitespaces found:
+
+```
+  Me : Make a 2nd game ?
+ Dev : Nah man , too much work.
+ Me : So what's it gonna be ?
+ Dev : REMASTER !!!!
+```
+----
 
 ### xmlText(Element e)
 
