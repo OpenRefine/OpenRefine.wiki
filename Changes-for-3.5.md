@@ -11,6 +11,7 @@
 * Format detection at the import stage was improved ([#2805](https://github.com/OpenRefine/OpenRefine/issues/2805), [#2800](https://github.com/OpenRefine/OpenRefine/issues/2800))
 * The split/join multivalued cells dialogs now remember the last separator used ([#2197](https://github.com/OpenRefine/OpenRefine/issues/2197))
 * The `forEach` GREL function works on JSON objects ([#3149](https://github.com/OpenRefine/OpenRefine/issues/3149))
+* A new GREL function `wholeText` can be used to extract all the text inside an XML element (including in its children) ([#3180](https://github.com/OpenRefine/OpenRefine/issues/3180))
 
 ## Incompatible changes
 
