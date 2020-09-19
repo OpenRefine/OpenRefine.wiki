@@ -10,6 +10,15 @@
 | `cell`        | the cell in the base column of the current row; an object with fields; more details below                                |
 | `recon`       | the recon object of a cell returned from a reconciliation service or provider; an object with fields; more details below |
 | `record`      | one or more rows grouped together to form a record; an object with fields; more details below                            |
+| `rowIndex`    | index of current row                                                                                                     |
+
+## Constants
+
+| name          | meaning                                                                                                                  |
+| ------------- | ------------------------------------------------------------------------------------------------------------------------ |
+| `true`        | the boolean constant `true`                                                                                              |
+| `false`       | the boolean constant `false`                                                                                             |
+| `PI`          | the constant PI from Java's Math.PI (ie 3.1415...)                                                                       |
 
 ### Row
 
