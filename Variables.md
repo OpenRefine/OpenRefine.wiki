@@ -123,4 +123,5 @@ much like in Javascript.
 | `record.index`        | zero-based index of the current record               | evaluating `row.record.index` on row 2 returns `0`                                      |
 | `record.cells`        | the cells of the row                                 | evaluating `row.record.cells.book.value` on row 2 returns `[ "Anathem", "Snow Crash" ]` |
 | `record.fromRowIndex` | zero based index of the first row in the record      | evaluating `row.record.fromRowIndex` on row 2 returns `0`                               |
-| `record.toRowIndex`   | index (not zero based) of the last row in the record | evaluating `row.record.toRowIndex` on row 2 returns `2`                                 |
+| `record.toRowIndex`   | index of the last row in the record + 1 (ie next row)| evaluating `row.record.toRowIndex` on row 2 returns `2`                                 |
+| `record.rowCount`     | count of the number of rows in the record            | evaluating `row.record.rowCount` on row 2 returns `2`                                 |
