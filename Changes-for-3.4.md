@@ -3,7 +3,7 @@
 * We now offer a Windows package with embedded Java runtime engine (no need to install Java with this one) ([#2272](https://github.com/OpenRefine/OpenRefine/issues/2272))
 * SQLite importer added ([#1951](https://github.com/OpenRefine/OpenRefine/issues/1951))
 * More languages including Bengali, Chinese (Simplified), Czech, and Punjabi, as well as better coverage for existing languages including Cebuano, English (UK), French, German, Hungarian, Italian, Japanese, Korean, Norwegian Bokmål, and Portuguese (Brazil).
-* Clojure updated to 2.7.2 ([#2608](https://github.com/OpenRefine/OpenRefine/issues/12608))
+* Clojure updated to 1.10 ([#2608](https://github.com/OpenRefine/OpenRefine/issues/2608))
 * Modal dialogs can now be closed with the ESC key ([#1018](https://github.com/OpenRefine/OpenRefine/issues/1018))
 * A `cell.errorMessage` field has been added, to fetch the error message stored in a cell (it was originally `cell.error` in 3.4 beta) ([#525](https://github.com/OpenRefine/OpenRefine/issues/525))
 * Google OAuth credentials for Google Sheets and Google Drive integration are configurable ([#2383](https://github.com/OpenRefine/OpenRefine/issues/2383))
