@@ -37,6 +37,7 @@
 * GREL function `sort` works on arrays which contain `null` values ([#3152](https://github.com/OpenRefine/OpenRefine/issues/3152))
 * Removing a reconciliation service no longer selects it for reconciliation ([#2910](https://github.com/OpenRefine/OpenRefine/issues/2910))
 * Pressing Enter in the dialog to add a column of entity identifiers from reconciled values submits the form ([#3163](https://github.com/OpenRefine/OpenRefine/issues/3163))
+* The GREL `uniques` function now preserves order ([#3235](https://github.com/OpenRefine/OpenRefine/issues/3235))
 
 ## For developers
 
