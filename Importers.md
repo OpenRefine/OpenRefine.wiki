@@ -1,7 +1,8 @@
 *How to import data into OpenRefine to create new projects.*
 
 To use OpenRefine on some data, you must first import it into Refine.
-It's like uploading a data file into, say, Google Spreadsheets, except
+It's like importing a CSV file into LibreOffice Calc to transform it in a "proper" spreadsheet (ODS);
+or like uploading a data file into, say, Google Spreadsheets, except
 that there is no **up** in uploading, because Refine runs on your own
 computer anyway. This importing process creates a new Refine project for
 your data file.
