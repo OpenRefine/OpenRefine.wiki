@@ -1,4 +1,16 @@
-*Useful recipes for achieving certain tasks in OpenRefine*
+- [1\. Numbers](#1--numbers)
+- [2\. STRING MANIPULATION](#2--string-manipulation)
+- [3\. DATES](#3--dates)
+- [4\. JSON](#4--json)
+- [5\. FETCH URLS AND WEB SCRAPING](#5--fetch-urls-and-web-scraping)
+- [6\. DUPLICATE PATTERNS](#6--duplicate-patterns)
+- [7\. Columns](#7--columns)
+- [8\. Error Handling](#8--error-handling)
+- [9\. Encoding Issues](#9--encoding-issues)
+- [10\. Records and Rows](#10--records-and-rows)
+- [11\. Clojure](#11--clojure)
+
+<small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
 This page collects OpenRefine recipes, small workflows and code
 fragments that show you how to achieve specific things with OpenRefine.
