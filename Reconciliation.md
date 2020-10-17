@@ -256,9 +256,11 @@ to pull data from the database into OpenRefine. There are essentially
 two ways to do this.
 
   - If the reconciliation service supports the [Data Extension
-    API](Data%20Extension%20API), then you can use the "Add columns from
+    API](Data%20Extension%20API), then you can use the "Edit column" -> "Add columns from
     reconciled values" action to augment your OpenRefine project with
-    new columns: ![Screencast of the data extension
+    new columns:
+
+ ![Screencast of the data extension
     workflow](https://camo.githubusercontent.com/50b7b519f055af6a8d81951f7a7f652c49e704e6/687474703a2f2f70696e746f63682e756c6d696e666f2e66722f393264636464323066332f7265636f726465642e676966)
   - If the reconciliation service does not support this feature, look
     out for a generic web API for that data source. You can use the "Add
