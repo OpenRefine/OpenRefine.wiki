@@ -368,7 +368,7 @@ strings are empty).
 
 More info on [[Regex|Understanding-Regular-Expressions]]
 
-# Encoding and Hashing
+# Encoding/Decoding and Hashing
 
 ### diff(o1, o2, optional string timeUnit)
 
