@@ -1,5 +1,5 @@
 - [1\. Numbers](#1--numbers)
-- [2\. STRING MANIPULATION](#2--string-manipulation)
+- [2\. STRING MANIPULATION](#2-string-manipulation)
 - [3\. DATES](#3--dates)
 - [4\. JSON](#4--json)
 - [5\. FETCH URLS AND WEB SCRAPING](#5--fetch-urls-and-web-scraping)
