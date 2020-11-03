@@ -238,8 +238,9 @@ Some examples of reconciliation services which have made code available include:
 * https://github.com/dergachev/redmine-reconcile - Python & Flask implementation that just returns the given name/number with a base url prepended
 * https://github.com/okfn/helmut - A generic Refine reconciliation API implementation using Python & Flask
 * https://github.com/mblwhoi/reconciliation_service_skeleton - Skeleton for Standalone Python & Flask Reconciliation Service for Refine
-* https://github.com/mikejs/reconcile-demo
+* https://github.com/mikejs/reconcile-demo - Python & Flask implementation 
 * https://github.com/rdmpage/phyloinformatics/tree/master/services - PHP examples [reconciliation\_\*.php](https://github.com/rdmpage/phyloinformatics/tree/master/services)
+* https://github.com/cennoxx/imdb-reconciliation-service - C# implementation that reconciles IMDb IDs to their entry
 * [http://lucene.apache.org/solr/ and Python Django](https://github.com/opensemanticsearch/open-semantic-entity-search-api) - Open Source REST-API for Named Entity Extraction, Normalization, Reconciliation, Recommendation, Named Entity Disambiguation and Named Entity Linking of named entities in full-text documents by SKOS thesaurus, RDF ontologies, SQL databases and lists of names (powered by Apache Solr)
 * https://github.com/granoproject/grano-reconcile - python example
 * https://github.com/codeforkjeff/conciliator - a Java framework for creating reconciliation services over the top of existing data sources. The code includes reconciliation services layered over [the Virtual International Authority File (VIAF)](http://viaf.org), [ORCID](http://orcid.org), [the Open Library](http://openlibrary.org) and [Apache Solr](http://lucene.apache.org/solr/).
