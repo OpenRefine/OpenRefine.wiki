@@ -39,7 +39,9 @@ Macros-Regex Support](Regex%20support).
 
 To get n-th element of returned sequence, you can use `nth` function.
 
-\`\`\`clojure (nth (re-find \#"\\u2014 (.\*),\\s\*BWV" value) 1) \`\`\`
+```clojure
+(nth (re-find \#"\\u2014 (.\*),\\s\*BWV" value) 1)
+```
 
 #### GREL supported Regex
 
