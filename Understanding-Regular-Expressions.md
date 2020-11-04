@@ -18,12 +18,12 @@ spaces (no matter how many)".
 
 OpenRefine and OpenRefine Expression Language (GREL) support regular
 expressions in the syntax of Java regular expressions:
-[see%20Java%20Regex%20Tutorial](http://docs.oracle.com/javase/tutorial/essential/regex/).
+[see Java Regex Tutorial](http://docs.oracle.com/javase/tutorial/essential/regex/).
 
 #### Jython supported Regex
 
 You can also use
-[Jython%20Regex](http://www.jython.org/docs/library/re.html) instead of
+[Jython Regex](http://www.jython.org/docs/library/re.html) instead of
 GREL functions and use a Custom Text Facet, etc with something like this
 for example: \`\`\`python import re g = re.search(ur"\\u2014
 (.\*),\\s\*BWV", value) return g.group(1) \`\`\`
