@@ -39,6 +39,7 @@
 * Pressing Enter in the dialog to add a column of entity identifiers from reconciled values submits the form ([#3163](https://github.com/OpenRefine/OpenRefine/issues/3163))
 * The GREL `uniques` function now preserves order ([#3235](https://github.com/OpenRefine/OpenRefine/issues/3235))
 * The fingerprint clusterer treats Unicode whitespace as blanks ([#3282](https://github.com/OpenRefine/OpenRefine/issues/3282))
+* Error reporting when reconciliation services fail to provide type guesses has been improved ([#3173](https://github.com/OpenRefine/OpenRefine/issues/3173))
 
 ## For developers
 
