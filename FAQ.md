@@ -153,3 +153,13 @@ Because of this, we did not invest in meeting any Accessibility guidelines unfor
 That is not to say that we won't stop anyone from coming in and helping us with any Accessibility efforts, but because of the way OpenRefine was designed, many of its features are very brittle to becoming more accessible for those with visual impairments certainly, since a multitude of OpenRefine's features were initially designed for visual acuity and accuracy to make human judgements.
 
 But again, nothing is impossible with enough time and focus from others willing to volunteer and code to make more of OpenRefine's features more accessible for all.
+
+### Open Project doesn't work or shows mixed up HTML content in my browser
+This is likely due to an OpenRefine extension that you have installed in the AppData folder for OpenRefine, which is also where the workspace is defaulted under and holds your projects folders and files.
+So... we don't want to risk losing your projects when deleting the OpenRefine extension to fix things...so let's do these steps in order:
+
+1. Backup the OpenRefine folder under your AppData folder.  (use Zip or whatever archive tool like 7z that you have on Windows and then move this .zip file to a safe location or additionally uploaded to the cloud somewhere)
+2. Delete the OpenRefine folder under your AppData folder.
+3. Start OpenRefine, which will recreate the folder and workspace folder within it.
+4. Optional next steps would be to selectively move your `workspace.json` file and project folders back into place from your previously saved .zip backup file
+
