@@ -1049,3 +1049,4 @@ for other methods besides just the .getHost() method.
 * [Exporting MARC](http://www.meanboyfriend.com/overdue_ideas/2015/07/worked-example-fixing-marc-data-5/)
 * [Exporting MODSXML](https://digitalscholarship.utsc.utoronto.ca/content/blogs/converting-spreadsheets-modsxml-using-open-refine)
 * [Exporting plain text](https://blog.ouseful.info/2015/09/04/converting-spreadsheet-rows-to-text-based-summary-reports-using-openrefine/)
+* [Exporting geojson](https://schoolofdata.org/2014/05/19/putting-points-on-maps-using-geojson-created-by-open-refine/)
