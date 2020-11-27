@@ -9,6 +9,7 @@
 - [9\. Encoding Issues](#9-encoding-issues)
 - [10\. Records and Rows](#10-records-and-rows)
 - [11\. Clojure](#11-clojure)
+- [12\. Templating exporter](#12-templating-exporter)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -1037,3 +1038,14 @@ for other methods besides just the .getHost() method.
     (.getQuery (java.net.URI. value))
 
     (.toURI (java.net.URL. value))
+
+# 12\. Templating exporter
+
+### Use the templating exporter to produce YAML
+[Exporting YAML](https://github.com/OpenRefine/OpenRefine/wiki/Export-As-YAML)
+
+### Use the templating exporter to produce other formats
+
+* [Exporting MARC](http://www.meanboyfriend.com/overdue_ideas/2015/07/worked-example-fixing-marc-data-5/)
+* [Exporting MODSXML](https://digitalscholarship.utsc.utoronto.ca/content/blogs/converting-spreadsheets-modsxml-using-open-refine)
+* [Exporting plain text](https://blog.ouseful.info/2015/09/04/converting-spreadsheet-rows-to-text-based-summary-reports-using-openrefine/)
