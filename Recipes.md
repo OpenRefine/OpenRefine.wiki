@@ -513,6 +513,18 @@ httplib.HTTPConnection(\"dx.doi.org\")\ndoi =
 \"/\"+value\nconn.request(\"HEAD\", doi)\nres =
 conn.getresponse()\nreturn res.getheader('location')"`
 
+### Get HTTP Status code (e.g. link checker)
+
+```python
+import httplib
+import urlparse
+url = urlparse.urlparse(value)
+conn = httplib.HTTPConnection(url[1])
+conn.request("HEAD", url[2])
+res = conn.getresponse()
+return res.status
+```
+
 ### XML parsing & stripping
 
 Suppose you have XML or ATOM feed data in your cells that you may have
