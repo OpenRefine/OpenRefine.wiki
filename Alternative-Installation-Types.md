@@ -76,18 +76,9 @@ http://blog.ouseful.info/2015/01/14/using-docker-to-build-course-vms/
 
 ### Docker files maintained by @thadguidry
 
-This could be the basis for some active development usage if desired:
-```dockerfile
-FROM maven:3.6.0-jdk-8-alpine
-MAINTAINER thadguidry@gmail.com
-RUN apk add --no-cache git
-RUN git clone https://github.com/OpenRefine/OpenRefine.git 
-RUN OpenRefine/refine build
-RUN mkdir /mnt/refine
-VOLUME /mnt/refine
-EXPOSE 3333
-CMD ["OpenRefine/refine", "-i", "0.0.0.0", "-d", "/mnt/refine"]
-```
+* [Dockerfile for OpenRefine Development purposes](https://gist.github.com/thadguidry/1a24d4eeadc0677a58de20695b6c8961)
+
+* [Dockerfile for OpenRefine with RDF Extension installed](https://gist.github.com/thadguidry/149790397ee88f08a8fcfc162b362817)
 
 ***
 
