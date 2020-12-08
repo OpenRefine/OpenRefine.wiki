@@ -19,8 +19,9 @@
 ### Get started
 
 * [Contributing](https://github.com/OpenRefine/OpenRefine/blob/master/CONTRIBUTING.md)
-    * [Development Roadmap](Roadmap)
     * [How to build, test and run OpenRefine from the source code](Building-OpenRefine-From-Source)
+    * [Making your first pull request](Your-first-pull-request)
+    * [Development Roadmap](Roadmap)
     * [Reporting issues](Issues)
     * [How to do an OpenRefine version release](Releasing-Version)
     * [Maintaining OpenRefine's Homebrew cask](Maintaining-OpenRefine's-Homebrew-Cask)
