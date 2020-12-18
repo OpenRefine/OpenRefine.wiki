@@ -128,6 +128,8 @@ In refine.ini you can add the following:
 
 `JAVA_OPTIONS=-Drefine.headless=true`
 
+You can also select headless mode at runtime using `-x refine.headless=true`. Some additional arguments are listed at https://github.com/OpenRefine/OpenRefine/issues/1677#issuecomment-648335037.
+
 ### cross() function does not work for me
 
 You might be missing a few steps that need to be performed before you can use the `cross()` function
