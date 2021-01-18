@@ -35,7 +35,7 @@ Here is the list of pattern letters:
 | G      | Era designator                                   | Text               | AD                                    |
 | y      | Year                                             | Year               | 1996; 96                              |
 | Y      | Week year                                        | Year               | 2009; 09                              |
-| M      | Month in year                                    | Month              | July; Jul; 07                         |
+| M      | Month in year                                    | Text               | July; Jul; 07                         |
 | w      | Week in year                                     | Number             | 27                                    |
 | W      | Week in month                                    | Number             | 2                                     |
 | D      | Day in year                                      | Number             | 189                                   |
