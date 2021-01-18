@@ -515,6 +515,8 @@ conn.getresponse()\nreturn res.getheader('location')"`
 
 ### Get HTTP Status code (e.g. link checker)
 
+Jython:
+
 ```python
 import httplib
 import urlparse
@@ -523,6 +525,12 @@ conn = httplib.HTTPConnection(url[1])
 conn.request("HEAD", url[2])
 res = conn.getresponse()
 return res.status
+```
+
+Clojure:
+
+```clojure
+(.getResponseCode (.openConnection (java.net.URL. value)))
 ```
 
 ### XML parsing & stripping
