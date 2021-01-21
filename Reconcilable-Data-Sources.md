@@ -88,7 +88,7 @@ journalistic interest. The service is intended as a first-level "check
 for interesting entries" for government or private data.
 
   - [Official Website](https://data.occrp.org)
-  - [Documentation](https://data.occrp.org/help/reconcile)
+  - [Documentation](https://redocly.github.io/redoc/?url=https://aleph.occrp.org/api/openapi.json#tag/Collection/paths/~1api~12~1collections~1{collection_id}~1reconcile/post)
   - [Endpoint](https://data.occrp.org/api/freebase/reconcile)
 
 ### Nomisma
