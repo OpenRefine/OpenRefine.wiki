@@ -39,7 +39,7 @@ We are aware of some minor rendering and performance issues on other browsers su
 
 ## Release Version
 
-* OpenRefine requires you to have a working Java JRE, otherwise you will not be able to start OpenRefine. (the commmand window will just open and close quickly after you double click on OpenRefine.exe)
+* OpenRefine (our Windows kit without the embedded Java) requires you to have a working Java JRE, otherwise you will not be able to start OpenRefine. (the commmand window will just open and close quickly after you double click on OpenRefine.exe)
 * [Download OpenRefine here](https://github.com/OpenRefine/OpenRefine/releases).
 * Install it as detailed below for your operating system
   * [Windows](Installation-Instructions#windows)
