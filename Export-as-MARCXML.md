@@ -120,7 +120,7 @@ OpenRefine provides a handy `row.record.cells[columnName].value` to access all v
 | 3.   | Naveed Aslam    | [ "Naveed Aslam", "Peter C. Wynn" ]     |
 | 4.   | Peter C. Wynn   | [ "Naveed Aslam", "Peter C. Wynn" ]     |
 
-Note that **blank or null values will be skipped silently**. If there are dependencies between columns (e.g. name in column A and identifier for that name in column B) then you need a different approach (see [Option 3: Advanced records mode using cross](#option-3--advanced records mode using cross) below).
+Note that **blank or null values will be skipped silently**. If there are dependencies between columns (e.g. name in column A and identifier for that name in column B) then you need a different approach (see [Option 3: Advanced records mode using cross](#option-3-advanced-records-mode-using-cross) below).
 
 To process the resulting array, we can use a `forEach` function. And to process each record only once, we can use an if function to check if it is the first line of a record and otherwise output nothing. Example:
 
