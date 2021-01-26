@@ -48,8 +48,7 @@ MARCXML technically [requires](https://www.loc.gov/marc/faq.html#requirements) a
 forEach(cells['Authors'].value.split('|').slice(1), v ,'
 <datafield tag="700" ind1="0" ind2=" ">
 	<subfield code="a">' + v.escape('xml') + '</subfield>
-</datafield>')
-}}
+</datafield>')}}
 </record>
 ```
 
@@ -66,13 +65,13 @@ If columns contain empty cells, then we must use `forNonBlank()`, otherwise we w
 ```xml
 {{
 forNonBlank(
-    cells['DOI'].value,
-    v,
-    '<datafield tag="024" ind1="7" ind2=" ">
-        <subfield code="a">' + v.escape('xml') + '</subfield>
-        <subfield code="2">doi</subfield>
-    </datafield>',
-    ''
+	cells['DOI'].value,
+	v,
+	'<datafield tag="024" ind1="7" ind2=" ">
+		<subfield code="a">' + v.escape('xml') + '</subfield>
+		<subfield code="2">doi</subfield>
+	</datafield>',
+	''
 )
 }}
 ```
@@ -125,9 +124,11 @@ Note that **blank or null values will be skipped silently**. If there are depend
 To process the resulting array, we can use a `forEach` function. And to process each record only once, we can use an if function to check if it is the first line of a record and otherwise output nothing. Example:
 
 ```javascript
-if(row.index - row.record.fromRowIndex == 0,
+if(
+   row.index - row.record.fromRowIndex == 0,
    forEach(row.record.cells[columnName].value, v, v).join('\n'),
-   '')
+   ''
+)
 ```
 
 | row  | value           | if(row.index - row.record.from ...  |
@@ -151,17 +152,28 @@ So that we can use these functions when templating, we put the entire template i
 ```xml
 {{
 if(row.index - row.record.fromRowIndex == 0,
-'<record>
-<leader>     nab a22     uu 4500</leader>' + '\n' + forNonBlank(cells['URL'].value, v, '<controlfield tag="001">' + v.replace('https://doaj.org/article/','').escape('xml') + '</controlfield>' + '\n', '') + forNonBlank(row.record.cells['Authors'].value[0], v, '<datafield tag="100" ind1="0" ind2=" ">
+'<record>' + '\n' +
+'<leader>     nab a22     uu 4500</leader>' + '\n' +
+forNonBlank(cells['URL'].value, v,
+'<controlfield tag="001">' + v.replace('https://doaj.org/article/','').escape('xml') + '</controlfield>' + '\n', ''
+) +
+forNonBlank(row.record.cells['Authors'].value[0], v,
+'<datafield tag="100" ind1="0" ind2=" ">
 	<subfield code="a">' + v.escape('xml') + '</subfield>
-</datafield>' + '\n', '') + forNonBlank(cells['Title'].value, v, '<datafield tag="245" ind1="0" ind2="0">
+</datafield>' + '\n', ''
+) +
+forNonBlank(cells['Title'].value, v,
+'<datafield tag="245" ind1="0" ind2="0">
 	<subfield code="a">' + v.escape('xml') + '</subfield>
-</datafield>' + '\n', '') + forNonBlank(forEach(row.record.cells['Authors'].value.slice(1), v,
+</datafield>' + '\n', ''
+) +
+forNonBlank(forEach(row.record.cells['Authors'].value.slice(1), v,
 '<datafield tag="700" ind1="0" ind2=" ">
 	<subfield code="a">' + v.escape('xml') + '</subfield>
-</datafield>').join('\n'), v, v + '\n', '') +
+</datafield>').join('\n'), v, v + '\n', ''
+) +
 '</record>'
-,'')
+, '')
 }}
 ```
 
@@ -236,9 +248,9 @@ We will use the function `cross` to get an array of rows to iterate over. This w
 
 ```javascript
 with(
-    cross(cells['index'].value, 'doaj article sample csv' , 'index'),
-    rows,
-    rows
+	cross(cells['index'].value, 'doaj article sample csv' , 'index'),
+	rows,
+	rows
 )
 ```
 
@@ -258,14 +270,13 @@ We can then address values of columns in specific rows by iterating over the row
 
 ```javascript
 with(
-    cross(cells['index'].value, 'doaj article sample csv' , 'index'),
-    rows,
-    forEach(
-        rows,
-        r,
-        r.cells['Authors'].value
-        	+ forNonBlank(r.cells['Identifier'].value, v, ' | ' + v, '')
-    )
+	cross(cells['index'].value, 'doaj article sample csv' , 'index'),
+	rows,
+	forEach(
+		rows,
+		r,
+		r.cells['Authors'].value + forNonBlank(r.cells['Identifier'].value, v, ' | ' + v, '')
+		)
 )
 ```
 
@@ -296,23 +307,34 @@ Names and Identifiers seems to match now. We will now use this technique to gene
 {{
 if(row.index - row.record.fromRowIndex == 0,
 with(cross(cells['index'].value, 'doaj article sample csv' , 'index'), rows,
-'<record>
-<leader>     nab a22     uu 4500</leader>' + '\n' + forNonBlank(cells['URL'].value, url,
-'<controlfield tag="001">' + url.replace('https://doaj.org/article/','').escape('xml') + '</controlfield>' + '\n', '') + forNonBlank(row.record.cells['Authors'].value[0], author,
+'<record>' + '\n' +
+'<leader>     nab a22     uu 4500</leader>' + '\n' +
+forNonBlank(cells['URL'].value, url,
+'<controlfield tag="001">' + url.replace('https://doaj.org/article/','').escape('xml') + '</controlfield>' + '\n', ''
+) +
+forNonBlank(row.record.cells['Authors'].value[0], author,
 '<datafield tag="100" ind1="0" ind2=" ">' + '\n' +
-'	<subfield code="a">' + author.escape('xml') + '</subfield>' + '\n' + forNonBlank(row.record.cells['Identifier'].value[0], identifier,
-'	<subfield code="0">' + identifier.escape('xml') + '</subfield>' + '\n', '') +
-'</datafield>' + '\n', '') + forNonBlank(cells['Title'].value, title,
+'	<subfield code="a">' + author.escape('xml') + '</subfield>' + '\n' +
+	forNonBlank(row.record.cells['Identifier'].value[0], identifier,
+'	<subfield code="0">' + identifier.escape('xml') + '</subfield>' + '\n', ''
+	) +
+'</datafield>' + '\n', ''
+) +
+forNonBlank(cells['Title'].value, title,
 '<datafield tag="245" ind1="0" ind2="0">' + '\n' +
 '	<subfield code="a">' + title.escape('xml') + '</subfield>' + '\n' +
-'</datafield>' + '\n', '') + forEach(rows.slice(1), r, forNonBlank(r.cells['Authors'].value, author,
+'</datafield>' + '\n', ''
+) +
+forEach(rows.slice(1), r, forNonBlank(r.cells['Authors'].value, author,
 '<datafield tag="700" ind1="0" ind2=" ">' + '\n' + 
-'	<subfield code="a">' + author.escape('xml') + '</subfield>' + '\n' + forNonBlank(r.cells['Identifier'].value, identifier,
-'	<subfield code="0">' + identifier.escape('xml') + '</subfield>' + '\n', '') +
-'</datafield>' + '\n', '')).join('') +
+'	<subfield code="a">' + author.escape('xml') + '</subfield>' + '\n' +
+	forNonBlank(r.cells['Identifier'].value, identifier,
+'	<subfield code="0">' + identifier.escape('xml') + '</subfield>' + '\n', ''
+	) +
+'</datafield>' + '\n', ''
+)).join('') +
 '</record>'
-)
-,'')
+), '')
 }}
 ```
 
