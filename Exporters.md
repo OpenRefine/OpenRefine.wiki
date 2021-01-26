@@ -31,8 +31,7 @@ data in different formats. You should look through the exporting to YAML
 | Format               | Prefix | Row Template           | Row Separator | Suffix |
 | -------------------- | ------ | ---------------------- | ------------- | ------ |
 | **MediaWiki tables** | `{\|`  | `\| {{cells["col1"]}}` | `\|-`         | `\|}`  |
-
-|**YAML**|`----`|`- {{cells["col1"]}}`||`...`|
+| **YAML**             | `---`  | `- {{cells["col1"]}}`  |               | `...`  |
 
 ## Exporting Projects
 
