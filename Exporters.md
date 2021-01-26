@@ -20,8 +20,8 @@ and filters' constraints will be exported.
 If you pick `Templating...` from the Export menu, you can "roll your
 own" exporter. This is useful for formats that we don't support natively
 yet, or won't support. For example, right now, you can use the
-Templating exporter to generate JSON by default. We have a tutorial on
-using this approach [[export your data as YAML|Export As YAML]].
+Templating exporter to generate JSON by default. We have tutorials on
+using this approach for exporting as [[YAML|Export As YAML]] and [[MARCXML|Export As MARCXML]].
 
 ### Guides
 
