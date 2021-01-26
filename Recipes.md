@@ -1061,8 +1061,10 @@ for other methods besides just the .getHost() method.
 
 # 12\. Templating exporter
 
-### Use the templating exporter to produce YAML
-[Exporting YAML](https://github.com/OpenRefine/OpenRefine/wiki/Export-As-YAML)
+### Use the templating exporter to produce YAML or MARCXML
+
+* [Exporting YAML](https://github.com/OpenRefine/OpenRefine/wiki/Export-As-YAML)
+* [Exporting MARCXML](https://github.com/OpenRefine/OpenRefine/wiki/Export-As-MARCXML)
 
 ### Use the templating exporter to produce other formats
 
