@@ -48,7 +48,7 @@ MARCXML technically [requires](https://www.loc.gov/marc/faq.html#requirements) a
 forEach(cells['Authors'].value.split('|').slice(1), v ,'
 <datafield tag="700" ind1="0" ind2=" ">
 	<subfield code="a">' + v.escape('xml') + '</subfield>
-</datafield>')}}
+</datafield>').join('')}}
 </record>
 ```
 
