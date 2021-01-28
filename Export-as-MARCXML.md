@@ -170,7 +170,8 @@ forNonBlank(cells['Title'].value, v,
 forEach(row.record.cells['Authors'].value.slice(1), v,
 '<datafield tag="700" ind1="0" ind2=" ">
 	<subfield code="a">' + v.escape('xml') + '</subfield>
-</datafield>').join('\n') +
+</datafield>'
+).join('\n') +
 '</record>'
 , '')
 }}
