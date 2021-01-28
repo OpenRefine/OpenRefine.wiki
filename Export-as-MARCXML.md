@@ -167,11 +167,10 @@ forNonBlank(cells['Title'].value, v,
 	<subfield code="a">' + v.escape('xml') + '</subfield>
 </datafield>' + '\n', ''
 ) +
-forNonBlank(forEach(row.record.cells['Authors'].value.slice(1), v,
+forEach(row.record.cells['Authors'].value.slice(1), v,
 '<datafield tag="700" ind1="0" ind2=" ">
 	<subfield code="a">' + v.escape('xml') + '</subfield>
-</datafield>').join('\n'), v, v + '\n', ''
-) +
+</datafield>').join('\n') +
 '</record>'
 , '')
 }}
@@ -180,7 +179,7 @@ forNonBlank(forEach(row.record.cells['Authors'].value.slice(1), v,
 Some points here:
 
 - If a column contains a value only in the first row of a record, then `cells[columnName].value` or `row.record.cells[columnName].value[0]` can be used equally.
-- To prevent errors caused by empty cells, the function `forNonBlank` is always used here as a precaution.
+- To prevent errors caused by empty cells, the function `forNonBlank` is always used here as a precaution for string values. This is not needed for the function `forEach`, because an empty array will not lead to an error.
 - Be careful when concatenating many strings and functions. The templating dialog currently ([feature request](https://github.com/OpenRefine/OpenRefine/issues/3382)) has no syntax checking (in case of error it shows `Updating...` endlessly), so it is easier to compose the expression in the `Edit cells` > `Transform...` dialog (without curly brackets).
 - Line breaks can be generated either with multi-line strings or explicitly with `'\n'`.
 
