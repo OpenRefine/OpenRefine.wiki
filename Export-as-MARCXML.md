@@ -31,8 +31,8 @@ MARCXML technically [requires](https://www.loc.gov/marc/faq.html#requirements) a
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <collection xmlns="http://www.loc.gov/MARC21/slim">
-
 ```
+plus a blank line at the end
 
 ### Row Template Field
 
@@ -86,6 +86,8 @@ Change the row separator from the default (comma (,) and line break) to just a l
 ```xml
 </collection>
 ```
+
+plus a blank line at the beginning and at the end
 
 # Option 2: Records mode
 
@@ -196,6 +198,8 @@ Delete the default (comma (,) and line break) so that the field is empty.
 </collection>
 ```
 
+plus a blank line at the end
+
 # Option 3: Advanced records mode using cross
 
 After importing hierarchically structured data or after reconciliation there are often dependencies between columns (e.g. name in column A and identifier in column B). Function `row.record.cells[columnName].value` does not help us here if a column contains any empty cells.
@@ -299,8 +303,9 @@ Names and Identifiers seems to match now. We will now use this technique to gene
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <collection xmlns="http://www.loc.gov/MARC21/slim">
-
 ```
+
+plus a blank line at the end
 
 ### Row Template Field
 
@@ -354,3 +359,5 @@ Delete the default (comma (,) and line break) so that the field is empty.
 ```xml
 </collection>
 ```
+
+plus a blank line at the end
