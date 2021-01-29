@@ -79,7 +79,7 @@ forNonBlank(
 
 ### Row Separator Field
 
-Change the row separator from the default comma (,) to a line break. Confirm that there's a blank line between each record in the preview window.
+Change the row separator from the default (comma (,) and line break) to just a line break. Confirm that there's a line break between `</record>` and `<record>` elements in the preview window.
 
 ### Suffix Field
 
@@ -188,7 +188,7 @@ Some points here:
 
 ### Row Separator Field
 
-Delete the default comma (,) so that the field is empty.
+Delete the default (comma (,) and line break) so that the field is empty.
 
 ### Suffix Field
 
@@ -347,7 +347,7 @@ Some points here:
 
 ### Row Separator Field
 
-Delete the default comma (,) so that the field is empty.
+Delete the default (comma (,) and line break) so that the field is empty.
 
 ### Suffix Field
 
