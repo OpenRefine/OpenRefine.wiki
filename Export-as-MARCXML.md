@@ -31,6 +31,7 @@ MARCXML technically [requires](https://www.loc.gov/marc/faq.html#requirements) a
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <collection xmlns="http://www.loc.gov/MARC21/slim">
+
 ```
 
 ### Row Template Field
@@ -145,6 +146,7 @@ So that we can use these functions when templating, we put the entire template i
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <collection xmlns="http://www.loc.gov/MARC21/slim">
+
 ```
 
 ### Row Template Field
@@ -171,7 +173,7 @@ forEach(row.record.cells['Authors'].value.slice(1), v,
 '<datafield tag="700" ind1="0" ind2=" ">
 	<subfield code="a">' + v.escape('xml') + '</subfield>
 </datafield>'
-).join('\n') +
+).join('') + '\n'
 '</record>' + '\n'
 , '')
 }}
@@ -297,6 +299,7 @@ Names and Identifiers seems to match now. We will now use this technique to gene
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <collection xmlns="http://www.loc.gov/MARC21/slim">
+
 ```
 
 ### Row Template Field
