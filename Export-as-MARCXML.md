@@ -32,7 +32,8 @@ MARCXML technically [requires](https://www.loc.gov/marc/faq.html#requirements) a
 <?xml version="1.0" encoding="utf-8"?>
 <collection xmlns="http://www.loc.gov/MARC21/slim">
 ```
-plus a blank line at the end
+
+Optionally followed by a blank line to get cleanly formatted xml.
 
 ### Row Template Field
 
@@ -87,7 +88,7 @@ Change the row separator from the default (comma (,) and line break) to just a l
 </collection>
 ```
 
-plus a blank line at the beginning and at the end
+Optionally with preceding blank line to get cleanly formatted xml.
 
 # Option 2: Records mode
 
@@ -148,8 +149,9 @@ So that we can use these functions when templating, we put the entire template i
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <collection xmlns="http://www.loc.gov/MARC21/slim">
-
 ```
+
+Optionally followed by a blank line to get cleanly formatted xml.
 
 ### Row Template Field
 
@@ -197,8 +199,6 @@ Delete the default (comma (,) and line break) so that the field is empty.
 ```xml
 </collection>
 ```
-
-plus a blank line at the end
 
 # Option 3: Advanced records mode using cross
 
@@ -305,7 +305,7 @@ Names and Identifiers seems to match now. We will now use this technique to gene
 <collection xmlns="http://www.loc.gov/MARC21/slim">
 ```
 
-plus a blank line at the end
+Optionally followed by a blank line to get cleanly formatted xml.
 
 ### Row Template Field
 
@@ -359,5 +359,3 @@ Delete the default (comma (,) and line break) so that the field is empty.
 ```xml
 </collection>
 ```
-
-plus a blank line at the end
