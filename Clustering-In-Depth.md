@@ -2,47 +2,36 @@
 
 # Introduction
 
-In OpenRefine, clustering refers to the operation of "finding groups of
+In OpenRefine, [clustering](https://docs.openrefine.org/manual/cellediting#cluster-and-edit) refers to the operation of "finding groups of
 different values that might be alternative representations of the same
-thing". For example, the two strings "New York" and "new york" are very
-likely to refer to the same concept and just have capitalization
-differences. Likewise, "Gödel" and "Godel" probably refer to the same
-person.
+thing." 
 
 It is worth noting that clustering in OpenRefine works only at the
-syntactic level (the character composition of the cell value) and while
-very useful to spot errors, typos, and inconsistencies it's by no means
+syntactic level (the character composition of the cell value) and, while
+very useful to spot errors, typos, and inconsistencies, it's by no means
 enough to perform effective semantically-aware reconciliation. This is
-why OpenRefine uses external semantically-aware reconciliation services
-(such as Wikidata's) to compensate for the deficiencies of syntax-level
-clustering alone. See the
-[[documentation on Reconciliation|Reconciliation]] for more
-information on this approach.
+why OpenRefine uses [external semantically-aware reconciliation services](https://docs.openrefine.org/manual/reconciling)
+(such as Wikidata) to compensate for the deficiencies of syntax-level
+clustering alone. 
 
 # Methodologies
 
 In order to strike a balance between general applicability and
 usefulness, OpenRefine ships with a selected number of clustering
 methods and algorithms that have proven effective and fast enough to use
-in a wide variety of situations and are ordered from strict to lax and
-should be used in this order.
+in a wide variety of situations.
 
 ## Key Collision Methods
 
 "Key Collision" methods are based on the idea of creating an alternative
 representation of a value (a "key") that contains only the most valuable
-or meaningful part of the string and 'bucket's (or 'bin' as it's
+or meaningful part of the string and "buckets" (or "bin" as it's
 described inside OpenRefine's code) together different strings based on
 the fact that their key is the same (hence the name "key collision").
 
-This class of methods is the fastest in OpenRefine because its
-computational complexity is linear in the number of values processed and
-can produce results in seconds even with millions of values to cluster.
-
 ### Fingerprint
 
-The fingerprinting method is fast and simple yet works relatively well
-in a variety of contexts and it's the least likely to produce false
+The fingerprinting method is the least likely to produce false
 positives, which is why it is the default method.
 
 The process that generates the key from a string value is the following
@@ -66,7 +55,7 @@ There are several factors that play a role in this fingerprint:
     punctuation is removed, those parts don't play a differentiation
     role in the fingerprint. Because these attributes of the string are
     the least significant in terms of meaning differentiation, these
-    turn out to be the most varying parts of the strings and removing
+    turn out to be the most varying parts of the strings, and removing
     them has a substantial benefit in emerging clusters.
   - because the string parts are sorted, the given order of tokens
     doesn't matter (so "Cruise, Tom" and "Tom Cruise" both end up with a
@@ -74,22 +63,14 @@ There are several factors that play a role in this fingerprint:
   - normalizing extended western characters plays the role of
     reproducing data entry mistakes performed when entering extended
     characters with an ASCII-only keyboard. Note that this procedure can
-    also lead to false positives, for example "gödel" and "godél" would
-    both end up with "godel" as their fingerprint but they're likely to
+    also lead to false positives. For example, "gödel" and "godél" would
+    both end up with "godel" as their fingerprint, but they're likely to
     be different names, so this might work less effectively for datasets
     where extended characters play substantial differentiation role.
 
 ### N-Gram Fingerprint
 
-The [n-gram](http://en.wikipedia.org/wiki/N-gram) fingerprint method is
-similar to the fingerprint method described above but instead of using
-whitespace separated tokens, it uses n-grams, where the `n` (or the size
-in chars of the token) can be specified by the user.
-
-Here is what it does (or
-[check the code](http://github.com/OpenRefine/OpenRefine/blob/master/main/src/com/google/refine/clustering/binning/NGramFingerprintKeyer.java)
-if you're curious about the details, again the order is significant):
-
+The [n-gram](http://en.wikipedia.org/wiki/N-gram) fingerprint method does the following:
   - change all characters to their lowercase representation
   - remove all punctuation, whitespace, and control characters
   - obtain all the string n-grams
@@ -100,26 +81,25 @@ if you're curious about the details, again the order is significant):
 So, for example, the 2-gram fingerprint of "Paris" is "arispari" and the
 1-gram fingerprint is "aiprs".
 
+[Check the code](http://github.com/OpenRefine/OpenRefine/blob/master/main/src/com/google/refine/clustering/binning/NGramFingerprintKeyer.java)
+if you're curious about the details.
+
 Why is this useful? In practice, using big values for n-grams doesn't
 yield any advantage over the previous fingerprint method, but using
 2-grams and 1-grams, while yielding many false positives, can find
 clusters that the previous method didn't find even with strings that
 have small differences, with a very small performance price.
 
-For example "Krzysztof", "Kryzysztof" and "Krzystof" have different
+For example "Krzysztof", "Kryzysztof", and "Krzystof" have different
 lengths and different regular fingerprints, but share the same 1-gram
 fingerprint because they use the same letters.
 
 ### Phonetic Fingerprint
 
-A third keying method uses a phonetic fingerprinting (specifically,
-[Metaphone3](http://en.wikipedia.org/wiki/Double\_Metaphone\#Metaphone\_3)
-method for English and the
-[Cologne Phonetic keyer](http://commons.apache.org/codec/apidocs/org/apache/commons/codec/language/ColognePhonetic.html)
-for German), which is a way to transform tokens into the way they are
+Phonetic fingerprinting is a way to transform tokens into the way they are
 pronounced. This is useful to spot errors that are due to people
 misunderstanding or not knowing the spelling of a word after only
-hearing it. The idea being that similar sounding words will end up
+hearing it. The idea is that similar-sounding words will end up
 sharing the same key and thus being binned in the same cluster.
 
 For example, "Reuben Gevorkiantz" and "Ruben Gevorkyants" share the same
@@ -142,7 +122,7 @@ strings that is closer than a certain value will be binned together.
 Unfortunately, given n strings, there are `n(n-1)/2` pairs of strings
 (and relative distances) that need to be compared and this turns out to
 be too slow even for small datasets (a dataset with 3000 rows require
-4.5 million distance calculations\!)
+4.5 million distance calculations\!).
 
 We have tried various methods to speed up this process but the one that
 works the best is called 'blocking' and is, in fact, a hybrid between
@@ -172,25 +152,15 @@ All the above is shared between all the kNN methods, the difference of
 operation lies in the method used to evaluate the distance between the
 two strings.
 
+For kNN distances, we found that blocking with less than 3 or 4 chars explodes the amount of time clustering takes and yields very few new valuable results, but your mileage may vary.
+
 ### Levenshtein Distance
 
 The [Levenshtein](http://en.wikipedia.org/wiki/Levenshtein\_distance)
 distance (also known as "edit distance") is probably the simplest and
 most intuitive distance function between strings and is often still very
-effective due to its general applicability.
-
-It measures the minimal number of 'edit operations' that are required to
+effective due to its general applicability. It measures the minimal number of 'edit operations' that are required to
 change one string into the other.
-
-For example, "Paris" and "paris" have an edit distance of 1 as changing
-P into p is the only operation required. "New York" and "newyork" has
-edit distance 3: 2 substitutions and 1 removal. "Al Pacino" and "Albert
-Pacino" have an edit distance of 4 because it requires 4 insertions.
-
-In practice, this distance is useful to spot typos, spelling mistakes or
-anything that the previous methods didn't catch, although large
-distances yield many false positives (especially for short strings) and
-are not as useful.
 
 It's worth noting that there are many flavors of edit-based distance
 functions (say, the
@@ -253,9 +223,9 @@ gather enough statistics to start performing well.
 
 For each cluster identified, one value is chosen as the initial 'New
 Cell Value' to use as the common value for all values in the cluster.
-The value chosen is the first value in the Cluster (see the
+The value chosen is the first value in the Cluster: see the
 `ClusteringDialog.prototype.\_updateData` function in
-[/main/webapp/modules/core/scripts/dialogs/clustering-dialog.js](https://github.com/OpenRefine/OpenRefine/blob/master/main/webapp/modules/core/scripts/dialogs/clustering-dialog.js))
+[/main/webapp/modules/core/scripts/dialogs/clustering-dialog.js](https://github.com/OpenRefine/OpenRefine/blob/master/main/webapp/modules/core/scripts/dialogs/clustering-dialog.js).
 
 The first value in the Cluster is determined by two steps:
 
@@ -273,22 +243,16 @@ uses a ['lexicographical' order](http://docs.oracle.com/javase/7/docs/api/java/l
 
 If you are using a Nearest Neighbour sort the Cluster is created in a different way which is (as yet) undocumented. Testing indicates that it may be something like reverse natural ordering.
 
-# Final Notes
+# Contribute
 
-  - follow the order of the methods as described in this page (which
-    goes from more strict to more lax), this has proved to be the most
-    effective workflow for us;
-  - we've been focusing mostly on English content or data ported to
-    English, we know some of the methods might be biased towards it but
-    we're willing to eliminate that bias or to introduce more methods
+  - We've been focusing mostly on English content or data ported to
+    English. We know some of the methods might be biased towards it but
+    we're willing to introduce more methods
     once the OpenRefine community gathers more insights into these
     problems;
-  - for kNN distances, we found that blocking with less than 3 or 4
-    chars explodes the amount of time clustering takes and yields very
-    few new valuable results, but your mileage may vary;
   - OpenRefine's internals support a lot more methods but we have turned
     off many of them because they don't seem to have much practical
-    advantage over the ones described here. But if you think that
+    advantage over the ones described here. If you think that
     OpenRefine should use other methods, feel free to suggest them to us
     because we might have overlooked them.
 
