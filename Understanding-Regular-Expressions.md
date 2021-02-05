@@ -1,1 +1,1 @@
-The content previously on this page is now in the official [OpenRefine User manual](https://docs.openrefine.org)
+The content previously on this page is now in the official [OpenRefine User manual](https://docs.openrefine.org). Specifically see [Regular expressions](https://docs.openrefine.org/manual/expressions#regular-expressions).

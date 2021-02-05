@@ -1,1 +1,1 @@
-The content previously on this page is now in the official [OpenRefine User manual](https://docs.openrefine.org)
+The content previously on this page is now in the official [OpenRefine User manual](https://docs.openrefine.org). Specifically see [History undo/redo](https://docs.openrefine.org/manual/running/#history-undoredo).

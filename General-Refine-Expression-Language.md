@@ -1,1 +1,1 @@
-The content previously on this page is now in the official [OpenRefine User manual](https://docs.openrefine.org)
+The content previously on this page is now in the official [OpenRefine User manual](https://docs.openrefine.org). Specifically see [GREL (General Refine Expression Language)](https://docs.openrefine.org/manual/expressions/#grel-general-refine-expression-language).

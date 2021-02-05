@@ -1,1 +1,1 @@
-The content previously on this page is now in the official [OpenRefine User manual](https://docs.openrefine.org)
+The content previously on this page is now in the official [OpenRefine User manual](https://docs.openrefine.org). Specifically see [Cluster and edit](https://docs.openrefine.org/manual/cellediting/#cluster-and-edit).
