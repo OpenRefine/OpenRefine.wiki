@@ -4,7 +4,6 @@ This page list tutorials and resources developed outside the OpenRefine wiki. It
 + [Reconcile Data - Displaying HTML content from URLs within OpenRefine using IFRAMES](http://savetheworldnotyourmoney.blogspot.hk/2015/10/display-html-content-from-url-within.html)
 + [Converting Spreadsheets into MODSXML using Open Refine
 ](https://www.utsc.utoronto.ca/digitalscholarship/content/blogs/converting-spreadsheets-modsxml-using-open-refine)
-+ [import.io + Open Refine + Google Fusion Tables = Magic!](http://blog.import.io/post/importio-open-refine-google-fusion-tables-magic)
 + [Putting Points on Maps Using GeoJSON Created by Open Refine](http://schoolofdata.org/2014/05/19/putting-points-on-maps-using-geojson-created-by-open-refine)
 + [Help me, I’m covered in bees -or- using OpenRefine to clean specimen data](http://practicaldatamanagement.wordpress.com/2014/05/16/help-me-im-covered-in-bees-or-using-openrefine-to-clean-specimen-data/)
 + [How to: combine multiple rows in a dataset where text is split across them (OpenRefine)](http://onlinejournalismblog.com/2014/05/30/how-to-combine-multiple-rows-in-a-dataset-where-text-is-split-across-them-open-refine/)
