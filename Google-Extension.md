@@ -26,6 +26,6 @@ To obtain data from [Google Drive](https://www.google.com/drive/) or [Google She
 **Credentials pane:**
 - Go to the **Credentials pane**.
 - Create new OAuth credentials, adding as allowed origin `http://127.0.0.1:3333`, and as allowed callback URL: `http://127.0.0.1:3333/extension/gdata/authorized`
-- Copy your **client id** and **client secret key**.
+- Copy your **client id**, **client secret key**, and **API key**.
 - Save them in a file outside your git clone of OpenRefine.
-- Add Java property definitions for your client id and secret key by adding `-Dext.gdata.clientid=<yourid>` and `-Dext.gdata.clientsecret=...` to your JVM arguments. This can be done by editing the `refine.ini` file at the root of the code base.
+- Add Java property definitions for your client id and secret key by adding `-Dext.gdata.clientid=<yourid>` `-Dext.gdata.clientsecret=...` `-Dext.gdata.apikey=...` to your JVM arguments. This can be done by editing the `refine.ini` file at the root of the code base.
