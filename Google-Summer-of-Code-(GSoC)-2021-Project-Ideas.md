@@ -1,0 +1,1 @@
+See last year's ideas [here](https://github.com/OpenRefine/OpenRefine/wiki/GSoC-2020%C2%A0Ideas)
