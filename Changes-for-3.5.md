@@ -43,6 +43,7 @@
 * Error reporting when reconciliation services fail to provide type guesses has been improved ([#3173](https://github.com/OpenRefine/OpenRefine/issues/3173))
 * The `phonetic` GREL function reports incompatible arguments better ([#3330](https://github.com/OpenRefine/OpenRefine/issues/3330))
 * Resizing the expression editor now works correctly ([#3565](https://github.com/OpenRefine/OpenRefine/issues/3565))
+* Links in GREL function descriptions are now correctly rendered ([#3579](https://github.com/OpenRefine/OpenRefine/issues/3579))
 
 ## For developers
 
