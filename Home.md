@@ -15,10 +15,10 @@ default "Code").
 
 ### Get started:
 
-  - [[Installation Instructions]]
-  - [[Preferences]]
-  - [[Documentation For Users]]
-  - [[General Refine Expression Language\(GREL\) Reference|Documentation-For-Users\#reference]]
+  - [Installation Instructions](https://docs.openrefine.org/manual/installing)
+  - [Preferences](https://docs.openrefine.org/manual/running#preferences)
+  - [Documentation For Users](https://docs.openrefine.org/)
+  - [General Refine Expression Language\(GREL\) Reference](https://docs.openrefine.org/manual/grelfunctions)
   - [[Common Use Case Examples]]
 
 ### Get help:
