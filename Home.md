@@ -28,11 +28,11 @@ default "Code").
   - [[Recipes]] where folks might have solved a similar problem as yours
   - [Mailing List](https://groups.google.com/group/openrefine/)
   - [Chat on Gitter](https://gitter.im/OpenRefine/OpenRefine)
-  - [[File bugs and feature requests here|issues]]
+  - [File bugs and feature requests here](https://github.com/OpenRefine/OpenRefine/issues)
 
 ### Back for More?
 
-  - [[Cool Extensions|Extensions]] for OpenRefine written by others
+  - [Cool Extensions](https://openrefine.org/download.html) for OpenRefine written by others are listed on our Downloads page
   - [[See what's new lately|Whats New]]
   - [[Related Software|Related Software]] that might fit your use case
     better than OpenRefine.
@@ -46,7 +46,7 @@ default "Code").
 
 ### If You Are a Developer, see
 
-  - [[Documentation For Developers]]
+  - [[Documentation For Developers]] and the [Technical Reference in progress](https://docs.openrefine.org/technical-reference/technical-reference-index) 
   - [Developer MailingList](http://groups.google.com/group/openrefine-dev/)
 
 ### Sponsorship
