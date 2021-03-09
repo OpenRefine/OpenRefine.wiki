@@ -1,9 +1,9 @@
 - [1\. Numbers](#1-numbers)
-- [2\. STRING MANIPULATION](#2-string-manipulation)
-- [3\. DATES](#3-dates)
+- [2\. String Manipulation](#2-string-manipulation)
+- [3\. Dates](#3-dates)
 - [4\. JSON](#4-json)
-- [5\. FETCH URLS AND WEB SCRAPING](#5-fetch-urls-and-web-scraping)
-- [6\. DUPLICATE PATTERNS](#6-duplicate-patterns)
+- [5\. Fetch URLs and Web scraping](#5-fetch-urls-and-web-scraping)
+- [6\. Duplicate patterns](#6-duplicate-patterns)
 - [7\. Columns](#7-columns)
 - [8\. Error Handling](#8-error-handling)
 - [9\. Encoding Issues](#9-encoding-issues)
@@ -61,7 +61,7 @@ Or, do it all in one expression:
 `with('978'+value[0,9],v,v+((10-(sum(forRange(0,12,1,i,toNumber(v[i])*(1+(i%2*2))
 )) %10)) %10).toString()[0] )`
 
-# 2\. STRING MANIPULATION
+# 2\. String manipulation
 
 Here are some examples of possible types of common string manipulation
 operations that you might encounter and how they can be achieved with
@@ -376,7 +376,7 @@ You can do this with this expression:
     cells\['Identifier'\].value + "-Image-" + i + "." +
     split(v,".")\[length(split(v,"."))-1\]), ",")
 
-# 3\. DATES
+# 3\. Dates
 
 GREL has many Date Functions that can work together.
 
@@ -489,7 +489,7 @@ There are many such services such as that one. Then parse the resulting
     value.parseJson().latitude 
     value.parseJson().longitude 
 
-# 5\. FETCH URLS AND WEB SCRAPING
+# 5\. Fetch URLs and Web scraping
 
 ### Get HTTP Response Header field (e.g. redirect location)
 
@@ -580,7 +580,7 @@ array), I want only the string partition between my **id** tags and
      "sn82006825,The San Francisco examiner."]
 ```
 
-# 6\. DUPLICATE PATTERNS
+# 6\. Duplicate Patterns
 
 ### Removing duplicate rows when Exact values are found in a column
 
