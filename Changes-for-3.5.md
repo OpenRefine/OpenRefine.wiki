@@ -46,6 +46,7 @@
 * Links in GREL function descriptions are now correctly rendered ([#3579](https://github.com/OpenRefine/OpenRefine/issues/3579))
 * The positioning of reconciliation previews was fixed ([#3028](https://github.com/OpenRefine/OpenRefine/issues/3028))
 * The fetching of proposed properties in the data extension dialog was fixed for services supporting CORS only ([#3672](https://github.com/OpenRefine/OpenRefine/issues/3672))
+* The facet panel is shown when a new facet is created ([#2891](https://github.com/OpenRefine/OpenRefine/issues/2891))
 
 ## For developers
 
