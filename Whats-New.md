@@ -2,7 +2,7 @@
 
 ## January 2020
 
-  - [OpenRefine%203.3](https://github.com/OpenRefine/OpenRefine/releases/tag/3.3)
+  - [OpenRefine 3.3](https://github.com/OpenRefine/OpenRefine/releases/tag/3.3)
     is released
 
 ## June 2019
