@@ -754,6 +754,38 @@ Result:
 
 _Also note that felixlohmeier has written a nice enhanced cross function that can do a cross with repeating values in the same cell (i.e. comma delimiter list)._ [https://gist.github.com/felixlohmeier/a5a893190e4aa8e26091664908d04e20](https://gist.github.com/felixlohmeier/a5a893190e4aa8e26091664908d04e20)
 
+
+### Finding previous row
+
+Self-crossing can also be useful for finding data in a previous row.
+
+With the same Original table above, you can add a column named `idx` with
+the GREL expression `row.index` and a second named `idx-1` based on this
+with the expression `row.index - 1`, which will produce a table like this:
+
+    A   B          C         idx    idx-1
+    098 11079851   11079851  0      -1
+    110 11089385   25853201  1      0
+    118 11089385   22412115  2      1
+    798 11079851   22412115  3      2
+
+Now you can say subtract the previous row's C column from the current
+row's C column by crossing the `idx-1` row with the `idx` row as
+follows:
+
+    with(cross(cell,"my_project","idx"), prevRow, cells.C.value - prevRow.cells.C.value)
+
+To produce the following:
+
+    A   B          C         idx    idx-1  diff
+    098 11079851   11079851  0      -1     null
+    110 11089385   25853201  1      0      14773350
+    118 11089385   22412115  2      1      -3441086
+    798 11079851   22412115  3      2      0
+
+Note that this uses indices in the full unfaceted project.  So that even if you have
+filtered view, it will find the previous row from the unfaceted project.
+
 ### Merging several columns
 
 You'd need to use the 'cells' variable:
@@ -766,6 +798,7 @@ rows which contain any cell with a `null` value. To fix, create a facet
 of blank cells with "Text Facet" ⇒ "Customized Facets" ⇒ "Facet by
 Blank". Then use "Edit Cells" ⇒ "Transform ..." and enter a string with
 a space: `' '`.
+
 
 ### Merging all or more than two columns in a project
 
