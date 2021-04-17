@@ -1043,6 +1043,22 @@ In expression type:
 
 # 11\. Clojure
 
+### Extract row and cell information
+
+- Getting the value of a cell.  ( Same as simply `value`. )
+
+    `(.-value (.-cell cell))`
+
+- Get a different cell in the row (indexed by number, which is 1 in this case)
+
+    `(.getCellValue (.-row row) 1)`
+
+- Get a different cell in the row by column name
+
+    `(.-value (.-cell (.getField cells "ColumnName" (new java.util.Properties))))`
+
+
+
 ### Parse a URL or URI to extract a Host, Path, Query, or convert to a URI
 
 Use Clojure as your expression language and use one of these expressions
