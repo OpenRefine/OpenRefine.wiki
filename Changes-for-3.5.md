@@ -14,6 +14,7 @@
 * A new GREL function `wholeText` can be used to extract all the text inside an XML element (including in its children) ([#3180](https://github.com/OpenRefine/OpenRefine/issues/3180))
 * A dialog to confirm the removal of starred expressions was added ([#501](https://github.com/OpenRefine/OpenRefine/issues/501))
 * HTTP host validation was added ([#3288](https://github.com/OpenRefine/OpenRefine/issues/3288))
+* The Wikibase extension can now be used to add BCE dates ([#3816](https://github.com/OpenRefine/OpenRefine/issues/3816))
 
 ## Incompatible changes
 
