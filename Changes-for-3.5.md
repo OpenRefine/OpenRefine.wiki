@@ -15,6 +15,7 @@
 * A dialog to confirm the removal of starred expressions was added ([#501](https://github.com/OpenRefine/OpenRefine/issues/501))
 * HTTP host validation was added ([#3288](https://github.com/OpenRefine/OpenRefine/issues/3288))
 * The Wikibase extension can now be used to add BCE dates ([#3816](https://github.com/OpenRefine/OpenRefine/issues/3816))
+* The common cell transforms can be run on a selection of columns easily ([#1843](https://github.com/OpenRefine/OpenRefine/issues/1843))
 
 ## Incompatible changes
 
