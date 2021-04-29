@@ -10,6 +10,7 @@
 - [10\. Records and Rows](#10-records-and-rows)
 - [11\. Clojure](#11-clojure)
 - [12\. Templating exporter](#12-templating-exporter)
+- [13\. Reconciliation](#13-reconciliation)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -786,6 +787,7 @@ To produce the following:
 Note that this uses indices in the full unfaceted project.  So that even if you have
 filtered view, it will find the previous row from the unfaceted project.
 
+
 ### Merging several columns
 
 You'd need to use the 'cells' variable:
@@ -1121,3 +1123,140 @@ for other methods besides just the .getHost() method.
 * [Exporting MODSXML](https://digitalscholarship.utsc.utoronto.ca/content/blogs/converting-spreadsheets-modsxml-using-open-refine)
 * [Exporting plain text](https://blog.ouseful.info/2015/09/04/converting-spreadsheet-rows-to-text-based-summary-reports-using-openrefine/)
 * [Exporting geojson](https://schoolofdata.org/2014/05/19/putting-points-on-maps-using-geojson-created-by-open-refine/)
+
+
+# 13\. Reconciliation
+
+### Inspecting reconciliation candidates
+
+Sometimes when doing reconciliation you want to perform some calculation on the reconciliation candidates.
+This is probably easiest by splitting out the candidates into their own cells.  Say you had a single
+reconciled cell like so:
+
+    item
+    MyItem(*)
+
+(Here `(*)` represents reconciled with candidates.)  We'll describe splitting those candidates shortly,
+but it's often helpful to add a column with the original row indices first by adding a column with the
+GREL expression `row.index` so that your table now looks like this:
+
+    item       idx
+    MyItem(*)  1
+
+Next you can gather up all the candidates and their scores by adding a column with
+the following GREL expression:
+
+    forEach(cell.recon.candidates,cand,join([cand.id,cand.name],";")).join(",")
+
+So that your table now looks like this:
+
+    item       idx cand
+    MyItem(*)  1   Q6;32.6,Q974;80.6,Q1111;64.3
+
+Now you use Edit cells -> split multi-valued cells with the `,` separator to make the table
+
+    item       idx cand
+    MyItem(*)  1   Q6;32.6
+                   Q974;80.6
+                   Q1111;64.3
+               
+And then Edit column -> split into several columns with the `;` separator to make
+
+    item       idx cand 1   cand 2
+    MyItem(*)  1   Q6       32.6
+                   Q974     80.6
+                   Q1111    64.3
+
+Then it's often helpful to fill down both the `item` and `idx` columns like so:
+
+    item       idx cand 1   cand 2
+    MyItem(*)  1   Q6       32.6
+    MyItem(*)  1   Q974     80.6
+    MyItem(*)  1   Q1111    64.3
+
+It's probably worth changing those column names, but now you have the candidates each
+in their own cells.  The `cand 1` column can be reconciled by identifier (using
+Reconcile -> Use values as identifiers).
+
+At this point you could use Edit column ->
+Add column from reconciled values to pull more information about the candidate.
+For the [Wikibase reconciliation service](https://wikidata.reconci.link/), extending
+with `SPARQL: Len` to pull in the entry's label may be helpful.
+
+Another example might be pulling geographic coordinates to do a distance calculation.
+
+Now you can choose which value you want to reconcile by flagging the row.  So you'll
+have something like the following:
+
+      item       idx cand 1   cand 2
+      MyItem(*)  1   Q6       32.6
+    F MyItem(*)  1   Q974     80.6
+      MyItem(*)  1   Q1111    64.3
+
+Finally, you can find which items have candidates chosen by using the following GREL
+expression:
+
+    length(filter(cell.cross('this_project','idx'),row, row.flagged)) > 0
+
+Here we used the `idx` column we created above for this self-cross.  Now you
+have the following:
+
+      item       idx cand 1   cand 2  selected
+      MyItem(*)  1   Q6       32.6    true
+    F MyItem(*)  1   Q974     80.6    true
+      MyItem(*)  1   Q1111    64.3    true
+
+The reason for this is more clear when there is more than one reconciled item.  Say
+we had the following:
+
+
+      item         idx cand 1   cand 2  selected
+      MyItem(*)    1   Q6       32.6    true
+    F MyItem(*)    1   Q974     80.6    true
+      MyItem(*)    1   Q1111    64.3    true
+      MyItem(*)    2   Q98      3.2     false
+      YourItem(*)  2   Q19      53.0    false
+      YourItem(*)  2   Q366     11.7    false
+      YourItem(*)  2   Q293     93.2    false
+      YourItem(*)  2   Q1       66.3    false
+      YourItem(*)  2   Q4       93.2    false
+
+Then another self-cross will pick one row per reconciled value:
+
+    with( cell.cross('this_project','idx'), cross,
+      with( filter(cross, r, r.flagged)[0], flagged,
+        with( cross[0], first,
+          if( cells.selected.value,
+            if( row.index == flagged.index, true, false),
+            if( row.index == first.index, true, false )
+          )
+        )
+      )
+    )
+
+Leaving you with the following:
+
+      item         idx cand 1   cand 2  selected pick
+      MyItem(*)    1   Q6       32.6    true     false
+    F MyItem(*)    1   Q974     80.6    true     true
+      MyItem(*)    1   Q1111    64.3    true     false
+      YourItem(*)  2   Q98      3.2     false    true
+      YourItem(*)  2   Q19      53.0    false    false
+      YourItem(*)  2   Q366     11.7    false    false
+      YourItem(*)  2   Q293     93.2    false    false
+      YourItem(*)  2   Q1       66.3    false    false
+      YourItem(*)  2   Q4       93.2    false    false
+
+Now pivoting on the pick column you can get back to the original table with
+the candidate column containing the chosen candidate for flagged rows and
+a random candidate when one hasn't been selected.
+
+      item         idx cand 1   cand 2  selected pick
+    F MyItem(*)    1   Q974     80.6    true     true
+      YourItem(*)  2   Q98      3.2     false    true
+
+Note you could simply have use the Flag for the facet, but then unflagged
+rows will contain a mix of reconciled values with no candidates chosen and
+reconciled values with unchosen candidates.  If you don't care about reconciled
+values with unchosen candidates it's probably easier to just use the Flag facet.
+
