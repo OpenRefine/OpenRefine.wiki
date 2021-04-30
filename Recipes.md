@@ -1255,7 +1255,7 @@ a random candidate when one hasn't been selected.
     F MyItem(*)    1   Q974     80.6    true     true
       YourItem(*)  2   Q98      3.2     false    true
 
-Note you could simply have use the Flag for the facet, but then unflagged
+Note you could simply use the Flag for the facet, but then unflagged
 rows will contain a mix of reconciled values with no candidates chosen and
 reconciled values with unchosen candidates.  If you don't care about reconciled
 values with unchosen candidates it's probably easier to just use the Flag facet.
