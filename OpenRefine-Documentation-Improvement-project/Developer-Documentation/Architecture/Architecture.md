@@ -1,1 +1,1 @@
-This page [migrated to our technical reference](https://docs.openrefine.org/technical-reference/architecture).
+This page [has migrated to our technical reference](https://docs.openrefine.org/technical-reference/architecture).
