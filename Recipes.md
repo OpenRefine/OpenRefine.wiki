@@ -1196,67 +1196,53 @@ have something like the following:
 Finally, you can find which items have candidates chosen by using the following GREL
 expression:
 
-    length(filter(cell.cross('this_project','idx'),row, row.flagged)) > 0
+    if( row.index == cells.idx.value,
+      with( cell.cross('clipboard2','idx'), cross,
+        with( filter(cross,r,r.flagged), flagged,
+          if( length(flagged) > 0,
+            forEach(flagged,r,r.cells['cand 1'].value).join(';'),
+            false
+          )
+        )
+      ),
+      null
+    )
 
 Here we used the `idx` column we created above for this self-cross.  Now you
 have the following:
 
       item       idx cand 1   cand 2  selected
-      MyItem(*)  1   Q6       32.6    true
-    F MyItem(*)  1   Q974     80.6    true
-      MyItem(*)  1   Q1111    64.3    true
+      MyItem(*)  1   Q6       32.6    Q974
+    F MyItem(*)  1   Q974     80.6    
+      MyItem(*)  1   Q1111    64.3    
 
-The reason for this is more clear when there is more than one reconciled item.  Say
+This is probably more clear when there is more than one reconciled item.  Say
 we had the following:
 
 
       item         idx cand 1   cand 2  selected
-      MyItem(*)    1   Q6       32.6    true
-    F MyItem(*)    1   Q974     80.6    true
-      MyItem(*)    1   Q1111    64.3    true
+      MyItem(*)    1   Q6       32.6    Q974
+    F MyItem(*)    1   Q974     80.6    
+      MyItem(*)    1   Q1111    64.3    
       MyItem(*)    2   Q98      3.2     false
-      YourItem(*)  2   Q19      53.0    false
-      YourItem(*)  2   Q366     11.7    false
-      YourItem(*)  2   Q293     93.2    false
-      YourItem(*)  2   Q1       66.3    false
-      YourItem(*)  2   Q4       93.2    false
+      YourItem(*)  2   Q19      53.0    
+      YourItem(*)  2   Q366     11.7    
+      YourItem(*)  2   Q293     93.2    
+      YourItem(*)  2   Q1       66.3    
+      YourItem(*)  2   Q4       93.2    
 
-Then another self-cross will pick one row per reconciled value:
+Now using the `selected` facet to filter out null values and removing the
+`idx`, `cand 1` and `cand 2` columns, you get back the
+original table with an extra column.
 
-    with( cell.cross('this_project','idx'), cross,
-      with( filter(cross, r, r.flagged)[0], flagged,
-        with( cross[0], first,
-          if( cells.selected.value,
-            if( row.index == flagged.index, true, false),
-            if( row.index == first.index, true, false )
-          )
-        )
-      )
-    )
-
-Leaving you with the following:
-
-      item         idx cand 1   cand 2  selected pick
-      MyItem(*)    1   Q6       32.6    true     false
-    F MyItem(*)    1   Q974     80.6    true     true
-      MyItem(*)    1   Q1111    64.3    true     false
-      YourItem(*)  2   Q98      3.2     false    true
-      YourItem(*)  2   Q19      53.0    false    false
-      YourItem(*)  2   Q366     11.7    false    false
-      YourItem(*)  2   Q293     93.2    false    false
-      YourItem(*)  2   Q1       66.3    false    false
-      YourItem(*)  2   Q4       93.2    false    false
-
-Now pivoting on the pick column you can get back to the original table with
-the candidate column containing the chosen candidate for flagged rows and
-a random candidate when one hasn't been selected.
-
-      item         idx cand 1   cand 2  selected pick
-    F MyItem(*)    1   Q974     80.6    true     true
-      YourItem(*)  2   Q98      3.2     false    true
+      item         selected 
+      MyItem(*)    Q974     
+      YourItem(*)  false    
 
 Note you could simply use the Flag for the facet, but then unflagged
 rows will contain a mix of reconciled values with no candidates chosen and
-reconciled values with unchosen candidates.  If you don't care about reconciled
-values with unchosen candidates it's probably easier to just use the Flag facet.
+reconciled values with unchosen candidates.  Moreover, you don't preserve
+other columns from the original table.  Note also that the selected column
+contains a `;` separated list of selected columns in case you flag more
+than one per item.
 
