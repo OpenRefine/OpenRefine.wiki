@@ -1153,14 +1153,14 @@ So that your table now looks like this:
     item       idx cand
     MyItem(*)  1   Q6;32.6,Q974;80.6,Q1111;64.3
 
-Now you use Edit cells -> split multi-valued cells with the `,` separator to make the table
+Now you use _Edit cells_ -> _split multi-valued cells_ with the `,` separator to make the table
 
     item       idx cand
     MyItem(*)  1   Q6;32.6
                    Q974;80.6
                    Q1111;64.3
                
-And then Edit column -> split into several columns with the `;` separator to make
+And then _Edit column_ -> _split into several columns_ with the `;` separator to make
 
     item       idx cand 1   cand 2
     MyItem(*)  1   Q6       32.6
@@ -1176,10 +1176,10 @@ Then it's often helpful to fill down both the `item` and `idx` columns like so:
 
 It's probably worth changing those column names, but now you have the candidates each
 in their own cells.  The `cand 1` column can be reconciled by identifier (using
-Reconcile -> Use values as identifiers).
+_Reconcile_ -> _Use values as identifiers_).
 
-At this point you could use Edit column ->
-Add column from reconciled values to pull more information about the candidate.
+At this point you could use _Edit column_ ->
+_Add column from reconciled values_ to pull more information about the candidate.
 For the [Wikibase reconciliation service](https://wikidata.reconci.link/), extending
 with `SPARQL: Len` to pull in the entry's label may be helpful.
 
