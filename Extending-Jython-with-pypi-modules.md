@@ -22,7 +22,7 @@ manage and run `pip` itself outside of OpenRefine, then do cool
 <!-- end list -->
 
 ``` 
-  C:\Users\Thad>pip install address-formatter
+  pip install address-formatter
 ```
 
   - **NOTE :** if you already have a Python version installed, `pip
@@ -33,7 +33,7 @@ manage and run `pip` itself outside of OpenRefine, then do cool
 <!-- end list -->
 
 ``` 
-  C:\Users\Thad>jython -m pip install address-formatter
+  jython -m pip install address-formatter
 ```
 
   - Start OpenRefine
