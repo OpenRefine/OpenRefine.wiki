@@ -53,6 +53,7 @@
 * The facet panel is shown when a new facet is created ([#2891](https://github.com/OpenRefine/OpenRefine/issues/2891))
 * Exporting projects with non-ASCII characters in their name has been fixed ([#3724](https://github.com/OpenRefine/OpenRefine/issues/3724))
 * Invalid format constraints on Wikibase properties no longer breaks schemas ([#3274](https://github.com/OpenRefine/OpenRefine/issues/3274))
+* Rotation support in the scatterplot facet was fixed ([#3344](https://github.com/OpenRefine/OpenRefine/issues/3344))
 
 ## For developers
 
