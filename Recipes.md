@@ -1092,7 +1092,36 @@ In expression type:
 
     `(.-value (.-cell (.getField cells "ColumnName" (new java.util.Properties))))`
 
+### Convert Roman numerals to Arabic
+Given a column that contains Roman numbers, you can convert them using the following Clojure snippet
 
+| Column 1 | output |
+| -------- | ------ |
+| vii | 7 |
+| v | 5 |
+| xix | 19 |
+| iv | 4 |
+```clojure
+(defn ro2ar [r]
+  (->> (reverse (.toUpperCase r))
+       (map {\M 1000 \D 500 \C 100 \L 50 \X 10 \V 5 \I 1})
+       (partition-by identity)
+       (map (partial apply +))
+       (reduce #(if (< %1 %2) (+ %1 %2) (- %1 %2)))))
+(ro2ar value)
+```
+
+### Java interop with Clojure
+Clojure supports [Java interoperability](https://clojure.org/reference/java_interop) and provides several syntax forms to use a builtin Java class and it's fields and methods. 
+```clojure
+#_ Provide the builtin class separated by slash / and then the field or method
+(Integer/parseInt "1")
+
+(Integer/parseInt value)
+
+#_ Can't remember what PI is from your high school Math class?
+(StrictMath/PI)
+```
 
 ### Parse a URL or URI to extract a Host, Path, Query, or convert to a URI
 
