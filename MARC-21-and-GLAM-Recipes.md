@@ -3,6 +3,8 @@ Feel free to organize this structure that works best for the global GLAM communi
 
 Discussion can be done via the OpenRefine user mailing list for now.
 
+To search this page or others, use the top-left search box next to GitHub logo and then filter choice to "Wiki"
+
 # MARC 21 Recipes
 
 ## 2xx
