@@ -26,6 +26,7 @@ default "Code").
   - [[FAQ]] Having TROUBLE? Check our Frequently Asked Questions
   - [[External Tutorials|External Resources]] in english, spanish, german, french and japanese
   - [[Recipes]] where folks might have solved a similar problem as yours
+    - [[MARC 21 and GLAM Recipes]]
   - [Mailing List](https://groups.google.com/group/openrefine/)
   - [Chat on Gitter](https://gitter.im/OpenRefine/OpenRefine)
   - [File bugs and feature requests here](https://github.com/OpenRefine/OpenRefine/issues)
