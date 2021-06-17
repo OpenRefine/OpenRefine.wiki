@@ -70,7 +70,7 @@ reconciliation through their service.
 
 ### Taxonomic Databases
 
-Taxonomic databases (EOL,GBIF, NCBI,Global Names Index, uBio,
+Taxonomic databases (GBIF, NCBI,Global Names Index, uBio,
 [WoRMS](http://www.marinespecies.org/aphia.php?p=webservice), as
 documented
 [here](http://iphylo.blogspot.com/2012/02/using-google-refine-and-taxonomic.html).
@@ -78,6 +78,9 @@ documented
 Taxonomic names from [IPNI](http://www.ipni.org/) via
 [IPNI Names Reconciliation Service](http://data1.kew.org/reconciliation/).  
 [Source code](https://github.com/RBGKew/Reconciliation-and-Matching-Framework)
+
+Taxonomic names from [EOL](https://eol.org/) via the
+[EOL Names Reconciliation Service](https://eol.org/api/reconciliation/). Described [here](https://eol.org/docs/what-is-eol/data-services).
 
 ### Organized Crime and Corruption Reporting Project
 
