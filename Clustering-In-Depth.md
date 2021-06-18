@@ -107,6 +107,13 @@ phonetic fingerprint for English pronounciation but they have different
 fingerprints for both the regular and n-gram fingerprinting methods
 above, no matter the size of the n-gram.
 
+OpenRefine supports multiple "Phonetic" algorithms including:
+ - [Metaphone3](https://en.wikipedia.org/wiki/Metaphone)
+ - [Cologne-phonetic](https://en.wikipedia.org/wiki/Cologne_phonetics)
+ - [Daitch-Moktoff](https://en.wikipedia.org/wiki/Daitch–Mokotoff_Soundex)
+ - [Beider-Morse](https://stevemorse.org/phonetics/bmpm.htm)
+
+
 ## Nearest Neighbor Methods
 
 While key collisions methods are very fast, they tend to be either too
