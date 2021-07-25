@@ -1139,6 +1139,8 @@ for other methods besides just the .getHost() method.
 
     (.toURI (java.net.URL. value))
 
+    (uri? (.toURI (java.net.URL. value)))
+
 # 12\. Templating exporter
 
 ### Use the templating exporter to produce YAML or MARCXML
