@@ -1121,6 +1121,14 @@ Clojure supports [Java interoperability](https://clojure.org/reference/java_inte
 
 #_ Can't remember what PI is from your high school Math class?
 (StrictMath/PI)
+
+#_ Import a Java class and use it in a Clojure function
+(import [org.apache.commons.codec.digest DigestUtils])
+
+(defn md5-hash [input] 
+  (DigestUtils/md5Hex input))
+
+(md5-hash "hello world!") 
 ```
 
 ### Parse a URL or URI to extract a Host, Path, Query, or convert to a URI
