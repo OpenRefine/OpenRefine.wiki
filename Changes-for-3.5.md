@@ -24,7 +24,6 @@
 
 ## Bug fixes
 
-* A bug in the "Use values as identifiers" operation was fixed, preventing the same reconciliation object to be assigned to multiple unrelated rows. ([#3785](https://github.com/OpenRefine/OpenRefine/issues/3785))
 * The fields of the form to connect to a SQL database better adapt to the type of database selected ([#2615](https://github.com/OpenRefine/OpenRefine/pull/2615))
 * A bug in the way blank and error values are counted in text facets in records mode has been fixed ([#2588](https://github.com/OpenRefine/OpenRefine/issues/2588))
 * Unescaped tabs in JSON files no longer result in a truncated import ([#1164](https://github.com/OpenRefine/OpenRefine/issues/1164))
@@ -58,6 +57,8 @@
 * Querying SQLite databases was fixed ([#3605](https://github.com/OpenRefine/OpenRefine/issues/3605)) (after 3.5-beta1)
 * Clustering dialog now shows duplicate whitespace clearly ([#4004](https://github.com/OpenRefine/OpenRefine/issues/4004)) (after 3.5-beta1)
 * A bug in the import of Google Sheets was fixed ([#3800](https://github.com/OpenRefine/OpenRefine/issues/3800)) (after 3.5-beta1)
+* A bug in the "Use values as identifiers" operation was fixed, preventing the same reconciliation object to be assigned to multiple unrelated rows. ([#3785](https://github.com/OpenRefine/OpenRefine/issues/3785)) (after 3.5-beta1)
+* The deprecated reconciliation service for Wikidata was replaced by a maintained one ([#4205](https://github.com/OpenRefine/OpenRefine/issues/4205))
 
 ## For developers
 
