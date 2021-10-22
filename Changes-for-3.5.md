@@ -22,6 +22,7 @@
 * The behavior of the `unescape` function has changed in CSV mode. Previously it would not remove the first and last quote characters from a string, due to a bug in the supporting library. Now it correctly removes these quotes. `unescape("mystring", "csv")` would return _"mystring"_ previously, but now will return _mystring_.
 * The export format for Wikibase dates was adapted to match that of Wikibase itself. For instance, a year precision date was exported as `+1883-01-01T00:00:00Z` before and is now represented as `1883-00-00T00:00:00Z`. Therefore re-uploading statements with dates could potentially create duplicate statements. ([#3694](https://github.com/OpenRefine/OpenRefine/issues/3694))
 * The behaviour of the reconciliation operation has changed: cells which could not be reconciled due to a service or network error are simply left unreconciled, instead of being identical to reconciled cells with no candidates ([#3369](https://github.com/OpenRefine/OpenRefine/issues/3369)) (after 3.5-beta1)
+* Google authentication was fixed ([#3991](https://github.com/OpenRefine/OpenRefine/issues/3991)) (after 3.5-beta1)
 
 ## Bug fixes
 
