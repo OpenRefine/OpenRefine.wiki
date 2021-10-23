@@ -63,6 +63,7 @@
 * A bug in the "Use values as identifiers" operation was fixed, preventing the same reconciliation object to be assigned to multiple unrelated rows. ([#3785](https://github.com/OpenRefine/OpenRefine/issues/3785)) (after 3.5-beta1)
 * The deprecated reconciliation service for Wikidata was replaced by a maintained one ([#4205](https://github.com/OpenRefine/OpenRefine/issues/4205)) (after 3.5-beta1)
 * A useless waiting time before creating a batch of new items on Wikibase was removed ([#4226](https://github.com/OpenRefine/OpenRefine/issues/4226)) (after 3.5-beta1)
+* A potential vulnerability in the allocation of file names during import was fixed ([#3043](https://github.com/OpenRefine/OpenRefine/issues/3043)) (after 3.5-beta1)
 
 ## For developers
 
