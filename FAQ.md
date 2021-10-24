@@ -145,7 +145,7 @@ and expect it to match the keys between the 2 projects correctly.
 
 ### Importing large files - "Memory usage: 100%"
 When importing large data files, it may happen that OpenRefine consumes all available memory and the import will never finish.
-{{https://imgur.com/sTV6Vpv.jpeg|Memory usage: 100%}}
+![Screenshot 100% Memory](https://i.imgur.com/sTV6Vpv.jpeg)
 * It may help to [increase the amount of memory](FAQ%3A-Allocate-More-Memory) available to OpenRefine.
 * It may also help to uncheck the "Parse cell text into numbers, dates, ..." option in the import preview. 
 
