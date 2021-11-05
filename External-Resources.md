@@ -157,6 +157,8 @@ This page list tutorials and resources developed outside the OpenRefine wiki. It
   + [Hintergrundrauschen ausblenden](https://web.archive.org/web/20170625193448/http://pushthings4ward.com/tutorials/openrefine_13.html)
   + [Die Replace Funktion](https://web.archive.org/web/20170625193448/http://pushthings4ward.com/tutorials/openrefine_14.html)
 + [Tutorials mit Daten aus der Geschichtswissenschaft | histHub.ch](https://histhub.ch/tag/openrefine)
++ [Tutorials mit Daten aus dem Archiv | FDMLab.Landesarchiv-BW.de](https://fdmlab.landesarchiv-bw.de/tag/openrefine/)
++ [Daten sichten, bereinigen und integrieren mit OpenRefine | OpenSchoolMaps.ch](https://openschoolmaps.ch/lehrmittel/data_cleansing_integration/arbeitsblaetter/data_cleansing_und_itegration_openrefine.html)
 
 # French
 + [Exemples d'usages d'OpenRefine sur le Wiki Bibliopedia](http://bibliopedia.fr/w/index.php?title=OpenRefine)
