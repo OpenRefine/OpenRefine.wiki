@@ -1219,6 +1219,8 @@ It's probably worth changing those column names, but now you have the candidates
 in their own cells.  The `cand 1` column can be reconciled by identifier (using
 _Reconcile_ -> _Use values as identifiers_).
 
+**_Note:_** Here we're using the `idx` column to store the row index of the _original row_ and not merely the current row.  This serves a slightly different purpose than the [example above](https://github.com/OpenRefine/OpenRefine/wiki/Recipes#finding-previous-row).
+
 At this point you could use _Edit column_ ->
 _Add column from reconciled values_ to pull more information about the candidate.
 For the [Wikibase reconciliation service](https://wikidata.reconci.link/), extending
