@@ -9,3 +9,4 @@
 * XML and JSON importers now correctly create File and Archive columns when requested ([#3462](https://github.com/OpenRefine/OpenRefine/issues/3462))
 * Casing in UI text in English was made more consistent ([#3363](https://github.com/OpenRefine/OpenRefine/issues/3363))
 * Zip files with an unsupported compression method are correctly rejected by the UI at import time ([#4112](https://github.com/OpenRefine/OpenRefine/issues/4112))
+* Date parsing for Excel and ODS importers was fixed to avoid off-by-one errors due to changes in Daylight Saving Time ([#4294](https://github.com/OpenRefine/OpenRefine/issues/4294))
