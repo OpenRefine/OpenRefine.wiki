@@ -755,10 +755,11 @@ Result:
 
 _Also note that felixlohmeier has written a nice enhanced cross function that can do a cross with repeating values in the same cell (i.e. comma delimiter list)._ [https://gist.github.com/felixlohmeier/a5a893190e4aa8e26091664908d04e20](https://gist.github.com/felixlohmeier/a5a893190e4aa8e26091664908d04e20)
 
+**_Note:_** As of OpenRefine 3.5 you can indicate the current project with an empty string.  Thus `cell.cross("", "C")` is the same as `cell.cross("my_project","C")` when the project's name is "my_project".  This is not only less typing but makes it easier to reuse such GREL expressions across projects.
 
 ### Finding previous row
 
-Self-crossing can also be useful for finding data in a previous row.
+Self-crossing can also be useful for finding data in a previous row.  (See note below.  There is a much more succinct way to do this.  This description is left in for explanatory purposes.)
 
 With the same Original table above, you can add a column named `idx` with
 the GREL expression `row.index` and a second named `idx-1` based on this
@@ -774,8 +775,8 @@ Now you can say subtract the previous row's C column from the current
 row's C column by crossing the `idx-1` row with the `idx` row as
 follows:
 
-    with(cross(cell,"my_project","idx"), prevRow, cells.C.value - prevRow.cells.C.value)
-
+    with(cross(cell,"","idx"), prevRow, cells.C.value - prevRow.cells.C.value)
+   
 To produce the following:
 
     A   B          C         idx    idx-1  diff
@@ -784,9 +785,10 @@ To produce the following:
     118 11089385   22412115  2      1      -3441086
     798 11079851   22412115  3      2      0
 
-Note that this uses indices in the full unfaceted project.  So that even if you have
+**_Note:_** that this uses indices in the full unfaceted project.  So that even if you have
 filtered view, it will find the previous row from the unfaceted project.
 
+**_Note:_** As of OpenRefine 3.5, there is a more succinct way to do a self-cross to find the previous row.  Instead of having to explicitly extract the row into a column to cross against it, you can simply do `cross(rowIndex - 1)`.  Here we're not using the cross to match against values of the current `cell` but rather selecting the "target row" indicated by the calculated index `rowIndex - 1`.  I.e. the row whose index is one less than the current row.
 
 ### Merging several columns
 
@@ -1236,7 +1238,7 @@ Finally, you can find which items have candidates chosen by using the following 
 expression:
 
     if( row.index == cells.idx.value,
-      with( cell.cross('clipboard2','idx'), cross,
+      with( cell.cross('','idx'), cross,
         with( filter(cross,r,r.flagged), flagged,
           if( length(flagged) > 0,
             forEach(flagged,r,r.cells['cand 1'].value).join(';'),
