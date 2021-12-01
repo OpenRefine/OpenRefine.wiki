@@ -145,6 +145,14 @@ system - so they can be used to join your data painlessly.
   - [Official Website](http://okfnlabs.org/reconcile-csv/)
   - [GitHub Project](https://github.com/okfn/reconcile-csv)
 
+### csv-reconcile
+
+Similar to [reconcile-csv](#reconcile-csv) the csv-reconcile package
+provides reconciliation services for local CSV files.
+It is written in Python and offers extensive configuration options.
+
+  - [GitHub Project](https://github.com/gitonthescene/csv-reconcile)
+
 ### SPARQL endpoints
 
 The [RDF Extension](https://github.com/stkenny/grefine-rdf-extension) by DERI
