@@ -2,6 +2,7 @@ This page list tutorials and resources developed outside the OpenRefine wiki. It
 # English
 + [OpenRefine Beginners Tutorial](https://media.ed.ac.uk/media/OpenRefine+Beginners+Tutorial/0_y5bxsswq) - University of Edinburgh - opening and uploading a spreadsheet onto OpenRefine, reconciling data, building a schema and uploading data from the spreadsheet onto Wikidata.
 + [Reconcile Data - Displaying HTML content from URLs within OpenRefine using IFRAMES](http://savetheworldnotyourmoney.blogspot.hk/2015/10/display-html-content-from-url-within.html)
++ [Ultimate guide to data cleaning](https://towardsdatascience.com/the-ultimate-guide-to-data-cleaning-3969843991d4)
 + [Converting Spreadsheets into MODSXML using Open Refine
 ](https://www.utsc.utoronto.ca/digitalscholarship/content/blogs/converting-spreadsheets-modsxml-using-open-refine)
 + [Putting Points on Maps Using GeoJSON Created by Open Refine](http://schoolofdata.org/2014/05/19/putting-points-on-maps-using-geojson-created-by-open-refine)
