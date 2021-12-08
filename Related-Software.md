@@ -6,6 +6,7 @@ OpenRefine*
   - [JunoLab](http://junolab.org/) - **open source** extendable
     Interactive IDE built on Atom and Julia that provides live feedback
     and a programmable GUI to create facets like OpenRefine
+  - [Mito](https://trymito.io/) - Python and Jupyter based interactive programmable GUI
   - [Weka](http://www.cs.waikato.ac.nz/ml/weka/) - **open source**
     collection of tools for data mining and machine learning.
   - [Orange](http://orange.biolab.si/) **open source** data mining and
@@ -14,7 +15,9 @@ OpenRefine*
     dataflow & batch processing, has expression languages, & extendable
   - [Talend Data Preparation](https://github.com/Talend/data-prep) -
     **open source** tool that performs similar functions as OpenRefine
-  - [Rattle](http://rattle.togaware.com/) **open source** A Graphical
+  - [Apache Hop](https://hop.apache.org/) - **open source** automated
+    stream & batch processing, supports expression languages
+  - [Rattle](http://rattle.togaware.com/) - **open source** A Graphical
     User Interface for Data Mining using R
   - [d:swarm](http://dswarm.org) - **open source** An open-source data
     management platform for knowledge workers
@@ -24,7 +27,7 @@ OpenRefine*
     Platform (with a free version)
   - [Tableau](http://www.tableausoftware.com/)
   - [Spotfire](http://spotfire.tibco.com/)
-  - [Pentaho](http://www.pentaho.com)111
+  - [Pentaho](http://www.pentaho.com)
   - [CloverETL](http://www.cloveretl.com)
   - [Informatica Data Quality](http://www.informatica.com/us/products/data-quality/data-quality/)
   - [Elixir Repertoire](http://www.elixirtech.com/products/DataETL.html)
