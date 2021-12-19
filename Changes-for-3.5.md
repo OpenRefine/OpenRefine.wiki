@@ -1,3 +1,7 @@
+## New in 3.5.1
+* Log4j was upgraded to version 2.16.0
+* OpenRefine is compatible with Java versions 8 to 17 ([#4106](https://github.com/OpenRefine/OpenRefine/issues/4106))
+
 ## New features
 
 * Wikidata support has been generalized to arbitrary Wikibase instances. ([#1640](https://github.com/OpenRefine/OpenRefine/issues/1640))
