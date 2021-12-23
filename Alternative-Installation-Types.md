@@ -18,7 +18,7 @@ We do however encourage and allow the community to maintain alternative installa
 ## Snapshot Builds
 The OpenRefine project team seems to have recently begin providing builds for every merged commit against master branch:
 
-https://github.com/OpenRefine/OpenRefine-snapshot-releases
+[https://github.com/OpenRefine/OpenRefine-snapshot-releases](https://linkify.me/pqiCuuo)
 
 ## Docker
 ### General Notes
