@@ -4,6 +4,7 @@
 * A new GREL function, `parent()`, was introduced to obtain the parent element of an XML element ([#4181](https://github.com/OpenRefine/OpenRefine/issues/4181))
 * A new GREL function, `scriptText()`, was introduced to obtain the text contained in a `<script>` or `<style>` element in HTML ([#4189](https://github.com/OpenRefine/OpenRefine/issues/4189))
 * Menu items to reveal collapsed columns were added to the column menus ([#4067](https://github.com/OpenRefine/OpenRefine/issues/4067))
+* The path to the `refine.ini` configuration file can now be changed on the command line ([#4113](https://github.com/OpenRefine/OpenRefine/issues/4113))
 
 ## Incompatible changes
 * The escaping of entity ids in reconciliation URLs was fixed to follow the specifications. This could break reconciliation services which use full URLs as entity identifiers. ([#3731](https://github.com/OpenRefine/OpenRefine/pull/3731))
