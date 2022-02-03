@@ -19,3 +19,4 @@
 * The templating exporter correctly reports when a template contains errors ([#3382](https://github.com/OpenRefine/OpenRefine/issues/3382))
 * The dialog to add a Wikibase instance gives better error messages when the manifest's JSON structure is invalid ([#4324](https://github.com/OpenRefine/OpenRefine/issues/4324))
 * The missing separators when using the templating exporter in records mode have been fixed ([#3955](https://github.com/OpenRefine/OpenRefine/issues/3955))
+* The handling of curly braces inside export templates has been fixed ([#3381](https://github.com/OpenRefine/OpenRefine/issues/3381))
