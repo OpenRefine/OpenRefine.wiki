@@ -21,6 +21,12 @@ usefulness, OpenRefine ships with a selected number of clustering
 methods and algorithms that have proven effective and fast enough to use
 in a wide variety of situations.
 
+OpenRefine currently offers 2 broad categories of clustering methods:
+1. Token-based (n-gram, key collision, etc.)
+2. Character-based, also known as Edit distance (Levenshtein distance, PPM, etc.)
+
+**NOTE:**  Performance differs depending on the strings that you want to cluster in your data which might be short or very long or varying.  String complexity length has a large part to do with the algorithm that might perform faster (but not necessarily better!).  In general, its usually best to use heavy algorithms for shorter strings which can provide better quality – like Levenshtein distance.  And token-based algorithms for longer strings such as n-grams(q-grams), bag distance, Jaccard similarity, Dice coefficient, etc. (some of which we do not provide currently).
+
 ## Key Collision Methods
 
 "Key Collision" methods are based on the idea of creating an alternative
@@ -121,7 +127,7 @@ strict or too lax with no way to fine tune how much difference between
 strings we are willing to tolerate.
 
 The
-[Nearest Neighbor](http://en.wikipedia.org/wiki/K-nearest\_neighbor\_algorithm)
+[Nearest Neighbor](https://en.wikipedia.org/wiki/K-nearest_neighbors_algorithm)
 methods (also known as kNN), on the other hand, provide a parameter (the
 radius, or `k`) which represents a distance threshold: any pair of
 strings that is closer than a certain value will be binned together.
