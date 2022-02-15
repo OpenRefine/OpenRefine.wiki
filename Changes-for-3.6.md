@@ -22,3 +22,4 @@
 * The missing separators when using the templating exporter in records mode have been fixed ([#3955](https://github.com/OpenRefine/OpenRefine/issues/3955))
 * The handling of curly braces inside export templates has been fixed ([#3381](https://github.com/OpenRefine/OpenRefine/issues/3381))
 * The options to parse column names in the CSV/TSV exporter have been turned into radio buttons ([#4299](https://github.com/OpenRefine/OpenRefine/issues/4299))
+* The project metadata dialog was improved to avoid being cut off when containing large values ([#4119](https://github.com/OpenRefine/OpenRefine/issues/4119))
