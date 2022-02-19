@@ -26,3 +26,4 @@
 * The project metadata dialog was improved to avoid being cut off when containing large values ([#4119](https://github.com/OpenRefine/OpenRefine/issues/4119))
 * The tabular exporter dialog was fixed to respect column order changes ([#4271](https://github.com/OpenRefine/OpenRefine/issues/4271))
 * The duplicates facet was fixed, it now works for all column names ([#4233](https://github.com/OpenRefine/OpenRefine/issues/4233))
+* Links from the tool to the documentation were improved ([#3578](https://github.com/OpenRefine/OpenRefine/issues/3578))
