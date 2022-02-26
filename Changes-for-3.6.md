@@ -6,6 +6,7 @@
 * Menu items to reveal collapsed columns were added to the column menus ([#4067](https://github.com/OpenRefine/OpenRefine/issues/4067))
 * The path to the `refine.ini` configuration file can now be changed on the command line ([#4113](https://github.com/OpenRefine/OpenRefine/issues/4113))
 * It is now possible to download the JSON representation of the operation history, without resorting to copy and paste ([#4498](https://github.com/OpenRefine/OpenRefine/issues/4498))
+* It is now possible to work with Wikibase instances with federation enabled ([#4287](https://github.com/OpenRefine/OpenRefine/issues/4287))
 * The merge strategy for statements can be configured in the Wikibase schema editor. This also adds support for deleting statements. Beware that schemas created with earlier versions of OpenRefine will still use the original merge strategy. ([#3383](https://github.com/OpenRefine/OpenRefine/issues/3383), [#2116](https://github.com/OpenRefine/OpenRefine/issues/2116), [#4130](https://github.com/OpenRefine/OpenRefine/issues/4130))
 * It is possible to disable the new version notification by setting the configuration variable `refine.display.new.version.notice=false` ([#4410](https://github.com/OpenRefine/OpenRefine/issues/4410))
 * The dialog to reorder and delete columns was improved to easily delete most columns ([#4557](https://github.com/OpenRefine/OpenRefine/pull/4557))
@@ -29,3 +30,4 @@
 * The tabular exporter dialog was fixed to respect column order changes ([#4271](https://github.com/OpenRefine/OpenRefine/issues/4271))
 * The duplicates facet was fixed, it now works for all column names ([#4233](https://github.com/OpenRefine/OpenRefine/issues/4233))
 * Links from the tool to the documentation were improved ([#3578](https://github.com/OpenRefine/OpenRefine/issues/3578))
+* The XML importer correctly populates project metadata with import options ([#4566](https://github.com/OpenRefine/OpenRefine/issues/4566))
