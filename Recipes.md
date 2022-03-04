@@ -1,6 +1,6 @@
 - [1\. Numbers](#1-numbers)
 - [2\. String Manipulation](#2-string-manipulation)
-- [3\. Dates](#3-dates)
+- [3\. Dates and Time](#3-dates-and-time)
 - [4\. JSON](#4-json)
 - [5\. Fetch URLs and Web scraping](#5-fetch-urls-and-web-scraping)
 - [6\. Duplicate patterns](#6-duplicate-patterns)
@@ -377,7 +377,7 @@ You can do this with this expression:
     cells\['Identifier'\].value + "-Image-" + i + "." +
     split(v,".")\[length(split(v,"."))-1\]), ",")
 
-# 3\. Dates
+# 3\. Dates and Time
 
 GREL has many Date Functions that can work together.
 
@@ -424,6 +424,17 @@ Date string value:
 
 Output:
 `1502944560`
+
+### Convert Time to Minutes
+To convert duration's to minutes:
+
+`toNumber(value.substring(0,2))*60 + (toNumber(value.toDate().datePart('min')) + round((toNumber(value.toDate().datePart('s')))*0.01666666667)) + ' minutes'`
+
+Time string value:
+`"00:40:54.288"`
+
+Output:
+`41 minutes`
 
 # 4\. JSON
 
