@@ -35,3 +35,4 @@
 * When running OpenRefine on Windows without Java, the user is now redirected to our docs about setting up Java ([#4511](https://github.com/OpenRefine/OpenRefine/issues/4511))
 * The alignment of OK/Cancel buttons was normalized to the right-hand side of all dialogs ([#4564](https://github.com/OpenRefine/OpenRefine/issues/4564))
 * The sizing of the SQL exporter dialog was fixed ([#4579](https://github.com/OpenRefine/OpenRefine/issues/4579))
+* Menu items which open a dialog end with a text ellipsis ([#4585](https://github.com/OpenRefine/OpenRefine/issues/4585))
