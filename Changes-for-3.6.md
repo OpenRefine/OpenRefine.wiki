@@ -36,3 +36,4 @@
 * The alignment of OK/Cancel buttons was normalized to the right-hand side of all dialogs ([#4564](https://github.com/OpenRefine/OpenRefine/issues/4564))
 * The sizing of the SQL exporter dialog was fixed ([#4579](https://github.com/OpenRefine/OpenRefine/issues/4579))
 * Menu items which open a dialog end with a text ellipsis ([#4585](https://github.com/OpenRefine/OpenRefine/issues/4585))
+* Renaming a column is now done via a proper dialog and not a Javascript prompt ([#4590](https://github.com/OpenRefine/OpenRefine/issues/4590))
