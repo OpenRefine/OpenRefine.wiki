@@ -37,3 +37,4 @@
 * The sizing of the SQL exporter dialog was fixed ([#4579](https://github.com/OpenRefine/OpenRefine/issues/4579))
 * Menu items which open a dialog end with a text ellipsis ([#4585](https://github.com/OpenRefine/OpenRefine/issues/4585))
 * Renaming a column is now done via a proper dialog and not a Javascript prompt ([#4590](https://github.com/OpenRefine/OpenRefine/issues/4590))
+* A tooltip falsely indicating that project tags could be edited was removed ([#3979](https://github.com/OpenRefine/OpenRefine/issues/3979))
