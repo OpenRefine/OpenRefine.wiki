@@ -42,3 +42,4 @@
 * A tooltip falsely indicating that project tags could be edited was removed ([#3979](https://github.com/OpenRefine/OpenRefine/issues/3979))
 * The spacing between the OK and Cancel buttons on some dialogs was fixed ([#4622](https://github.com/OpenRefine/OpenRefine/issues/4622))
 * Spell-checking was disabled on many text inputs where it does not make sense ([#3004](https://github.com/OpenRefine/OpenRefine/issues/3004))
+* The style of forms in the UI was made more consistent ([#4639](https://github.com/OpenRefine/OpenRefine/issues/4639))
