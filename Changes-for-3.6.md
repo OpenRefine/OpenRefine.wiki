@@ -44,3 +44,4 @@
 * Spell-checking was disabled on many text inputs where it does not make sense ([#3004](https://github.com/OpenRefine/OpenRefine/issues/3004))
 * The style of forms in the UI was made more consistent ([#4639](https://github.com/OpenRefine/OpenRefine/issues/4639))
 * The borders of dialogs was made uniform across the tool ([#4662](https://github.com/OpenRefine/OpenRefine/issues/4662))
+* The SQL exporter avoids adding invalid characters in its column names ([#1940](https://github.com/OpenRefine/OpenRefine/issues/1940))
