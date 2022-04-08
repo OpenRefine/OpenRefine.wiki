@@ -25,7 +25,7 @@ OpenRefine currently offers 2 broad categories of clustering methods:
 1. Token-based (n-gram, key collision, etc.)
 2. Character-based, also known as Edit distance (Levenshtein distance, PPM, etc.)
 
-**NOTE:**  Performance differs depending on the strings that you want to cluster in your data which might be short or very long or varying.  String complexity length has a large part to do with the algorithm that might perform faster (but not necessarily better!).  In general, its usually best to use heavy algorithms for shorter strings which can provide better quality – like Levenshtein distance.  And token-based algorithms for longer strings such as n-grams(q-grams), bag distance, Jaccard similarity, Dice coefficient, etc. (some of which we do not provide currently).
+**NOTE:**  Performance differs depending on the strings that you want to cluster in your data which might be short or very long or varying.  String complexity length has a large part to do with the algorithm that might perform faster (but not necessarily better!).  In general, it's usually best to use heavy algorithms for shorter strings that can provide better quality – like Levenshtein distance.  And token-based algorithms for longer strings such as n-grams(q-grams), bag distance, Jaccard similarity, Dice coefficient, etc. (some of which we do not provide currently).
 
 ## Key Collision Methods
 
@@ -109,12 +109,34 @@ hearing it. The idea is that similar-sounding words will end up
 sharing the same key and thus being binned in the same cluster.
 
 For example, "Reuben Gevorkiantz" and "Ruben Gevorkyants" share the same
-phonetic fingerprint for English pronounciation but they have different
+phonetic fingerprint for English pronunciation but they have different
 fingerprints for both the regular and n-gram fingerprinting methods
 above, no matter the size of the n-gram.
 
 OpenRefine supports multiple "Phonetic" algorithms including:
- - [Metaphone3](https://en.wikipedia.org/wiki/Metaphone)
+ 
+ 1. #### Metaphone3
+
+Metaphone3 improves phonetic encoding for not just words in the English Language but also non-English words, first names, and last names common in the United States.
+
+The 'approximate' aspect of the encoding for OpenRefine (version 2.1.3) is implemented according to the following rules:
+
+ - All vowels are encoded to the same value - 'A'. 
+ 
+ - If the parameter *encodeVowels* is set to false, only *initial* vowels will be encoded at all.
+ - If *encodeVowels* is set to true, 'A' will be encoded at all places in the word that any vowels are normally pronounced.
+ - 'W', as well as 'Y', are treated as vowels. Although there are differences in their pronunciation in different circumstances that lead to their being classified as vowels under some circumstances and as consonants in others, for the 'fuzziness' component of the Soundex and Metaphone family of algorithms they will be always be treated here as vowels.
+ - Voiced and un-voiced consonant pairs are mapped to the same encoded value. That is:<br>
+     * 'D' and 'T' -> 'T'<br>
+     * 'B' and 'P' -> 'P'<br>
+     * 'G' and 'K' -> 'K'<br>
+     * 'Z' and 'S' -> 'S'<br>
+     * 'V' and 'F' -> 'F'<br>
+
+- In addition to the above voiced/unvoiced rules, 'CH' and 'SH' -> 'X', where 'X' represents the "-SH-" and "-CH-" sounds in Metaphone 3 encoding.
+
+- Also, the sound that is spelled as "TH" in English is encoded to '0' (zero). 
+
  - [Cologne-phonetic](https://en.wikipedia.org/wiki/Cologne_phonetics)
  - [Daitch-Moktoff](https://en.wikipedia.org/wiki/Daitch–Mokotoff_Soundex)
  - [Beider-Morse](https://stevemorse.org/phonetics/bmpm.htm)
