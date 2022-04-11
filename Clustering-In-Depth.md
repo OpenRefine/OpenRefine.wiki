@@ -292,6 +292,31 @@ The rules for converting surnames into D-M codes are as follows:
 - When a surname consists of more than one word, it is coded as if one word, such as "Ben Aron", is treated as "Benaron".
 - Several letters and letter combinations pose the problem that they may sound in one of two ways.  The letter and letter combinations CH, CK, C, J, and RS are assigned two possible code numbers.
 
+ #### Beider-Morse
+
+The [Beider-Morse Phonetic Matching](https://stevemorse.org/phonetics/bmpm.htm) (BMPM) is a very intelligent algorithm, compared to [Metaphone](https://en.wikipedia.org/wiki/Metaphone), whose purpose is to match names that are phonetically equivalent to the expected name. However,  unlike [soundex](https://en.wikipedia.org/wiki/Soundex) methods, the “sounds-alike” test is based not only on the spelling but on the linguistic properties of various languages.
+
+The steps for comparison are as follows:
+
+**Step 1:** Determines the language from the spelling of the name
+
+The spelling of a name can include some letters or letter combinations that allow the language to be determined. Some examples are:
+
+- "tsch", final "mann" and "witz" are specifically German
+
+- final and initial "cs" and "zs" are necessarily Hungarian
+
+- "cz", "cy", initial "rz" and "wl", final "cki", letters "ś", "ł" and "ż" can be only Polish
+
+**Step 2:** Applies phonetic rules to identify the language and translates the name into phonetic alphabets
+
+**Step 3:** Calculating the Approximate Phonetic Value
+
+**Step 4:** Calculating the Hebrew Phonetic Value
+
+The entire process is described in detail in this [document](https://stevemorse.org/phonetics/bmpm.htm)
+
+
 ## Nearest Neighbor Methods
 
 While key collisions methods are very fast, they tend to be either too
