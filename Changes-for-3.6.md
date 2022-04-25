@@ -12,6 +12,7 @@
 * The dialog to reorder and delete columns was improved to easily delete most columns ([#4557](https://github.com/OpenRefine/OpenRefine/pull/4557))
 * The maximum editing speed and the Wikibase tag to apply to all Wikibase edits is now configurable for each Wikibase instance via its manifest ([#3359](https://github.com/OpenRefine/OpenRefine/issues/3359))
 * Extra URL fields in the starting page can be removed thanks to a new button ([#4606](https://github.com/OpenRefine/OpenRefine/issues/4606))
+* The "Use values as identifiers" operation now warns that it does not validate the identifiers ([#3172](https://github.com/OpenRefine/OpenRefine/issues/3172))
 
 ## Incompatible changes
 * The escaping of entity ids in reconciliation URLs was fixed to follow the specifications. This could break reconciliation services which use full URLs as entity identifiers. ([#3731](https://github.com/OpenRefine/OpenRefine/pull/3731))
@@ -46,3 +47,6 @@
 * The borders of dialogs was made uniform across the tool ([#4662](https://github.com/OpenRefine/OpenRefine/issues/4662))
 * The SQL exporter avoids adding invalid characters in its column names ([#1940](https://github.com/OpenRefine/OpenRefine/issues/1940))
 * The interface remembers whether the last reconciliation applied to a single cell or to all similar cells ([#2316](https://github.com/OpenRefine/OpenRefine/issues/2316))
+* Encoding issues in operation notifications have been fixed ([#4540](https://github.com/OpenRefine/OpenRefine/issues/4540))
+* The parsing of empty ODS files was fixed ([#2465](https://github.com/OpenRefine/OpenRefine/issues/2465))
+* The error handling of the `pow` and `exp` functions was improved ([#3062](https://github.com/OpenRefine/OpenRefine/issues/3062))
