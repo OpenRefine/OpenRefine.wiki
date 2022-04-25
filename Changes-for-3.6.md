@@ -50,3 +50,4 @@
 * Encoding issues in operation notifications have been fixed ([#4540](https://github.com/OpenRefine/OpenRefine/issues/4540))
 * The parsing of empty ODS files was fixed ([#2465](https://github.com/OpenRefine/OpenRefine/issues/2465))
 * The error handling of the `pow` and `exp` functions was improved ([#3062](https://github.com/OpenRefine/OpenRefine/issues/3062))
+* The division operator returns NaN when computing 0/0 ([#377](https://github.com/OpenRefine/OpenRefine/issues/377))
