@@ -15,6 +15,8 @@
 * Extra URL fields in the starting page can be removed thanks to a new button ([#4606](https://github.com/OpenRefine/OpenRefine/issues/4606))
 * The "Use values as identifiers" operation now warns that it does not validate the identifiers ([#3172](https://github.com/OpenRefine/OpenRefine/issues/3172))
 * The `random` (previously `randomNumber`) GREL function was improved ([#3143](https://github.com/OpenRefine/OpenRefine/issues/3143))
+* A new GREL function `parseUri` was introduced ([#1857](https://github.com/OpenRefine/OpenRefine/issues/1857))
+* A new GREL function `detectLanguage` was introduced ([#642](https://github.com/OpenRefine/OpenRefine/issues/642))
 
 ## Incompatible changes
 * The escaping of entity ids in reconciliation URLs was fixed to follow the specifications. This could break reconciliation services which use full URLs as entity identifiers. ([#3731](https://github.com/OpenRefine/OpenRefine/pull/3731))
@@ -54,3 +56,5 @@
 * The error handling of the `pow` and `exp` functions was improved ([#3062](https://github.com/OpenRefine/OpenRefine/issues/3062))
 * The division operator returns NaN when computing 0/0 ([#377](https://github.com/OpenRefine/OpenRefine/issues/377))
 * The documentation around clustering was improved ([#3033](https://github.com/OpenRefine/OpenRefine/issues/3033))
+* Proxy settings are now respected by reconciliation operations ([#3919](https://github.com/OpenRefine/OpenRefine/issues/3919))
+* Encoding issues in project metadata fields were fixed ([#3919](https://github.com/OpenRefine/OpenRefine/issues/4402))
