@@ -45,3 +45,4 @@
 * The style of forms in the UI was made more consistent ([#4639](https://github.com/OpenRefine/OpenRefine/issues/4639))
 * The borders of dialogs was made uniform across the tool ([#4662](https://github.com/OpenRefine/OpenRefine/issues/4662))
 * The SQL exporter avoids adding invalid characters in its column names ([#1940](https://github.com/OpenRefine/OpenRefine/issues/1940))
+* The interface remembers whether the last reconciliation applied to a single cell or to all similar cells ([#2316](https://github.com/OpenRefine/OpenRefine/issues/2316))
