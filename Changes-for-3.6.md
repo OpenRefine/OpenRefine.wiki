@@ -1,8 +1,6 @@
 ## New features
 * The user is now warned when applying the "Fill down" or "Blank down" operations with a pending sorting criterion ([#3256](https://github.com/OpenRefine/OpenRefine/issues/3256))
 * The import preview refreshing can be disabled ([#4009](https://github.com/OpenRefine/OpenRefine/issues/4009))
-* A new GREL function, `parent()`, was introduced to obtain the parent element of an XML element ([#4181](https://github.com/OpenRefine/OpenRefine/issues/4181))
-* A new GREL function, `scriptText()`, was introduced to obtain the text contained in a `<script>` or `<style>` element in HTML ([#4189](https://github.com/OpenRefine/OpenRefine/issues/4189))
 * Menu items to reveal collapsed columns were added to the column menus ([#4067](https://github.com/OpenRefine/OpenRefine/issues/4067))
 * The path to the `refine.ini` configuration file can now be changed on the command line ([#4113](https://github.com/OpenRefine/OpenRefine/issues/4113))
 * It is now possible to download the JSON representation of the operation history, without resorting to copy and paste ([#4498](https://github.com/OpenRefine/OpenRefine/issues/4498))
@@ -14,9 +12,17 @@
 * The maximum editing speed and the Wikibase tag to apply to all Wikibase edits is now configurable for each Wikibase instance via its manifest ([#3359](https://github.com/OpenRefine/OpenRefine/issues/3359))
 * Extra URL fields in the starting page can be removed thanks to a new button ([#4606](https://github.com/OpenRefine/OpenRefine/issues/4606))
 * The "Use values as identifiers" operation now warns that it does not validate the identifiers ([#3172](https://github.com/OpenRefine/OpenRefine/issues/3172))
+
+## GREL changes
+
+* A new GREL function, `parent`, was introduced to obtain the parent element of an XML element ([#4181](https://github.com/OpenRefine/OpenRefine/issues/4181))
+* A new GREL function, `scriptText`, was introduced to obtain the text contained in a `<script>` or `<style>` element in HTML ([#4189](https://github.com/OpenRefine/OpenRefine/issues/4189))
 * The `random` (previously `randomNumber`) GREL function was improved ([#3143](https://github.com/OpenRefine/OpenRefine/issues/3143))
 * A new GREL function `parseUri` was introduced ([#1857](https://github.com/OpenRefine/OpenRefine/issues/1857))
 * A new GREL function `detectLanguage` was introduced ([#642](https://github.com/OpenRefine/OpenRefine/issues/642))
+* New GREL functions `encode` and `decode` were introduced ([#148](https://github.com/OpenRefine/OpenRefine/issues/148))
+* The error handling of the `pow` and `exp` functions was improved ([#3062](https://github.com/OpenRefine/OpenRefine/issues/3062))
+* The division operator returns NaN when computing 0/0 ([#377](https://github.com/OpenRefine/OpenRefine/issues/377))
 
 ## Incompatible changes
 * The escaping of entity ids in reconciliation URLs was fixed to follow the specifications. This could break reconciliation services which use full URLs as entity identifiers. ([#3731](https://github.com/OpenRefine/OpenRefine/pull/3731))
@@ -53,8 +59,6 @@
 * The interface remembers whether the last reconciliation applied to a single cell or to all similar cells ([#2316](https://github.com/OpenRefine/OpenRefine/issues/2316))
 * Encoding issues in operation notifications have been fixed ([#4540](https://github.com/OpenRefine/OpenRefine/issues/4540))
 * The parsing of empty ODS files was fixed ([#2465](https://github.com/OpenRefine/OpenRefine/issues/2465))
-* The error handling of the `pow` and `exp` functions was improved ([#3062](https://github.com/OpenRefine/OpenRefine/issues/3062))
-* The division operator returns NaN when computing 0/0 ([#377](https://github.com/OpenRefine/OpenRefine/issues/377))
 * The documentation around clustering was improved ([#3033](https://github.com/OpenRefine/OpenRefine/issues/3033))
 * Proxy settings are now respected by reconciliation operations ([#3919](https://github.com/OpenRefine/OpenRefine/issues/3919))
 * Encoding issues in project metadata fields were fixed ([#3919](https://github.com/OpenRefine/OpenRefine/issues/4402))
