@@ -12,6 +12,7 @@
 * The maximum editing speed and the Wikibase tag to apply to all Wikibase edits is now configurable for each Wikibase instance via its manifest ([#3359](https://github.com/OpenRefine/OpenRefine/issues/3359))
 * Extra URL fields in the starting page can be removed thanks to a new button ([#4606](https://github.com/OpenRefine/OpenRefine/issues/4606))
 * The "Use values as identifiers" operation now warns that it does not validate the identifiers ([#3172](https://github.com/OpenRefine/OpenRefine/issues/3172))
+* Projects can be exported as Markdown tables ([#2532](https://github.com/OpenRefine/OpenRefine/issues/2532))
 
 ## GREL changes
 
