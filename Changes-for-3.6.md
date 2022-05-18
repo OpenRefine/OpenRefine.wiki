@@ -63,3 +63,4 @@
 * The documentation around clustering was improved ([#3033](https://github.com/OpenRefine/OpenRefine/issues/3033))
 * Proxy settings are now respected by reconciliation operations ([#3919](https://github.com/OpenRefine/OpenRefine/issues/3919))
 * Encoding issues in project metadata fields were fixed ([#3919](https://github.com/OpenRefine/OpenRefine/issues/4402))
+* The dialog to select a Wikibase instance was improved ([#3824](https://github.com/OpenRefine/OpenRefine/issues/3824))
