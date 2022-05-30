@@ -65,3 +65,4 @@
 * Proxy settings are now respected by reconciliation operations ([#3919](https://github.com/OpenRefine/OpenRefine/issues/3919))
 * Encoding issues in project metadata fields were fixed ([#3919](https://github.com/OpenRefine/OpenRefine/issues/4402))
 * The dialog to select a Wikibase instance was improved ([#3824](https://github.com/OpenRefine/OpenRefine/issues/3824))
+* A bug causing workspace corruption when saving projects was fixed ([#3719](https://github.com/OpenRefine/OpenRefine/issues/3719), [#3277](https://github.com/OpenRefine/OpenRefine/issues/3277), [#1418](https://github.com/OpenRefine/OpenRefine/issues/1418))
