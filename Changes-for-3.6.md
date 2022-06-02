@@ -25,6 +25,7 @@
 * The error handling of the `pow` and `exp` functions was improved ([#3062](https://github.com/OpenRefine/OpenRefine/issues/3062))
 * The division operator returns NaN when computing 0/0 ([#377](https://github.com/OpenRefine/OpenRefine/issues/377))
 * A function `timeSinceUnixEpochToDate` was introduced, to convert a duration since Epoch to a date object ([#608](https://github.com/OpenRefine/OpenRefine/issues/608))
+* A function `replaceEach` was introduced, to replace multiple substrings in one go ([#2606](https://github.com/OpenRefine/OpenRefine/issues/2606))
 
 ## Incompatible changes
 * The escaping of entity ids in reconciliation URLs was fixed to follow the specifications. This could break reconciliation services which use full URLs as entity identifiers. ([#3731](https://github.com/OpenRefine/OpenRefine/pull/3731))
