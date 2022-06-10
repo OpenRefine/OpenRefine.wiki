@@ -139,7 +139,7 @@ replace(toTitlecase(replace(value,"-",".")),".","-")
 Replace will take a regular expression, e.g.
 
 ``` 
-  value.replace(/[%@#!]/,' ').  
+  value.replace(/[%@#!]/,' ')
 ```
 
 You can also use character classes to replace all punctuation characters
