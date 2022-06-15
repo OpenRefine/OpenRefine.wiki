@@ -64,6 +64,7 @@
 * The dialog to select a Wikibase instance was improved ([#3824](https://github.com/OpenRefine/OpenRefine/issues/3824))
 * A bug causing workspace corruption when saving projects was fixed ([#3719](https://github.com/OpenRefine/OpenRefine/issues/3719), [#3277](https://github.com/OpenRefine/OpenRefine/issues/3277), [#1418](https://github.com/OpenRefine/OpenRefine/issues/1418))
 * The positioning of dialogs was improved ([#4906](https://github.com/OpenRefine/OpenRefine/pull/4906))
+* (from 3.6-beta3 on) The checks for Java versions in our start scripts have been updated to reflect that we support Java 11 to 17. ([#4930](https://github.com/OpenRefine/OpenRefine/issues/4930))
 
 ## For extension developers
 
