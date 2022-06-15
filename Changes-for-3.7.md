@@ -1,4 +1,5 @@
 ## New features
+* New media files can be uploaded to Wikibase instances such as Wikimedia Commons ([#4682](https://github.com/OpenRefine/OpenRefine/issues/4682))
 
 ## GREL changes
 
