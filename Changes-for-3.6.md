@@ -1,3 +1,5 @@
+Starting with version 3.6, OpenRefine requires Java 11 or later.
+
 ## New features
 * The user is now warned when applying the "Fill down" or "Blank down" operations with a pending sorting criterion ([#3256](https://github.com/OpenRefine/OpenRefine/issues/3256))
 * The import preview refreshing can be disabled ([#4009](https://github.com/OpenRefine/OpenRefine/issues/4009))
