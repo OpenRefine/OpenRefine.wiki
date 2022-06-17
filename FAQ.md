@@ -15,6 +15,10 @@ Ensure that you have a Java JRE installed on your system. And have at least 1 GB
 
 This is likely because you are running Java 16.0.1 which is not currently supported.  You can try setting your JAVA_HOME and using a lower version of Oracle's Java JRE or [OpenJDK](https://openjdk.java.net/install/).  Alternatively for Windows users, you can also [try downloading and using our Windows kit with embedded Java](https://openrefine.org/download.html) which will not depend on any Java installation.
 
+### Butterfly Error 500 when starting
+
+This can happen for a few reasons but the likely reason is that there is an older extension that might not be compatible with the OpenRefine version you are trying to run.
+
 ### Out of Memory Errors - Feels Slow - Could not reserve enough space for object heap
 OpenRefine relies on having computer memory available to it to work effectively. As a general rule the larger your data set, the more memory OpenRefine will need to be able to work with it effectively. The amount of memory available to OpenRefine is a setting which you can change if you need to. If you are getting "out of memory" errors (`java.lang.OutOfMemoryError`), or generally feel that Refine is slow, you can [try allocating more memory to OpenRefine](FAQ-Allocate-More-Memory).
 
