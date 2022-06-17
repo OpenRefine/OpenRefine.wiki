@@ -15,7 +15,7 @@ Ensure that you have a Java JRE installed on your system. And have at least 1 GB
 
 This is likely because you are running Java 16.0.1 which is not currently supported.  You can try setting your JAVA_HOME and using a lower version of Oracle's Java JRE or [OpenJDK](https://openjdk.java.net/install/).  Alternatively for Windows users, you can also [try downloading and using our Windows kit with embedded Java](https://openrefine.org/download.html) which will not depend on any Java installation.
 
-### Butterfly Error 500 when starting
+### HTTP ERROR 500 Butterfly Error when starting
 
 This can happen for a few reasons but the likely reason is that there is an older extension that might not be compatible with the OpenRefine version you are trying to run.
 
