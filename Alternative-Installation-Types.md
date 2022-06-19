@@ -7,7 +7,7 @@
 
 OpenRefine team does not have the capacity to maintain various packaging and installation types beyond the
 
-[ official Windows, Linux, Mac installers](https://tracker.iplocation.net/holh/) that we provide per release.
+[ official Windows, Linux, Mac installers](https://github.com/OpenRefine/OpenRefine/releases) that we provide per release.
 
 We do however encourage and allow the community to maintain alternative installation types and document them on this page and sub pages.
 
