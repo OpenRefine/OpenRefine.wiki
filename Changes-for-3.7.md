@@ -2,6 +2,7 @@
 * New media files can be uploaded to Wikibase instances such as Wikimedia Commons ([#4682](https://github.com/OpenRefine/OpenRefine/issues/4682))
 
 ## GREL changes
+* Improved error handling in number formatting with the GREL `toString` function ([#816](https://github.com/OpenRefine/OpenRefine/issues/816))
 
 ## Breaking changes
 
@@ -11,5 +12,6 @@
 * The detection of URLs in cell values was fixed ([#4546](https://github.com/OpenRefine/OpenRefine/issues/4546))
 * The error message displayed when trying to add a Wikibase manifest with a manifest version that is too old or recent was improved ([#4847](https://github.com/OpenRefine/OpenRefine/issues/4847))
 * Errors returned by Jython expressions are more readable ([#3012](https://github.com/OpenRefine/OpenRefine/issues/3012))
+
 
 ## For developers
