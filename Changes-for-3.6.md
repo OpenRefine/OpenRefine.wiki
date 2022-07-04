@@ -68,6 +68,7 @@ Starting with version 3.6, OpenRefine requires Java 11 or later.
 * The positioning of dialogs was improved ([#4906](https://github.com/OpenRefine/OpenRefine/pull/4906))
 * (from 3.6-beta3 on) The checks for Java versions in our start scripts have been updated to reflect that we support Java 11 to 17. ([#4930](https://github.com/OpenRefine/OpenRefine/issues/4930))
 * (from 3.6-beta3 on) The "Collapse consecutive whitespace" operation correctly recognizes all Unicode whitespace as spaces ([#4883](https://github.com/OpenRefine/OpenRefine/issues/4883))
+* (from 3.6-beta3 on) Menu items with ellipsis were fixed ([#5003](https://github.com/OpenRefine/OpenRefine/pull/5003))
 
 ## For extension developers
 
