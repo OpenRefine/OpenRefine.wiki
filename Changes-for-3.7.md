@@ -1,5 +1,6 @@
 ## New features
 * New media files can be uploaded to Wikibase instances such as Wikimedia Commons ([#4682](https://github.com/OpenRefine/OpenRefine/issues/4682))
+* A button "Discover Wikibase instances…" was added on the dialog which lists the registered Wikibase instances ([#5007](https://github.com/OpenRefine/OpenRefine/issues/5007))
 
 ## GREL changes
 * Improved error handling in number formatting with the GREL `toString` function ([#816](https://github.com/OpenRefine/OpenRefine/issues/816))
