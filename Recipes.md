@@ -21,7 +21,7 @@ fragments that show you how to achieve specific things with OpenRefine.
 
 ### Parse and format Phone Numbers
 
-[[Jython\#tutorial---working-with-phone-numbers-using-java-libraries-inside-python]]
+[[Jython\#working-with-phone-numbers-using-java-libraries-inside-python]]
 
 ### Convert to Decimal Latitude or Longitude
 
