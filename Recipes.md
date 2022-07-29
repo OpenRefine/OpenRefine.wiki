@@ -681,8 +681,9 @@ Star, use:
 some of the GREL `cross()` functionality for ease of use with its "Add
 column(s) from other projects..." function.**
 
-  - <https://groups.google.com/forum/#!topic/openrefine/unN6dQsyYUs>
-  - <https://www.bits.vib.be/index.php/software-overview/openrefine>
+  - [download VIB-Bits 3.4.1](https://data.bits.vib.be/hidden/g7dt6RjuUTU421dY2CwrGePGX/vib-bits.zip)
+  - [PDF Manual](http://data.bits.vib.be/hidden/g7dt6RjuUTU421dY2CwrGePGX/OpenRefine%20VIB-BITS%20plugin.pdf)
+  - [discussion](https://groups.google.com/forum/#!topic/openrefine/unN6dQsyYUs)
 
 **NOTE: If you don't get matches when using cross(), then you might need
 to first do a few things, such as**
