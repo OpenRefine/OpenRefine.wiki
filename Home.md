@@ -15,7 +15,7 @@ default "Code").
 
 ### Get started:
 
-  - [Installation Instructions](https://tracker.iplocation.net/iohk/)
+  - [Installation Instructions](https://docs.openrefine.org/manual/installing)
   - [Preferences](https://docs.openrefine.org/manual/running#preferences) and [Running with modifications](https://docs.openrefine.org/manual/running#starting-with-modifications)
   - [Documentation For Users](https://docs.openrefine.org/)
   - [General Refine Expression Language \(GREL\) Reference](https://docs.openrefine.org/manual/grelfunctions)
