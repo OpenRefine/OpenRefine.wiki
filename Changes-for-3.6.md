@@ -70,6 +70,9 @@ Starting with version 3.6, OpenRefine requires Java 11 or later.
 * (from 3.6-rc1 on) The "Collapse consecutive whitespace" operation correctly recognizes all Unicode whitespace as spaces ([#4883](https://github.com/OpenRefine/OpenRefine/issues/4883))
 * (from 3.6-rc1 on) Menu items with ellipsis were fixed ([#5003](https://github.com/OpenRefine/OpenRefine/pull/5003))
 * (from 3.6.1 on) The editing of redirected Wikibase entities was fixed ([#5162](https://github.com/OpenRefine/OpenRefine/issues/5162))
+* (from 3.6.1 on) A bug with selection of clusters in the clustering dialog was fixed ([#5138](https://github.com/OpenRefine/OpenRefine/issues/5138))
+* (from 3.6.1 on) Date handling in the Google data extension was fixed ([#5107](https://github.com/OpenRefine/OpenRefine/issues/5107))
+* (from 3.6.1 on) A packaging issue in MacOS was tentatively fixed ([#5160](https://github.com/OpenRefine/OpenRefine/issues/5160))
 
 ## For extension developers
 
