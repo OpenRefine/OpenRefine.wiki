@@ -209,9 +209,8 @@ The project was initially developed at Open Knowledge Labs. After being
 abandoned, it found a new home with UNICEF, thereby becoming a neat parallel
 of their work in the real world.
 
-  - [Current Repository](https://github.com/unicef/nomenklatura)
+  - [Current Repository](https://github.com/opensanctions/nomenklatura)
   - [Original Website](http://okfnlabs.org/projects/nomenklatura/index.html)
-  - [Archived GitHub Project](https://github.com/pudo/nomenklatura)
 
 ## Deprecated or defunct
 
