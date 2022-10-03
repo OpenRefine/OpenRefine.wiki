@@ -73,6 +73,7 @@ Starting with version 3.6, OpenRefine requires Java 11 or later.
 * (from 3.6.1 on) A bug with selection of clusters in the clustering dialog was fixed ([#5138](https://github.com/OpenRefine/OpenRefine/issues/5138))
 * (from 3.6.1 on) Date handling in the Google data extension was fixed ([#5107](https://github.com/OpenRefine/OpenRefine/issues/5107))
 * (from 3.6.1 on) A packaging issue in MacOS was tentatively fixed ([#5160](https://github.com/OpenRefine/OpenRefine/issues/5160))
+* (from 3.6.2 on) An overflow issue with the reconciliation dialog was fixed ([#5286](https://github.com/OpenRefine/OpenRefine/issues/5286))
 
 ## For extension developers
 
