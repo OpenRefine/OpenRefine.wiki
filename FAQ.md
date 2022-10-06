@@ -164,12 +164,16 @@ That is not to say that we won't stop anyone from coming in and helping us with 
 
 But again, nothing is impossible with enough time and focus from others willing to volunteer and code to make more of OpenRefine's features more accessible for all.
 
-### Open Project doesn't work or shows mixed up HTML content in my browser
-This is likely due to an OpenRefine extension that you have installed in the AppData folder for OpenRefine, which is also where the workspace is defaulted under and holds your projects folders and files.
-So... we don't want to risk losing your projects when deleting the OpenRefine extension to fix things...so let's do these steps in order:
+### Only shows Logo when starting, or Open Project doesn't work, or shows mixed up HTML content in my browser
+This might be due to a path naming issue. See https://github.com/OpenRefine/OpenRefine/issues/3277 . Are there special characters in your Windows User path? What is the output in a Windows terminal if you do echo %USERPROFILE% ?
 
-1. Backup the OpenRefine folder under your AppData folder.  (use Zip or whatever archive tool like 7z that you have on Windows and then move this .zip file to a safe location or additionally uploaded to the cloud somewhere)
+Did you have any extensions installed previously for OpenRefine? See https://github.com/OpenRefine/OpenRefine/issues/3326
+If so, this might be because an OpenRefine extension that you have installed in the AppData folder for OpenRefine, which is also where the workspace is defaulted under and holds your projects folders and files.
+So... we don't want to risk losing your projects when deleting an OpenRefine extension to fix things...so let's do these steps in order:
+
+1. Backup the OpenRefine folder under your AppData folder. (use Zip or whatever archive tool like 7z that you have on Windows and then move this .zip file to a safe location or additionally uploaded to the cloud somewhere)
 2. Delete the OpenRefine folder under your AppData folder.
 3. Start OpenRefine, which will recreate the folder and workspace folder within it.
-4. Optional next steps would be to selectively move your `workspace.json` file and project folders back into place from your previously saved .zip backup file
+4. Optional next steps would be to selectively move your `workspace.json` file and project folders back into place from your previously saved .zip backup file.
 
+Did you ensure JAVAHOME environment variable was set to point to a compatible JRE, if you are using the regular Windows Kit **without** embedded Java?
