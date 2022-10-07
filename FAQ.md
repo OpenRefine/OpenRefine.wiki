@@ -11,9 +11,19 @@ Notes about this were discussed on our mailing list at one time [HERE](https://g
 
 Ensure that you have a Java JRE installed on your system. And have at least 1 GB of RAM available for it.
 
-### OpenRefine starts and opens my browser, but I only see the OpenRefine logo
+### Only shows Logo when starting, or Open Project doesn't work, or shows mixed up HTML content in my browser
+This might be due to a path naming issue. See https://github.com/OpenRefine/OpenRefine/issues/3277 . Are there special characters in your Windows User path? What is the output in a Windows terminal if you do echo %USERPROFILE% ?
 
-This is likely because you are running Java 16.0.1 which is not currently supported.  You can try setting your JAVA_HOME and using a lower version of Oracle's Java JRE or [OpenJDK](https://openjdk.java.net/install/).  Alternatively for Windows users, you can also [try downloading and using our Windows kit with embedded Java](https://openrefine.org/download.html) which will not depend on any Java installation.
+Or this might be due to extensions installed previously for OpenRefine? See https://github.com/OpenRefine/OpenRefine/issues/3326
+If so, this might be because an OpenRefine extension that you have installed in the AppData folder for OpenRefine, which is also where the workspace is defaulted under and holds your projects folders and files.
+So... we don't want to risk losing your projects when deleting an OpenRefine extension to fix things...so let's do these steps in order:
+
+  1. Backup the OpenRefine folder under your AppData folder. (use Zip or whatever archive tool like 7z that you have on Windows and then move this .zip file to a safe location or additionally uploaded to the cloud somewhere)
+  2. Delete the OpenRefine folder under your AppData folder.
+  3. Start OpenRefine, which will recreate the folder and workspace folder within it.
+  4. Optional next steps would be to selectively move your `workspace.json` file and project folders back into place from your previously saved .zip backup file.
+
+Or this might arise because you are running Java 16.0.1 which is not currently supported.  You can try setting your JAVA_HOME and using a lower version of Oracle's Java JRE or use prebuilt binaries [Adoptium.net Temurin OpenJDK](https://adoptium.net/temurin/releases/?version=11).  Alternatively for Windows users, you can also [try downloading and using our Windows kit with embedded Java](https://openrefine.org/download.html) which will not depend on any Java installation.
 
 ### HTTP ERROR 500 Butterfly Error when starting
 
@@ -164,16 +174,4 @@ That is not to say that we won't stop anyone from coming in and helping us with 
 
 But again, nothing is impossible with enough time and focus from others willing to volunteer and code to make more of OpenRefine's features more accessible for all.
 
-### Only shows Logo when starting, or Open Project doesn't work, or shows mixed up HTML content in my browser
-This might be due to a path naming issue. See https://github.com/OpenRefine/OpenRefine/issues/3277 . Are there special characters in your Windows User path? What is the output in a Windows terminal if you do echo %USERPROFILE% ?
 
-Did you have any extensions installed previously for OpenRefine? See https://github.com/OpenRefine/OpenRefine/issues/3326
-If so, this might be because an OpenRefine extension that you have installed in the AppData folder for OpenRefine, which is also where the workspace is defaulted under and holds your projects folders and files.
-So... we don't want to risk losing your projects when deleting an OpenRefine extension to fix things...so let's do these steps in order:
-
-1. Backup the OpenRefine folder under your AppData folder. (use Zip or whatever archive tool like 7z that you have on Windows and then move this .zip file to a safe location or additionally uploaded to the cloud somewhere)
-2. Delete the OpenRefine folder under your AppData folder.
-3. Start OpenRefine, which will recreate the folder and workspace folder within it.
-4. Optional next steps would be to selectively move your `workspace.json` file and project folders back into place from your previously saved .zip backup file.
-
-Did you ensure JAVAHOME environment variable was set to point to a compatible JRE, if you are using the regular Windows Kit **without** embedded Java?
