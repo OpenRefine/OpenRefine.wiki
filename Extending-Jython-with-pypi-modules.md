@@ -12,7 +12,7 @@ manage and run `pip` itself outside of OpenRefine, then do cool
 
   - Download Jython 2.7x and install using 'standard' option (setuptools
     and pip will be installed)
-  - Add the `jython2.7x\bin` folder to your path
+  - Add the `jython2.7x\bin` folder to your path.On gnu/Linux add `export PATH=$PATH:$HOME/jython2.7x/bin` line to `~/.bashrc` file.
   - Because of a current bug with Jython installer
     (<http://bugs.jython.org/issue2521>), if on Windows, you might have
     to rename `TEMP\pip_build_blah` to `TEMP\XXX_pip_build_blah`
