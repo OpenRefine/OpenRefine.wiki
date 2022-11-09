@@ -50,6 +50,7 @@ manage and run `pip` itself outside of OpenRefine, then do cool
 ```
 sys.path.append(r'E:\jython2.7.0\Lib\site-packages')
 ```
+  - On gnu/Linux, use `sys.path.append('/home/user/jython2.7x/Lib/site-packages')`
 
   - Then import the package and/or .py files you want to work with
 
