@@ -52,7 +52,10 @@ sys.path.append(r'E:\jython2.7.0\Lib\site-packages')
 ```
   - On gnu/Linux, use `sys.path.append('/home/user/jython2.7x/Lib/site-packages')`
 
-  - Then import the package and/or .py files you want to work with
+  - Then import the package and/or .py files you want to work with 
+  - You can also set the Jython site-packages path permanently in your refine.ini file. Add the follow line to to your refine.ini: 
+`JAVA_OPTIONS=-Dpython.home=/home/user/jython2.7x`
+
 
 <!-- end list -->
 
