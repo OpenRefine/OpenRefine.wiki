@@ -43,7 +43,7 @@ There should be no hard-coded language strings in the HTML or JSON used for the 
 
 Strings should be entire sentences or phrases and should include substitution variables for any parameters. Do not concatenate strings in either Java or Javascript (or implicitly by laying them out in a specific order). So, instead of `"You have " + count + " row(s)"` (or worse `count != 1 ? " rows" : " row"`), internationalize everything together so that it can be translated taking into account word ordering and plurals for different languages, ie `"You have $1 {{plural $1: row|rows}}"`, passing the parameter(s) into the `$.i18n` call.
 
-If there's no string you can reuse, allocate an available key in the appropriate translation dictionary and add the default string, e.g.
+If there's no string you can reuse, allocate an available key in the appropriate translation dictionary (` main/webapp/modules/core/langs/translation-en.json` or the appropriate equivalent for an extension module)  and add the default string, e.g.
 
 ```json
 ...,
@@ -63,6 +63,8 @@ or, if you need to embed HTML tags:
 ```
 $('#new-html-element-id').html($.i18n('section/newkey']);
 ```
+
+NOTE: Do *not* add placeholder keys to other language files. These will get filled in automatically as part of the translation process on Weblate.
 
 ### Adding a new language
 
