@@ -8,6 +8,7 @@ Branches are named with the issue number that they address, followed by a dash, 
 
 Clean diffs are important for reviewers, so keep functional changes and formatting changes separate. Do **not** make gratuitous formatting changes.
 
+The CI pipeline will fail for PRs which don't match the prescribed code style, so make sure you run `mvn formatter:format` before submitting a PR. 
 The project uses the Google [Java style](https://google.github.io/styleguide/javaguide.html) [or Oracle? Eclipse? SEI?] with the following exceptions:
 
 * Import order is static, java, javax, org, com, com.google, com.google.refine with each section separated by a single line
@@ -42,6 +43,18 @@ The project uses the Google [Java style](https://google.github.io/styleguide/jav
 > (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
 > OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 
+### Logging
+
+All debug output should be done using SLF4J, not print statements. For static loggers use (be sure to update class name when copying!):
+```
+static final private Logger logger = LoggerFactory.getLogger(MyClassName.class);
+```
+and for instance loggers use:
+```
+final protected Logger logger = LoggerFactory.getLogger(getClass());
+```
+
+If you see instances of `Throwable.printStackTrace()`, please convert them to use logging.
 
 ## Javascript coding standards
 
