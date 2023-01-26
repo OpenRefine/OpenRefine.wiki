@@ -51,6 +51,7 @@
 * The handling of unicode whitespace was improved throughout the application ([#5105](https://github.com/OpenRefine/OpenRefine/issues/5105))
 * Our MacOS packages (.DMG) are now properly signed and notarized, which should make their installation easier ([#4586](https://github.com/OpenRefine/OpenRefine/issues/4586)). Also, the presentation of the DMG image was made more user-friendly by including the customary link to the Applications folder. ([#5509](https://github.com/OpenRefine/OpenRefine/issues/5509))
 * The parsing of the unary minus sign in GREL was fixed ([#5465](https://github.com/OpenRefine/OpenRefine/issues/5465))
+* (From 3.7-beta3 on) The clustering dialog no longer introduces non-breaking spaces when selecting options with spaces in them ([#5581](https://github.com/OpenRefine/OpenRefine/issues/5581))
 
 ## For developers
 
