@@ -1,8 +1,4 @@
-Here is a non-exhaustive list of projects which would potentially be suitable for an intern over the summer. We highly encourage prospective interns to also join our [Users mailing list](https://groups.google.com/forum/#!forum/openrefine-dev) to see real use cases.
-
-OpenRefine's participation in Google Summer of Code or Outreachy for 2022 has **not been confirmed yet**. We will only apply to those programs if we gather enough prospective mentors and project ideas.
-
-Feel free to get in touch with us via [Gitter](https://gitter.im/OpenRefine/OpenRefine) or [the mailing list](https://groups.google.com/forum/#!forum/openrefine-dev) if you are interested. If we participate in Google Summer of Code, we will also welcome spontaneous applications on projects of your own choosing.
+Here is a non-exhaustive list of projects which were proposed for OpenRefine's participation in Outreachy in 2022.
 
 ## Implement a SPARQL importer
 
