@@ -1,4 +1,4 @@
-Here is a non-exhaustive list of projects which were proposed for OpenRefine's participation in Outreachy in 2022.
+Here is a list of projects which were proposed for OpenRefine's participation in Outreachy in 2022.
 
 ## Implement a SPARQL importer
 
