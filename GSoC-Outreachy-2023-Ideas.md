@@ -4,7 +4,7 @@ Potential mentors are encouraged to add their project descriptions here, followi
 
 ## Template
 
-* **Difficulty:** 
+* **Difficulty (rough estimate):** 
 * **Description:**
 * **Expected outcomes:** 
 * **Skills required/preferred:**
