@@ -32,6 +32,15 @@ Potential mentors are encouraged to add their project descriptions here, followi
 * **Possible mentors:** [Antonin Delpeuch](https://github.com/wetneb)
 * **Relevant issues:** [#153](https://github.com/OpenRefine/OpenRefine/issues/153)
 
+## User-defined clustering
+
+* **Difficulty:** hard
+* **Description:** Our binning clusterers let the user choose between various methods to generate bins in which the values are spread. Extensions can define new binning methods, but writing an extension is still quite some work. It would be even better if users could simply provide an expression (GREL, Jython, Clojure…) which would compute the bin in which a given value falls in. That would potentially let users better adapt the binning strategy to their own uses cases. User-defined distances could also be used for kNN-based clustering.
+* **Expected outcomes:** A new clustering method which accepts a user-defined expression, either as a binning or kNN clusterer, potentially both.
+* **Skills required/preferred:** both the backend (Java) and frontend (HTML/CSS/JS) will need adapting
+* **Possible mentors:** [@wetneb](https://github.com/wetneb)
+* **Relevant issues:** [#4301](https://github.com/OpenRefine/OpenRefine/issues/4301)
+
 ## Template
 
 * **Difficulty (rough estimate):** 
