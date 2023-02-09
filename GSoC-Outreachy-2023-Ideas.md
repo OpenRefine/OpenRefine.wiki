@@ -11,15 +11,6 @@ Potential mentors are encouraged to add their project descriptions here, followi
 * **Possible mentors:** [@Abbe98](https://github.com/Abbe98)
 * **Relevant issues:** [#2015](https://github.com/OpenRefine/OpenRefine/issues/2015), [5558](https://github.com/OpenRefine/OpenRefine/issues/5558), [#4877](https://github.com/OpenRefine/OpenRefine/issues/4877), [#4722](https://github.com/OpenRefine/OpenRefine/issues/4722), [#4922](https://github.com/OpenRefine/OpenRefine/issues/4922), [#4239](https://github.com/OpenRefine/OpenRefine/issues/4239), [#4224](https://github.com/OpenRefine/OpenRefine/issues/4224), [#3829](https://github.com/OpenRefine/OpenRefine/issues/3829), [#2916](https://github.com/OpenRefine/OpenRefine/issues/2916), [#5605](https://github.com/OpenRefine/OpenRefine/issues/5605) (Under discussion: [#5603](https://github.com/OpenRefine/OpenRefine/issues/5603), [#5604](https://github.com/OpenRefine/OpenRefine/issues/5604))
 
-## IIIF import
-
-* **Difficulty (rough estimate):** medium
-* **Description:** The [IIIF format](https://en.wikipedia.org/wiki/International_Image_Interoperability_Framework) (pronounced "triple I F") is a standard to publish images online, with advanced metadata. It is a popular format for cultural institutions to published digitizations of their collections. OpenRefine could offer a way to import an IIIF collection as an OpenRefine project. This would let users work on the corresponding metadata. Combining this with our integration with Wikimedia Commons, this could help users upload collections represented in IIIF to Wikimedia Commons.
-* **Expected outcomes:** We would have a new import workflow (based on a custom importing controller) to create a project from a IIIF collection root URL. This will require exposing some settings to control the way in which the project is created (to which depth should the IIIF collection should be crawled, for instance). This functionality would be built into the [Commons extension](https://github.com/OpenRefine/CommonsExtension) or a new OpenRefine extension.
-* **Skills required/preferred:** both Java and Javascript
-* **Possible mentors:** [@wetneb](https://github.com/wetneb)
-* **Relevant issues:** [#5027](https://github.com/OpenRefine/OpenRefine/issues/5027)
-
 ## Syntax highlighting for expressions
 
 * **Difficulty (rough estimate):** hard
