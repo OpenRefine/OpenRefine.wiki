@@ -1,5 +1,20 @@
 *Announcements of the latest features*
 
+## February 2023
+
+  - [OpenRefine 3.7](https://github.com/OpenRefine/OpenRefine/releases/tag/3.7)
+    is released
+
+## July 2022
+
+  - [OpenRefine 3.6](https://github.com/OpenRefine/OpenRefine/releases/tag/3.6)
+    is released
+
+## November 2021
+
+  - [OpenRefine 3.5](https://github.com/OpenRefine/OpenRefine/releases/tag/3.5)
+    is released
+
 ## September 2020
 
   - [OpenRefine 3.4](https://github.com/OpenRefine/OpenRefine/releases/tag/3.4)
