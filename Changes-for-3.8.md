@@ -2,7 +2,7 @@
 * 
 
 ## GREL changes
-* 
+* The `forRange` GREL function was improved to accept negative increments ([#5520](https://github.com/OpenRefine/OpenRefine/issues/5520))
 
 ## Bug fixes
 * 
