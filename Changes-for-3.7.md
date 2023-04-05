@@ -53,6 +53,7 @@
 * The parsing of the unary minus sign in GREL was fixed ([#5465](https://github.com/OpenRefine/OpenRefine/issues/5465))
 * (From 3.7-beta3 on) The clustering dialog no longer introduces non-breaking spaces when selecting options with spaces in them ([#5581](https://github.com/OpenRefine/OpenRefine/issues/5581))
 * (From 3.7.1 on) The display of the memory usage during project import was fixed ([#5665](https://github.com/OpenRefine/OpenRefine/issues/5665))
+* (From 3.7.2 on) The localization in German was fixed ([#5750](https://github.com/OpenRefine/OpenRefine/issues/5750))
 
 ## For developers
 
