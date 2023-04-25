@@ -1,1 +1,1 @@
-Please see the [[download page|http://openrefine.org/download.html]] on [OpenRefine.org](http://openrefine.org) for a full list of extensions.
+Please see the [[list of known extensions|http://openrefine.org/extensions]] on [OpenRefine.org](http://openrefine.org) for a full list of extensions.
