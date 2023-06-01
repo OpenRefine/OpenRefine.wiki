@@ -618,6 +618,14 @@ stuff\>, Fill Down. This effectively converts your rows to OpenRefine
 pseudo-"records" so that you can do further record based operations.
 GREL supports special record based commands.
 
+### Finding cells that contain duplicate words
+
+An easy way to identify cells that contain duplicate words (i.e. the same word appearing more than once in the cell value) is to create a Custom Text Facet using the following formula:
+```
+with(filter(value.split(/\W/),a,a.length()>0),v,v.length()>v.uniques().length())
+```
+This will give an outcome of `true` if the same word appears more than once in the string, and `false` otherwise. This is calculated based on splitting the string into an array words using [the regular expression class of 'non word characters'](https://docs.oracle.com/javase/tutorial/essential/regex/pre_char_classes.html), filtering out any zero length words and then comparing the length of the array of words to the length of the array of unique words from the list).
+
 ### Facet and Count duplicate patterns found in a cell value at each row
 
 With strings that have duplicate words in them such as "Beef, Ground
