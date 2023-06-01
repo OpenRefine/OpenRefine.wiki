@@ -620,11 +620,21 @@ GREL supports special record based commands.
 
 ### Finding cells that contain duplicate words
 
-An easy way to identify cells that contain duplicate words (i.e. the same word appearing more than once in the cell value) is to create a Custom Text Facet using the following formula:
+A way to identify cells that contain duplicate words (i.e. the same word appearing more than once in the cell value) is to create a Custom Text Facet using the following GREL expression:
 ```
 with(filter(value.split(/\W/),a,a.length()>0),v,v.length()>v.uniques().length())
 ```
 This will give an outcome of `true` if the same word appears more than once in the string, and `false` otherwise. This is calculated based on splitting the string into an array words using [the regular expression class of 'non word characters'](https://docs.oracle.com/javase/tutorial/essential/regex/pre_char_classes.html), filtering out any zero length words and then comparing the length of the array of words to the length of the array of unique words from the list).
+
+### Finding cells that contain a repeated consecutive word
+
+A way to identify cells that contain the same word repeated consecutively (i.e. the same word appears two or more times in a row within the cell value) is to create a Custom Text Facet using the following GREL expression:
+```
+filter(value.replace(/\W/," ").ngram(2),n,n.split(" ").uniques().length()!=2).length()>0
+```
+This will give an outcome of `true` if there are consecutively repeated words anywhere in the string, and `false` otherwise.
+
+The expression works by first replaces any non word characters with spaces using [the regular expression class of 'non word characters'](https://docs.oracle.com/javase/tutorial/essential/regex/pre_char_classes.html), and then splits the resulting string into pairs of words (word ngrams of length 2) and looks for any ngrams that do not contain two words if you split the ngram into a list of its constituent words and deduplicate the list. If the number of the ngrams that don't contain two words on de-duplication is more than zero there is at least one instance of a repeated consecutive word in the string.
 
 ### Facet and Count duplicate patterns found in a cell value at each row
 
