@@ -10,28 +10,28 @@
 ## Features
 
   - New commands:
-  - Fill Down
-  - Blank Down
-  - Transpose Cells in Columns into Rows
-  - Transpose Cells in Rows into Columns (Issue 82)
-  - Move Column to Beginning, Move Column to End, Move Column Left, Move
+    - Fill Down
+    - Blank Down
+    - Transpose Cells in Columns into Rows
+    - Transpose Cells in Rows into Columns (Issue 82)
+    - Move Column to Beginning, Move Column to End, Move Column Left, Move
     Column Right, Reorder Columns
-  - Add Column by Fetching URLs
+    - Add Column by Fetching URLs
   - Recon commands:
-  - Clear recon data for all matching rows
-  - Clear recon data for one cell
-  - Clear recon data for similar cells
-  - Copy recon judgments across columns
+    - Clear recon data for all matching rows
+    - Clear recon data for one cell
+    - Clear recon data for similar cells
+    - Copy recon judgments across columns
   - Google Refine Expression Language (GREL):
-  - JSON support
-  - New functions: smartSplit, escape, parseJson, hasField, uniques
-  - New controls: forEachIndex, forRange, filter
-  - New parameters:
-  - preserveAllTokens on split function
-  - Regexp groups capturing GEL function
+    - JSON support
+    - New functions: smartSplit, escape, parseJson, hasField, uniques
+    - New controls: forEachIndex, forRange, filter
+    - New parameters:
+      - preserveAllTokens on split function
+      - Regexp groups capturing GEL function
   - Importers
-  - New: Json importer
-  - CSV and TSV importers: added support for ignoring quotation marks
+    - New: Json importer
+    - CSV and TSV importers: added support for ignoring quotation marks
   - Added support for creating a project by pointing to a data file URL.
   - Text facet's choice count limit is now configurable through
     preference page
@@ -42,7 +42,7 @@
 ## Bug Fixes
 
   - TSV/CSV exporter bug: Gridworks crashed when there were empty cells.
-  - Issue 29: Delievered "Collapse whitespace" transformation does not
+  - Issue 29: Delivered "Collapse whitespace" transformation does not
     work
   - Issue 69: ControlFunctionRegistry now correctly registers Chomp
     expression as "chomp" key.
