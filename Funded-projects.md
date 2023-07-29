@@ -66,3 +66,19 @@ OpenRefine has received funding for the following projects. _(This page is still
   * Grant application: https://docs.google.com/document/d/1sUXnbHAygXadUyGcrAgK_LGcrO_NxUvs9_A2wH-vU4Q/edit
   * Budget: https://docs.google.com/spreadsheets/d/1GS4zd41hjVf_yh_C7XTpE6Qx2BPAhAMfYIxiHcyrojg/edit#gid=0
   * This project has no reporting requirements
+
+# Wikimedia-OpenRefine training and sustainability project (2023-24)
+* **Funded by:** Wikimedia Foundation
+* **When**: July 2023 - June 2024
+* **Funded work:** For 2023-24, as part of [its support for Wikimedia Commons](https://commons.wikimedia.org/wiki/Commons:WMF_support_for_Commons/updates), the Wikimedia Foundation is funding OpenRefine for bug fixes to its Commons features, for a train-the-trainer program, documentation, and a [WikiLearn](https://learn.wiki/courses) course.
+* **Amount:** USD 50,000
+* **Staff and contractors:**
+  * OpenRefine team (software development + sustainability conversations)
+  * Trainers and contractors tbd (training stipends and various documentation tasks)
+  * Sandra Fauconnier (training co-ordination)
+* **Documents:**
+  * Main info page on Wikimedia Commons: https://commons.wikimedia.org/wiki/Commons:OpenRefine/Training_2023-24
+  * Grant application: https://docs.google.com/document/d/1JdYyTAuxNhOUP0dnWUx0GozUqD4oUrU-I2uFX9HGlJw/edit
+  * Budget: https://docs.google.com/spreadsheets/d/1FyY3FHHieWdgbX4raeEc0uJK6L_IvT9dwa4lPcV1oFw/edit#gid=1596978032
+  * Midpoint report:
+  * Final report:
