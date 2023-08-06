@@ -11,6 +11,7 @@
 - [11\. Clojure](#11-clojure)
 - [12\. Templating exporter](#12-templating-exporter)
 - [13\. Reconciliation](#13-reconciliation)
+- [14\. Wikibase](#14-wikibase)
 
 <small><i><a href='http://ecotrust-canada.github.io/markdown-toc/'>Table of contents generated with markdown-toc</a></i></small>
 
@@ -1323,3 +1324,92 @@ other columns from the original table.  Note also that the selected column
 contains a `;` separated list of selected columns in case you flag more
 than one per item.
 
+# 14\. Wikibase
+
+### Create Wikitext for Wikimedia Commons uploads
+[Bulk upload images to Wikimedia Commons with OpenRefine 3.7+](https://docs.google.com/document/d/19eiMeq3XssiPrT9b04E-8XyE-desBEzYNgygLDYKP4o)
+
+You can use GREL to populate templated Wikitext with descriptive metadata, which will then display a formatted table on the image's Commons page.
+
+The main structure of the instruction looks like this:
+
+```
+"== {{int:filedesc}} ==\n" +
+"{{Information\n" +
+
+*Your field instructions go here!*
+
+"}}\n" +
+"=={{int:license-header}}==\n" +
+"{{cc-by-4.0}}\n" +
+
+*Your category instructions go here!*
+```
+
+All the `\n` bits make sure there’s a linebreak instead of it all running on, and the `+` symbols connect the individual instructions into one big transformation that happens at once.
+
+If using another template, put the name where the example says `Information`. The following examples are for a customised template for specimen images.
+
+For each template field you want to populate, include a section that looks like this:
+
+```
+if(isBlank(cells.qualifiedName.value), "", "|qualifiedName=" + cells.qualifiedName.value + "\n") +
+```
+
+Here, each field checks if the record has data for it. If not, it knows to leave it out, but if there is data, it’ll pull it into the right part of the Wikitext column. `qualifiedName` is the label for both the column in the OpenRefine project and the field in the template.
+
+For each category you want to add to all your images, include a section like this:
+
+```
+[[Category:Botany in Te Papa]]\n" +
+```
+
+But if there are categories you only want to include on some records, add the category name to its own column and do this instead:
+
+```
+if(isBlank(cells.categoryScientificName.value), "", "[[Category:" + cells.categoryScientificName.value + "]]\n") +
+```
+
+Like the field data, this only adds the category to the Wikitext if you’ve got a value to fill it in.
+
+A full GREL instruction for a custom template might look like this:
+
+```
+"== {{int:filedesc}} ==\n" +
+"{{TePapaColl\n" +
+if(isBlank(cells.title.value), "", "|title=" + cells.title.value + "\n") +
+if(isBlank(cells.description.value), "", "|description=" + cells.description.value + "\n") +
+if(isBlank(cells.mātaurangaMāori.value), "", "|MātaurangaMāori=" + cells.MātaurangaMāori.value + "\n") +
+if(isBlank(cells.creator.value), "", "|creator=" + cells.creator.value + "\n") +
+if(isBlank(cells.dateCreated.value), "", "|dateCreated=" + cells.dateCreated.value + "\n") +
+if(isBlank(cells.placeCreated.value), "", "|placeCreated=" + cells.placeCreated.value + "\n") +
+if(isBlank(cells.madeOf.value), "", "|madeOf=" + cells.madeOf.value + "\n") +
+if(isBlank(cells.depicts.value), "", "|depicts=" + cells.depicts.value + "\n") +
+if(isBlank(cells.basisOfRecord.value), "", "|basisOfRecord=" + cells.basisOfRecord.value + "\n") +
+if(isBlank(cells.vernacularName.value), "", "|vernacularName=" + cells.vernacularName.value + "\n") +
+if(isBlank(cells.qualifiedName.value), "", "|QualifiedName=" + cells.QualifiedName.value + "\n") +
+if(isBlank(cells.typeStatus.value), "", "|typeStatus=" + cells.typeStatus.value + "\n") +
+if(isBlank(cells.identifiedBy.value), "", "|identifiedBy=" + cells.identifiedBy.value + "\n") +
+if(isBlank(cells.genusVernacularName.value), "", "|genusVernacularName=" + cells.genusVernacularName.value + "\n") +
+if(isBlank(cells.family.value), "", "|family=" + cells.family.value + "\n") +
+if(isBlank(cells.dateCollected.value), "", "|dateCollected=" + cells.dateCollected.value + "\n") +
+if(isBlank(cells.recordedBy.value), "", "|recordedBy=" + cells.recordedBy.value + "\n") +
+if(isBlank(cells.country.value), "", "|country=" + cells.country.value + "\n") +
+if(isBlank(cells.stateProvince.value), "", "|stateProvince=" + cells.stateProvince.value + "\n") +
+if(isBlank(cells.catalogueRestrictions.value), if(isBlank(cells.preciseLocality.value), "", "|preciseLocality=" + cells.preciseLocality.value + "\n"), "") +
+if(isBlank(cells.elevation.value), "", "|elevation=" + cells.elevation.value + "\n") +
+if(isBlank(cells.depth.value), "", "|depth=" + cells.depth.value + "\n") +
+if(isBlank(cells.institutionCode.value), "", "|institutionCode=" + cells.institutionCode.value + "\n") +
+if(isBlank(cells.institution.value), "", "|institution=" + cells.institution.value + "\n") +
+if(isBlank(cells.identifier.value), "", "|identifier=" + cells.identifier.value + "\n") +
+if(isBlank(cells.references.value), "", "|references=" + cells.references.value + "\n") +
+if(isBlank(cells.creditLine.value), "", "|creditLine=" + cells.creditLine.value + "\n") +
+"}}\n" +
+"=={{int:license-header}}==\n" +
+"{{cc-by-4.0}}\n" +
+"[[Category:Botany in Te Papa]]\n" +
+"[[Category:Uploaded by Te Papa staff]]\n" +
+"[[Category:Herbarium specimens]]\n" +
+if(isBlank(cells.categoryScientificName.value), "", "[[Category:" + cells.categoryScientificName.value + "]]\n") +
+if(isBlank(cells.typeStatus.value), "", "[[Category:Museum of New Zealand Te Papa Tongarewa type specimens]]\n")
+```
