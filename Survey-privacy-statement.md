@@ -25,6 +25,8 @@ OpenRefine
 ***
 
 _This privacy statement is used for the following surveys issued by OpenRefine:_
-_* OpenRefine User Survey 2022_
+
+* _[OpenRefine user survey 2022](https://openrefine.org/blog/2022/06/28/2022-survey-results)_
+* _Survey for users of Wikimedia Commons features in OpenRefine 2023_
 
 _It was adapted from the Wikimedia Foundation's [Quick Survey Privacy Statement](https://foundation.wikimedia.org/wiki/Quick_Survey_Privacy_Statement), and is available under the [Creative Commons Attribution-ShareAlike License](https://creativecommons.org/licenses/by-sa/4.0/)._
