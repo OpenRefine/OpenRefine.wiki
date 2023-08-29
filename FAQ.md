@@ -1,11 +1,11 @@
 ## Frequently Asked Questions
 
-This is a collection of frequently asked questions on OpenRefine. Feel free to ask your own question on [the OpenRefine mailing list](https://groups.google.com/group/openrefine/) and we'll try to answer to the best of our abilities and add them to this list.
+This is a collection of frequently asked questions on OpenRefine. Feel free to ask your own question on [the OpenRefine mailing list](https://forum.openrefine.org/c/support/12) and we'll try to answer to the best of our abilities and add them to this list.
 
 ### Can I somehow host OpenRefine for others to access ?
 OpenRefine has no built-in security for multi-user or multi-tenant scenarios.  OpenRefine has a single data model that is not shared, so there is a **risk** of columnar data operations being overwritten by other users, so **care must be taken by users**. Having said that, if you are inclined to proceed at **your own risk**, you can get some security by using a proxy.
 
-Notes about this were discussed on our mailing list at one time [HERE](https://groups.google.com/forum/#!msg/openrefine-dev/koWsmhG3JhQ/vEiCPQCndHsJ).
+Notes about this were discussed on our mailing list at one time [HERE](https://forum.openrefine.org/c/support/12).
 
 ### OpenRefine does not start after clicking the .exe, it only opens and closes a window
 
@@ -34,10 +34,10 @@ OpenRefine relies on having computer memory available to it to work effectively.
 
 ### I have a question. Where do I ask?
 
-Send your question to [the OpenRefine mailing list](https://groups.google.com/group/openrefine/).
+Send your question to [the OpenRefine mailing list](https://forum.openrefine.org/c/support/12).
 
 ### I've found a bug or want a new feature. What should I do?
-Consider first discussing it on [the mailing list](https://groups.google.com/group/openrefine/). This will likely help characterize the issue for a good quality bug report or feature request which you can file on the [issue tracker](https://github.com/OpenRefine/OpenRefine/issues). 
+Consider first discussing it on [the mailing list](https://forum.openrefine.org/c/support/12). This will likely help characterize the issue for a good quality bug report or feature request which you can file on the [issue tracker](https://github.com/OpenRefine/OpenRefine/issues). 
 
 ### Where is my data stored?
 OpenRefine project data is stored in the 'workspace directory'. A default workspace directory is setup on your local computer when you first run OpenRefine, or you can set it yourself through a setting. For more information read [Where is the data stored?](FAQ-Where-Is-Data-Stored).
