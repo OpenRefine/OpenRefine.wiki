@@ -49,26 +49,25 @@
 * A Windows installer is available on top of the existing zip distribution. We no longer publish zip distribution without embedded Java. Do [let us know](https://forum.openrefine.org/t/releasing-3-8-beta1/1136/4) if this is a problem for you. ([#3224](https://github.com/OpenRefine/OpenRefine/issues/3224)) by @dori4n
 
 ## GREL changes
-* The `forRange` GREL function was improved to accept negative increments ([#5520](https://github.com/OpenRefine/OpenRefine/issues/5520)) by @Huishin-pie
-* Fix accessor for "record" & "columnNames" field, Fixes #5633 by @tfmorris
-* Changes split() to filter trailing empty token when there's a trailing string separator and leading empty token when there's a leading pattern separator match. Fixes #5587
-* Fix a bug of object array conversion and adjust error message ([#5650](https://github.com/OpenRefine/OpenRefine/pull/5650)) by @Huishin-pie
-* Make cross function return empty list on no match ([#5713](https://github.com/OpenRefine/OpenRefine/pull/5713)) by @jenny-Musah
-* length() returns # of keys in object. Fixes #5991 ([#5994](https://github.com/OpenRefine/OpenRefine/pull/5994)) by @tfmorris
-* Add support for JSON Objects to forEachIndex() control (Fixes #3147) by @tfmorris
-* Fix case sensitive string sort. Fixes #6047 ([#6050](https://github.com/OpenRefine/OpenRefine/pull/6050)) by @tfmorris
+* The `forRange` GREL function accepts negative increments ([#5520](https://github.com/OpenRefine/OpenRefine/issues/5520)) by @Huishin-pie
+* Accessing the `record` & `columnNames` fields works again ([#5633](https://github.com/OpenRefine/OpenRefine/issues/5633)) by @tfmorris
+* The `split()` function filters trailing empty token when there is a trailing string separator and leading empty token when there is a leading pattern separator match ([#5587](https://github.com/OpenRefine/OpenRefine/issues/5587)) by @tfmorris
+* The `replaceEach()` function is more faithful to its documentation ([#5463](https://github.com/OpenRefine/OpenRefine/issues/5463)) by @Huishin-pie
+* The `cross()` function returns an empty list on no match ([#5531](https://github.com/OpenRefine/OpenRefine/issues/5531)) by @jenny-Musah
+* The `length()` function returns the number of keys in object ([#5991](https://github.com/OpenRefine/OpenRefine/issues/5991)) by @tfmorris
+* The `forEachIndex()` control supports JSON objects and arrays ([#3147](https://github.com/OpenRefine/OpenRefine/issues/3147)) by @tfmorris
 
 ## Bug fixes
-* Clear selected type when "No Type" is selected. Fixes #5523 by @tfmorris
-* Adds a fix to fit the text facet windows to their content ([#5514](https://github.com/OpenRefine/OpenRefine/pull/5514)) by @wetneb
-* Added a fix to stop the facets panel from shifting on refresh ([#5611](https://github.com/OpenRefine/OpenRefine/pull/5611)) by @elebitzero
-* Use internationalized word separator. Fixes #557. by @tfmorris
-* Handle proxy configuration, closes #5476 by @tledoux
-* Added a fix to prevent the 'Facet choices' dialog from bleeding over the dialog window on resize. ([#5619](https://github.com/OpenRefine/OpenRefine/pull/5619)) by @elebitzero
-* Ensures that there is at least one reconciliation service in the selection. ([#5632](https://github.com/OpenRefine/OpenRefine/pull/5632)) by @elebitzero
-* Fixed the memory usage display to show up correctly on project creation. ([#5666](https://github.com/OpenRefine/OpenRefine/pull/5666)) by @elebitzero
-* improve readability of the no-projects message ([#5679](https://github.com/OpenRefine/OpenRefine/pull/5679)) by @Abbe98
-* database extension: drop Bootstrap and Pure #5548 ([#5550](https://github.com/OpenRefine/OpenRefine/pull/5550)) by @Abbe98
+* The reconciliation dialog does not suggest properties specific to a type when "No Type" is selected ([#5523](https://github.com/OpenRefine/OpenRefine/issues/5523)) by @tfmorris
+* The text facet windows to their content ([#5513](https://github.com/OpenRefine/OpenRefine/issues/5513)) by @elebitzero
+* The facets panel does not shift vertically on refresh ([#5610](https://github.com/OpenRefine/OpenRefine/issues/5610)) by @elebitzero
+* The word facet uses an internationalized word separator instead of just space characters ([#557](https://github.com/OpenRefine/OpenRefine/issues/557)) by @tfmorris
+* The HTTP proxy configuration is correctly handled ([#5476](https://github.com/OpenRefine/OpenRefine/issues/5476)) by @tledoux
+* The 'Facet choices' dialog does not bleed over the dialog window on resize. ([#5619](https://github.com/OpenRefine/OpenRefine/pull/5619)) by @elebitzero
+* The memory usage display shows up correctly on project creation ([#5665](https://github.com/OpenRefine/OpenRefine/issues/5665)) by @elebitzero
+* The readability of the no-projects message is improved ([#5679](https://github.com/OpenRefine/OpenRefine/pull/5679)) by @Abbe98
+* The visual style of the database import panel is more consistent with the rest of the application ([#5548](https://github.com/OpenRefine/OpenRefine/issues/5548)) by @Abbe98
+
 * Made it so dialogs cannot be dragged past the top of the window ([#5724](https://github.com/OpenRefine/OpenRefine/pull/5724)) by @elebitzero
 * Fix style of project creation progress bar. Closes #5741. by @wetneb
 * ensure the clipboard import input does not overflow in narrow windows ([#5753](https://github.com/OpenRefine/OpenRefine/pull/5753)) by @Abbe98
@@ -95,6 +94,7 @@
 * Remove SQL keyword checking. Fixes #6019 ([#6022](https://github.com/OpenRefine/OpenRefine/pull/6022)) by @tfmorris
 * Extract view/link URL for reconciled cells #1457 ([#5960](https://github.com/OpenRefine/OpenRefine/pull/5960)) by @ayushrai206
 * Commons: Widen file name scrutinizer regex pattern ([#5814](https://github.com/OpenRefine/OpenRefine/pull/5814)) by @santi4o, Widen regex of allowed characters in Commons filenames. ([#6227](https://github.com/OpenRefine/OpenRefine/pull/6227)) by @wetneb. Closes #5656
+* Fix case sensitive string sort. Fixes #6047 ([#6050](https://github.com/OpenRefine/OpenRefine/pull/6050)) by @tfmorris
 * Fix launch in snap mode ([#6065](https://github.com/OpenRefine/OpenRefine/pull/6065)) by @kristbaum
 * Add missing space in facet sorting ([#6072](https://github.com/OpenRefine/OpenRefine/pull/6072))
 * Make sure all mock http server requests have timeouts. Fixes #6099 ([#6100](https://github.com/OpenRefine/OpenRefine/pull/6100)) by @tfmorris
