@@ -88,7 +88,7 @@
 * The "Transpose cells across columns" treats blank cells like null cells ([#5229](https://github.com/OpenRefine/OpenRefine/issues/5229), by [@skhoylow8](https://github.com/skhoylow8))
 * Wikibase edits on deleted items are skipped ([#5385](https://github.com/OpenRefine/OpenRefine/issues/5385), by [@wetneb](https://github.com/wetneb))
 * The OpenRefine launcher on Windows no longer refuses to start if the Java version is too high ([#5583](https://github.com/OpenRefine/OpenRefine/issues/5583), by [@wetneb](https://github.com/wetneb))
-* Reconciliation services can no longer be added multiple times ([#5926](https://github.com/OpenRefine/OpenRefine/issues/5926))
+* Reconciliation services can no longer be added multiple times ([#5926](https://github.com/OpenRefine/OpenRefine/issues/5926), by [@tsukipedia](https://github.com/tsukipedia))
 * The SQL importer no longer checks for particular keywords in the query ([#6019](https://github.com/OpenRefine/OpenRefine/issues/6019), by [@tfmorris](https://github.com/tfmorris))
 * The allowed characters in file names of media uploads to Wikibase file are extended ([#5656](https://github.com/OpenRefine/OpenRefine/issues/5656), by [@santi4o](https://github.com/santi4o) and [@wetneb](https://github.com/wetneb))
 * Case sensitive sort of rows works as expected ([#6047](https://github.com/OpenRefine/OpenRefine/issues/6047), by [@tfmorris](https://github.com/tfmorris))
