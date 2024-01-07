@@ -47,7 +47,7 @@
   * The list of available Wikibase schemas is numbered ([#5893](https://github.com/OpenRefine/OpenRefine/issues/5893), by [@Hisiste](https://github.com/Hisiste))
   * Wikibase: Layout and label changes to schema alignment tab ([#5346](https://github.com/OpenRefine/OpenRefine/issues/5346), by [@Abbe98](https://github.com/Abbe98) and [@lozanaross](https://github.com/lozanaross))
 
-* Applying a list of operations stored in a JSON file is possible without copy and paste ([#5022](https://github.com/OpenRefine/OpenRefine/issue/5022)),, by [@IjayAbby](https://github.com/IjayAbby)
+* Applying a list of operations stored in a JSON file is possible without copy and paste ([#5022](https://github.com/OpenRefine/OpenRefine/issue/5022) by [@IjayAbby](https://github.com/IjayAbby))
 * The cluster choice limit is configurable via the preferences ([#5847](https://github.com/OpenRefine/OpenRefine/pull/5847), by [@5tigerjelly](https://github.com/5tigerjelly))
 * The metadata dialog shows JSON contents in a more readable way ([#5870](https://github.com/OpenRefine/OpenRefine/pull/5870), by [@Abbe98](https://github.com/Abbe98))
 * OpenRefine is known to be compatible with Java versions 11 to 20 ([#5930](https://github.com/OpenRefine/OpenRefine/pull/5930), by [@wetneb](https://github.com/wetneb))
