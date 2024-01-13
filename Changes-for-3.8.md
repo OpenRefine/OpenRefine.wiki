@@ -30,6 +30,7 @@
   * A new operation to extract URLs for reconciled cells is available ([#5960](https://github.com/OpenRefine/OpenRefine/issues/5960), by [@ayushrai206](https://github.com/ayushrai206))
   * Property selection in the reconciliation dialog gives better feedback to the user about whether a column is successfully mapped to a property or not ([#6060](https://github.com/OpenRefine/OpenRefine/pull/6060), by [@elebitzero](https://github.com/elebitzero))
   * Type selection is similarly improved ([#6131](https://github.com/OpenRefine/OpenRefine/pull/6131), by [@elebitzero](https://github.com/elebitzero))
+  * Only up to three reconciliation candidates are displayed by default, with the option to see more ([#6154](https://github.com/OpenRefine/OpenRefine/issues/6154), by [@ayushrai206](https://github.com/ayushrai206) and [@Lydiaofficial](https://github.com/Lydiaofficial))
   * A [new design for the reconciliation dialog was proposed](https://forum.openrefine.org/t/update-on-column-mappings-reconciliation-dialog-redesign/1112) but has not been implemented yet. Your opinion about it is welcome on the forum. By [@Lydiaofficial](https://github.com/Lydiaofficial)
 
 * Facet improvements, primarily by [@elebitzero](https://github.com/elebitzero)
