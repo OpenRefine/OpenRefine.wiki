@@ -32,6 +32,7 @@
   * Type selection is similarly improved ([#6131](https://github.com/OpenRefine/OpenRefine/pull/6131), by [@elebitzero](https://github.com/elebitzero))
   * Only up to three reconciliation candidates are displayed by default, with the option to see more ([#6154](https://github.com/OpenRefine/OpenRefine/issues/6154), by [@ayushrai206](https://github.com/ayushrai206) and [@Lydiaofficial](https://github.com/Lydiaofficial))
   * A [new design for the reconciliation dialog was proposed](https://forum.openrefine.org/t/update-on-column-mappings-reconciliation-dialog-redesign/1112) but has not been implemented yet. Your opinion about it is welcome on the forum. By [@Lydiaofficial](https://github.com/Lydiaofficial)
+  * It is possible to discover the source of a column obtained by fetching data from a reconciliation service, by hovering the column header ([#5130](https://github.com/OpenRefine/OpenRefine/issues/5130), by [@ayushrai206](https://github.com/ayushrai206))
 
 * Facet improvements, primarily by [@elebitzero](https://github.com/elebitzero)
   * The height of text facets is fitted to their contents ([#5514](https://github.com/OpenRefine/OpenRefine/pull/5514), by [@elebitzero](https://github.com/elebitzero))
@@ -47,6 +48,7 @@
   * The Wikibase issues tab displays the number of schema validation errors ([#5358](https://github.com/OpenRefine/OpenRefine/issues/5358), by [@SoniaSun810](https://github.com/SoniaSun810))
   * The list of available Wikibase schemas is numbered ([#5893](https://github.com/OpenRefine/OpenRefine/issues/5893), by [@Hisiste](https://github.com/Hisiste))
   * Wikibase: Layout and label changes to schema alignment tab ([#5346](https://github.com/OpenRefine/OpenRefine/issues/5346), by [@Abbe98](https://github.com/Abbe98) and [@lozanaross](https://github.com/lozanaross))
+  * Clicking on the triangle unfolds Wikibase references in the schema editor ([#6304](https://github.com/OpenRefine/OpenRefine/issues/6304), by [@amparab](https://github.com/amparab) and [@cooperzoe](https://github.com/cooperzoe))
 
 * Applying a list of operations stored in a JSON file is possible without copy and paste ([#5022](https://github.com/OpenRefine/OpenRefine/issues/5022) by [@IjayAbby](https://github.com/IjayAbby))
 * The cluster choice limit is configurable via the preferences ([#5847](https://github.com/OpenRefine/OpenRefine/pull/5847), by [@5tigerjelly](https://github.com/5tigerjelly))
@@ -100,6 +102,7 @@
 * Text in alert dialogs is selectable ([#6187](https://github.com/OpenRefine/OpenRefine/issues/6187), by [@elebitzero](https://github.com/elebitzero))
 * The grid is properly updated when a cell is matched ([#6236](https://github.com/OpenRefine/OpenRefine/issues/6236), by [@elebitzero](https://github.com/elebitzero))
 * The message shown at the top of the screen after operations has less encoding errors ([#6063](https://github.com/OpenRefine/OpenRefine/issues/6063), by [@tfmorris](https://github.com/tfmorris))
+* Setting the log level from the command line works again ([#6286](https://github.com/OpenRefine/OpenRefine/issues/6286), by [@amparab](https://github.com/amparab))
 
 ## Performance improvements
 * We are now using the uniVocity CSV parser instead of the Apache Commons CSV parser. Beyond the performance improvements this brings, it is likely that this change comes with different parsing behaviour in some cases. Do let us know if those seem to be regressions ([#2268](https://github.com/OpenRefine/OpenRefine/issues/2268), [#1372](https://github.com/OpenRefine/OpenRefine/issues/1372), by [@tfmorris](https://github.com/tfmorris))
