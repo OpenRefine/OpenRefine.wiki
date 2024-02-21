@@ -1,6 +1,6 @@
 ## New features and improvements
 
-* Keyboard navigation improvements, primarily by [@Abbe98](https://github.com/Abbe98)
+* Keyboard navigation improvements
   * Dialogs are focusable ([#5578](https://github.com/OpenRefine/OpenRefine/pull/5578), by [@Abbe98](https://github.com/Abbe98))
   * The tab order for reconciliation create and match buttons is fixed ([#5685](https://github.com/OpenRefine/OpenRefine/pull/5685), by [@Abbe98](https://github.com/Abbe98))
   * The show/hide left panel is keyboard accessible ([#5852](https://github.com/OpenRefine/OpenRefine/pull/5852), by [@Abbe98](https://github.com/Abbe98))
@@ -14,8 +14,9 @@
   * Make it possible to set custom headers using only the keyboard when fetching urls ([#5886](https://github.com/OpenRefine/OpenRefine/pull/5886), by [@Abbe98](https://github.com/Abbe98))
   * The menu system is navigable by keyboard ([#5901](https://github.com/OpenRefine/OpenRefine/pull/5901), by [@Abbe98](https://github.com/Abbe98))
   * The "Get data from" menu is keyboard accessible ([#5900](https://github.com/OpenRefine/OpenRefine/pull/5900), by [@Abbe98](https://github.com/Abbe98))
+  * Cells in the grid can be edited by keyboard ([#5855](https://github.com/OpenRefine/OpenRefine/pull/5855), by [@Abbe98](https://github.com/Abbe98))
 
-* Reconciliation usability improvements, primarily by [@ayushrai206](https://github.com/ayushrai206) and [@Lydiaofficial](https://github.com/Lydiaofficial)
+* Reconciliation usability improvements
   * The waiting screen while guessing reconciliation types is internal to the reconciliation dialog ([#4877](https://github.com/OpenRefine/OpenRefine/issues/4877), by [@ayushrai206](https://github.com/ayushrai206))
   * The "auto-match" checkbox persists after restarts of OpenRefine ([#4722](https://github.com/OpenRefine/OpenRefine/issues/4722), by [@ayushrai206](https://github.com/ayushrai206))
   * The documentation of the reconciliation service is displayed in the reconciliation dialog (if available) ([#5784](https://github.com/OpenRefine/OpenRefine/pull/5784), by [@ayushriai206](https://github.com/ayushriai206))
@@ -24,6 +25,7 @@
   * OpenRefine honours the batch size announced by reconciliation services ([#5603](https://github.com/OpenRefine/OpenRefine/issues/5603), by [@ayushrai206](https://github.com/ayushrai206))
   * The dialog for the operation to add a column of entity identifiers is improved ([#5998](https://github.com/OpenRefine/OpenRefine/issues/5998), by [@elebitzero](https://github.com/elebitzero))
   * Errors encountered by the reconciliation operation are displayed in the grid and are available via the `cell.recon.error` GREL expression ([#3194](https://github.com/OpenRefine/OpenRefine/issues/3194), by [@ayushrai206](https://github.com/ayushrai206))
+  * Those errors can also be isolated via facets ([#6232](https://github.com/OpenRefine/OpenRefine/issues/6232), [@ayushrai206](https://github.com/ayushrai206))
   * The interface to select a reconciliation service when reconciling was improved ([#6118](https://github.com/OpenRefine/OpenRefine/pull/6118), by [@ayushrai206](https://github.com/ayushrai206) and [@Lydiaofficial](https://github.com/Lydiaofficial))
   * The "Search for match" option is present in cells with reconciliation errors so that they can be fixed manually ([#6192](https://github.com/OpenRefine/OpenRefine/pull/6192), by [@ayushrai206](https://github.com/ayushrai206))
   * The error messages generated during reconciling are more helpful ([#6111](https://github.com/OpenRefine/OpenRefine/issues/6111), by [@ayushrai206](https://github.com/ayushrai206))
@@ -34,7 +36,7 @@
   * A [new design for the reconciliation dialog was proposed](https://forum.openrefine.org/t/update-on-column-mappings-reconciliation-dialog-redesign/1112) but has not been implemented yet. Your opinion about it is welcome on the forum. By [@Lydiaofficial](https://github.com/Lydiaofficial)
   * It is possible to discover the source of a column obtained by fetching data from a reconciliation service, by hovering the column header ([#5130](https://github.com/OpenRefine/OpenRefine/issues/5130), by [@ayushrai206](https://github.com/ayushrai206))
 
-* Facet improvements, primarily by [@elebitzero](https://github.com/elebitzero)
+* Facet improvements
   * The height of text facets is fitted to their contents ([#5514](https://github.com/OpenRefine/OpenRefine/pull/5514), by [@elebitzero](https://github.com/elebitzero))
   * The text facet windows to their content ([#5513](https://github.com/OpenRefine/OpenRefine/issues/5513), by [@elebitzero](https://github.com/elebitzero))
   * The facets panel does not shift vertically on refresh ([#5610](https://github.com/OpenRefine/OpenRefine/issues/5610), by [@elebitzero](https://github.com/elebitzero))
@@ -58,6 +60,9 @@
 * Project archives can be imported via URL ([#5431](https://github.com/OpenRefine/OpenRefine/issues/5431), by [@SoniaSun810](https://github.com/SoniaSun810))
 * A Windows installer is available on top of the existing zip distribution. We no longer publish zip distribution without embedded Java. Do [let us know](https://forum.openrefine.org/t/releasing-3-8-beta1/1136/4) if this is a problem for you. ([#3224](https://github.com/OpenRefine/OpenRefine/issues/3224), by [@dori4n](https://github.com/dori4n))
 * CSV Byte Order Mark (BOM) is supported  ([#1241](https://github.com/OpenRefine/OpenRefine/issues/1241), by [@tfmorris](https://github.com/tfmorris))
+* More HTTP headers are supported when fetching a column via URLs ([#6334](https://github.com/OpenRefine/OpenRefine/issues/6334), by [@tfmorris](https://github.com/tfmorris))
+* Columns can be expanded with a more easily identifiable button ([#5879](https://github.com/OpenRefine/OpenRefine/issues/5879), by [@VhugoJc](https://github.com/VhugoJc))
+* TSV export avoids adding unneccessary quotes around cells ([#2071](https://github.com/OpenRefine/OpenRefine/issues/2071), by [@tfmorris](https://github.com/tfmorris))
 
 ## GREL changes
 * The `forRange` GREL function accepts negative increments ([#5520](https://github.com/OpenRefine/OpenRefine/issues/5520), by [@Huishin-pie](https://github.com/Huishin-pie))
@@ -67,6 +72,8 @@
 * The `cross()` function returns an empty list on no match ([#5531](https://github.com/OpenRefine/OpenRefine/issues/5531), by [@jenny-Musah](https://github.com/jenny-Musah))
 * The `length()` function returns the number of keys in object ([#5991](https://github.com/OpenRefine/OpenRefine/issues/5991), by [@tfmorris](https://github.com/tfmorris))
 * The `forEachIndex()` control supports JSON objects and arrays ([#3147](https://github.com/OpenRefine/OpenRefine/issues/3147), by [@tfmorris](https://github.com/tfmorris))
+* Controls (`+` and comparison operators such as `<`) have less unexpected behaviors ([#6340](https://github.com/OpenRefine/OpenRefine/issues/6340)
+, [#6341](https://github.com/OpenRefine/OpenRefine/issues/6341), by [@tfmorris](https://github.com/tfmorris))
 
 ## Bug fixes
 * The reconciliation dialog does not suggest properties specific to a type when "No Type" is selected ([#5523](https://github.com/OpenRefine/OpenRefine/issues/5523), by [@tfmorris](https://github.com/tfmorris))
@@ -103,6 +110,9 @@
 * The grid is properly updated when a cell is matched ([#6236](https://github.com/OpenRefine/OpenRefine/issues/6236), by [@elebitzero](https://github.com/elebitzero))
 * The message shown at the top of the screen after operations has less encoding errors ([#6063](https://github.com/OpenRefine/OpenRefine/issues/6063), by [@tfmorris](https://github.com/tfmorris))
 * Setting the log level from the command line works again ([#6286](https://github.com/OpenRefine/OpenRefine/issues/6286), by [@amparab](https://github.com/amparab))
+* Creating a project from a URL with trailing whitespace no longer fails ([#6330](https://github.com/OpenRefine/OpenRefine/issues/6330), by [@surajbora59](https://github.com/surajbora59))
+* A spurious warning about missing units in the Wikibase extension was removed ([#5452](https://github.com/OpenRefine/OpenRefine/issues/5452), by [@payalsaraljain](https://github.com/payalsaraljain))
+* The `./refine` script ignores HTTP proxies for querying OpenRefine directly ([#2000](https://github.com/OpenRefine/OpenRefine/issues/2000), by [@tejasbhosale17](https://github.com/tejasbhosale17))
 
 ## Performance improvements
 * We are now using the uniVocity CSV parser instead of the Apache Commons CSV parser. Beyond the performance improvements this brings, it is likely that this change comes with different parsing behaviour in some cases. Do let us know if those seem to be regressions ([#2268](https://github.com/OpenRefine/OpenRefine/issues/2268), [#1372](https://github.com/OpenRefine/OpenRefine/issues/1372), by [@tfmorris](https://github.com/tfmorris))
@@ -115,9 +125,9 @@
 ## For developers
 * The timestamps for project changes have been migrated to UTC time objects ([#3047](https://github.com/OpenRefine/OpenRefine/issues/3047)), Switch HistoryEntry to Instant from OffsetDateTime(at UTC) ([#6176](https://github.com/OpenRefine/OpenRefine/pull/6176))
 * We migrated from using `.less` to `.css` for our stylesheets. Extensions should still be able to use `.less` but are encouraged to migrate to using CSS variables instead ([#5525](https://github.com/OpenRefine/OpenRefine/pull/5525)). This is part of an ongoing effort to offer a dark mode ([#3017](https://github.com/OpenRefine/OpenRefine/pull/3017), by [@Abbe98](https://github.com/Abbe98) and [@elebitzero](https://github.com/elebitzero))
-* Extensions can now register commands which can respond to HTTP HEAD requests ([#6097](https://github.com/OpenRefine/OpenRefine/pull/6097))
+* Extensions can now register commands which can respond to HTTP HEAD requests ([#6097](https://github.com/OpenRefine/OpenRefine/pull/6097), by [@Abbe98](https://github.com/Abbe98))
 * The `get-all-preferences-command` now respond to HTTP GET requests. HTTP POST requests are still supported but extensions and clients are encouraged to migrate ([#5850](https://github.com/OpenRefine/OpenRefine/pull/5850), by [@Abbe98](https://github.com/Abbe98))
-* The `create-project-from-upload` command can now be used to set a project description and creator ([#5739](https://github.com/OpenRefine/OpenRefine/pull/5739))
+* The `create-project-from-upload` command can now be used to set a project description and creator ([#5739](https://github.com/OpenRefine/OpenRefine/pull/5739), by [@Abbe98](https://github.com/Abbe98))
 * It is now optional for action areas to implement a resize function ([#5598](https://github.com/OpenRefine/OpenRefine/pull/5598), by [@Abbe98](https://github.com/Abbe98))
 * Project tags are expose in a data attribute ([#5590](https://github.com/OpenRefine/OpenRefine/pull/5590), by [@Abbe98](https://github.com/Abbe98))
 * Commands can now support the HTTP HEAD request type ([#6097](https://github.com/OpenRefine/OpenRefine/pull/6097), by [@Abbe98](https://github.com/Abbe98))
