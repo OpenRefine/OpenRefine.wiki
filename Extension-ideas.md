@@ -43,6 +43,7 @@ There might be existing Java implementations that can be used as a starting poin
 ### Open questions
 * Is this the best format to go for, or are there other formats which would be more strategic to support?
 * Are there typical formats in which this sort of data tends to be exported after cleaning?
+* Would this add sufficient value, over using an external converter from OFX to CSV for instance?
 
 ## Wikidata lexemes upload
 
