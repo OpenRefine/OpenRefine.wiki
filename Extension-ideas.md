@@ -8,6 +8,7 @@ Table of contents:
 * [IIIF import](#iiif-import)
 * [OFX import](#ofx-import)
 * [Wikidata lexemes upload](#wikidata-lexemes-upload)
+* [Anonymize data](#anonymize-data)
 
 ## OAI-PMH import
 
@@ -58,3 +59,13 @@ Currently the Wikibase extension in OpenRefine is only able to edit or create it
 ### Related discussions
 * https://github.com/OpenRefine/OpenRefine/issues/2240
 * https://forum.openrefine.org/t/openrefine-support-for-lexemes-in-wikidata-how-would-you-use-this/216
+
+## Anonymize data
+
+Build an extension that can expose and show users risk metrics of a dataset with PII and allow them options to remove (void) data as well as anonymize data. There are some libraries that offer utility and algorithms to assess risk and allow anonymization as well as pseudonymization, the later of which is still useful sometimes depending on needs, although not true anonymization and sometimes is not compliant enough with GDPR standards as well as others.
+
+https://github.com/arx-deidentifier/arx
+https://github.com/realrolfje/anonimatron
+
+### Related discussions
+* https://github.com/OpenRefine/OpenRefine/issues/5642
