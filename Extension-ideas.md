@@ -11,6 +11,9 @@ Some open questions:
 * OAI-PMH allows for various metadata formats to represent each item in the collection a server exposes. How should we translate those records to an OpenRefine project?
 * What would users typically use this for? It could be worth asking the Library Carpentry community (which offers an OpenRefine lesson) to understand if/how they would use this.
 
+Related discussions:
+* https://mamot.fr/@pintoch/111841610572874330
+
 ## IIIF importer
 
 The [IIIF format](https://en.wikipedia.org/wiki/International_Image_Interoperability_Framework) (pronounced "triple I F") is a standard to publish images online, with advanced metadata. It is a popular format for cultural institutions to published digitizations of their collections. OpenRefine could offer a way to import an IIIF collection as an OpenRefine project. This would let users work on the corresponding metadata. Combining this with our integration with Wikimedia Commons, this could help users upload collections represented in IIIF to Wikimedia Commons.
@@ -19,6 +22,10 @@ We would have a new import workflow (based on a custom importing controller) to 
 Some open questions:
 * how can we represent the rich metadata allowed by IIIF in a tabular way?
 * regarding the combination with our Wikimedia Commons integration, what sort of data cleaning steps are we expecting users to do between the IIIF import and the Commons upload? It would be great to try working with a few example collections to understand the data cleaning processes that are required. If no human intervention should be required in many cases, then could be a sign that this should perhaps not be built as an OpenRefine extension, but rather a standalone IIIF to Commons exporter (unrelated to OpenRefine).
+
+Related discussions:
+* https://github.com/OpenRefine/CommonsExtension/issues/90
+* https://github.com/OpenRefine/CommonsExtension/issues/19
 
 ## OFX importer
 
