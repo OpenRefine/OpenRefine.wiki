@@ -15,7 +15,7 @@ The [OAI-PMH](https://www.openarchives.org/pmh/) protocol is a standard that lib
 It is supported by [thousands of repositories covering a wide range of domains](http://www.openarchives.org/Register/BrowseSites).
 Currently, there is no simple way to import data from such a repository into OpenRefine. With an OAI-PMH extension, the user would be able to create a project by providing an OAI-PMH endpoint, alongside other parameters to configure the ingestion of records (such as an OAI "set" to restrict the download to). The extension would then take care of making the appropriate calls to the endpoint, handling pagination and translating the results into a table suitable for further processing in OpenRefine.
 
-### Some open questions:
+### Open questions:
 * OAI-PMH allows for various metadata formats to represent each item in the collection a server exposes. How should we translate those records to an OpenRefine project?
 * What would users typically use this for? It could be worth asking the Library Carpentry community (which offers an OpenRefine lesson) to understand if/how they would use this.
 
@@ -40,7 +40,7 @@ We would have a new import workflow (based on a custom importing controller) to 
 The OFX format can be used to represent financial data streams. It is for instance offered by many banks to export the transactions in a bank account. It could be useful to be able to import such files in OpenRefine easily. This would enable searching through large transactions lists via OpenRefine's faceting capabilities, or categorizing transactions via various criteria for instance.
 There might be existing Java implementations that can be used as a starting point, such as https://github.com/stoicflame/ofx4j. 
 
-### Some open questions
+### Open questions
 * Is this the best format to go for, or are there other formats which would be more strategic to support?
 * Are there typical formats in which this sort of data tends to be exported after cleaning?
 
@@ -49,7 +49,7 @@ There might be existing Java implementations that can be used as a starting poin
 Wikidata has added support for lexemes, a type of Wikibase entity that is tailored to represent lexicographical data, with the intention of offering structured data akin to Wiktionary.
 Currently the Wikibase extension in OpenRefine is only able to edit or create items or media files with structured data (`MediaInfo` entities, internally), and can therefore not be used to edit lexemes. Adding support for that has been requested many times.
 
-### Some open questions
+### Open questions
 * What sorts of datasets would such an integration be used on?
 * How can the deeply nested structure of lexemes (with embedded forms and senses) be worked with in OpenRefine's tabular environment?
 * Would it be possible to make the set of entity types supported by the Wikibase extension extensible itself, so that support for lexemes could be added by another extension? If so, support for media upload could then be also migrated to the Commons extension. Given that there is specific treatment of entities depending on their type in a lot of places in the code, this seems like a rather complicated undertaking
