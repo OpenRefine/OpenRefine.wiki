@@ -23,7 +23,7 @@ This might be a good opportunity to clean up our current reconciliation code so 
 * **Possible mentors:** [@wetneb](https://github.com/wetneb)
 * **Relevant issues:** [#1855](https://github.com/OpenRefine/OpenRefine/issues/1855)
 
-## Create an official guide to develop extensions
+## Improve the extension development process
 
 * **Duration:** 350h
 * **Description:** OpenRefine's functionality can be augmented via extensions. However, the process of developing and maintaining such extensions is [not very well documented](https://openrefine.org/docs/technical-reference/writing-extensions). This means that it is hard to maintain extensions and keep them working with newer versions of OpenRefine. The goal of this project would be to improve this by:
