@@ -1,4 +1,4 @@
-Here is a list of projects which could be internship topics for OpenRefine's participation in [Outreachy](https://www.outreachy.org/) or [Google Summer of Code](https://summerofcode.withgoogle.com/) in 2024.
+Here is a list of projects which could be internship topics for OpenRefine's participation in [Google Summer of Code](https://summerofcode.withgoogle.com/) in 2024. We have not applied to participate in Outreachy this time.
 
 Potential mentors are encouraged to add their project descriptions here, following the template below. For examples, you can check out the previous years: [[GSoC Outreachy 2023 Ideas]], [[GSoC Outreachy 2022 Ideas]] and [[GSoC 2020 Ideas]]. We are coordinating our participation in those programmes in [this thread](https://forum.openrefine.org/t/gsoc-2024-contributor-application-period/1246).
 
