@@ -4,13 +4,13 @@ We maintain forks of some of our dependencies and publish these forks to Maven C
 - Forks:
   - MIT SIMILE butterfly & butterfly-container
   - MIT SIMILE vicino
-  - OpenCSV modified to support multi-character separators
 - Published only:
   - arithcode - transitive dependency of vicino
-  - jdatapath
+  - jdatapath (no longer used, so may become unpublished)
 - Obsolete (replaced by authors' published versions):
   - secondstring
   - marc4j
+  - OpenCSV modified to support multi-character separators - we now use Univocity parsers instead of this fork
 
 ### Setting up your account
 - Create a JIRA account at https://issues.sonatype.org
