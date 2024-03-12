@@ -2,6 +2,12 @@ Here is a list of projects which could be internship topics for OpenRefine's par
 
 Potential mentors are encouraged to add their project descriptions here, following the template below. For examples, you can check out the previous years: [[GSoC Outreachy 2023 Ideas]], [[GSoC Outreachy 2022 Ideas]] and [[GSoC 2020 Ideas]]. We are coordinating our participation in those programmes in [this thread](https://forum.openrefine.org/t/gsoc-2024-contributor-application-period/1246).
 
+Note: applicants are also welcome to come up with their own project proposals!
+
+For support, you can reach out on:
+* https://forum.openrefine.org
+* https://gitter.im/OpenRefine/OpenRefine
+
 ## Support for the new reconciliation protocol
 
 * **Duration:** 350h
