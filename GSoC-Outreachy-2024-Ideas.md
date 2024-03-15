@@ -29,14 +29,16 @@ This might be a good opportunity to clean up our current reconciliation code so 
 * **Possible mentors:** [@wetneb](https://github.com/wetneb)
 * **Relevant issues:** [#1855](https://github.com/OpenRefine/OpenRefine/issues/1855)
 
-## Improve the extension development process
+## Better testing utilities for extension development
 
 * **Duration:** 350h
-* **Description:** OpenRefine's functionality can be augmented via extensions. However, the process of developing and maintaining such extensions is [not very well documented](https://openrefine.org/docs/technical-reference/writing-extensions). This means that it is hard to maintain extensions and keep them working with newer versions of OpenRefine. The goal of this project would be to improve this by:
-   * cleaning up the existing documentation, making sure it is up to date and provides all the necessary information. We may take inspiration from external resources written on this subject, such as [Giuliano Tortoreto's guide](https://github.com/giTorto/OpenRefineExtensionDoc/raw/master/main.pdf) or [Owen Stephen's blog post](http://www.meanboyfriend.com/overdue_ideas/2017/05/writing-an-extension-to-add-new-grel-functions-to-openrefine/). For instance, one important workflow that we have not documented yet is how to run OpenRefine in debugging mode to debug a third-party extension, and documenting that would be of great help to extension developers.
-   * provide a "model" extension, following the best practices (Java and Cypress tests, CI, only using clearly documented extension points), that people can take inspiration from. As an example extension, we could either revamp an existing extension or create a new one. We have a page with [some ideas for new extensions](https://github.com/OpenRefine/OpenRefine/wiki/Extension-ideas).
-* **Expected outcomes:** We have a great documentation to write extensions and are able to point to an extension that follows all the best practices we recommend
-* **Skills required/preferred:** proficiency Java and Javascript
+* **Description:** OpenRefine's functionality can be augmented via extensions. However, developing extensions outside of OpenRefine's code base is not so easy, in particular regarding debugging and testing. Our sample extension is included in OpenRefine's repository, making it of little use to demonstrate how to develop an extension as a third-party. The goal of this project would be to improve this by:
+   * develop a workflow to run OpenRefine with the debugger enabled, to debug an extension via commonly-used IDEs (IntelliJ IDEA, Eclipse, VSCode). This would help developers interactively develop their extension in its actual execution environment.
+   * develop utilities to run Cypress tests on an extension. The utility should download a specific version of OpenRefine and run it on a test workspace that contains the extension to test. This could then be used to run Cypress tests against the extension.
+   * provide a "model" extension, developed outside of OpenRefine's repository, following the best practices (Java and Cypress tests, CI, only using clearly documented extension points), that people can take inspiration from. As an example extension, we could either revamp an existing extension (such as [the Commons extension](https://github.com/OpenRefine/CommonsExtension)) or create a new one. We have a page with [some ideas for new extensions](https://github.com/OpenRefine/OpenRefine/wiki/Extension-ideas).
+   * ideally, clean up the existing documentation, making sure it is up to date and provides all the necessary information. We may take inspiration from external resources written on this subject, such as [Giuliano Tortoreto's guide](https://github.com/giTorto/OpenRefineExtensionDoc/raw/master/main.pdf) or [Owen Stephen's blog post](http://www.meanboyfriend.com/overdue_ideas/2017/05/writing-an-extension-to-add-new-grel-functions-to-openrefine/).
+* **Expected outcomes:** We have a great model extension that people can take inspiration from to develop their own
+* **Skills required/preferred:** proficiency Java and Javascript. Bash scripting would also be useful
 * **Possible mentors:** [@wetneb](https://github.com/wetneb)
 * **Relevant issues:** (none yet)
 
