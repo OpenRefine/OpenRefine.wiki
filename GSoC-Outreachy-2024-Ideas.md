@@ -20,13 +20,9 @@ This might be a good opportunity to clean up our current reconciliation code so 
 * **Possible mentors:** [@wetneb](https://github.com/wetneb), perhaps jointly with [@ayushrai206](https://github.com/ayushrai206)?
 * **Relevant issues:** [#6234](https://github.com/OpenRefine/OpenRefine/issues/6234), [#6053](https://github.com/OpenRefine/OpenRefine/issues/6053), [#6044](https://github.com/OpenRefine/OpenRefine/issues/6044), [#4715](https://github.com/OpenRefine/OpenRefine/issues/4715), [#3139](https://github.com/OpenRefine/OpenRefine/issues/3139), [#2332](https://github.com/OpenRefine/OpenRefine/issues/2332), [#2075](https://github.com/OpenRefine/OpenRefine/issues/2075)
 
-## New operation to add blank rows to a project
+## <s>New operation to add blank rows to a project</s>
 
-* **Duration:** 175h
-* **Description:** Sometimes people use OpenRefine not just for data cleaning, but also for data entry. In such contexts, it is convenient to be able to add more rows to a project, so that one can add more data in those rows. Although this is slightly outside of OpenRefine's original intended use, it is a highly requested feature. It used to be supported by [an extension](https://github.com/ostephens/refine-gokbutils) which does not work for recent versions of OpenRefine anymore. Therefore, we propose to add this functionality in the core tool directly.
-* **Expected outcomes:** OpenRefine has a new operation, discoverable from its interface, letting users add more rows to a project
-* **Skills required/preferred:** JavaScript & Java
-* **Possible mentors:** [@wetneb](https://github.com/wetneb)
+* This project idea is withdrawn because it is nearly implemented already (by [#6461](https://github.com/OpenRefine/OpenRefine/pull/6461))
 * **Relevant issues:** [#1855](https://github.com/OpenRefine/OpenRefine/issues/1855)
 
 ## Better testing utilities for extension development
