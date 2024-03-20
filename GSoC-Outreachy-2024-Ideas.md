@@ -38,6 +38,26 @@ This might be a good opportunity to clean up our current reconciliation code so 
 * **Possible mentors:** [@wetneb](https://github.com/wetneb)
 * **Relevant issues:** (none yet)
 
+## Reconciliation server within OpenRefine
+
+* **Duration:** 350 hours
+* **Description:** OpenRefine could expose reconciliation services for the data stored in its own projects. This would make it possible to reconcile data from one project to another, providing a sort of "fuzzy join" between two projects. 
+This requires implementing the [reconciliation API](https://reconciliation-api.github.io/specs/latest/) as a server in the backend. Such an implementation would be useful even if not all of the features of the reconciliation API are implemented initially.
+* **Expected outcomes:** the OpenRefine backend can expose reconciliation services for projects in its workspace
+* **Skills required/preferred:** primarily backend-side, so familiarity with Java is important.
+* **Possible mentors:** [@wetneb](https://github.com/wetneb
+* **Relevant issues:** [#2003](https://github.com/OpenRefine/OpenRefine/issues/2003), [#941](https://github.com/OpenRefine/OpenRefine/issues/941), [#176](https://github.com/OpenRefine/OpenRefine/issues/176)
+
+
+## User-defined clustering
+
+* **Duration:** 350 hours
+* **Description:** Our binning clusterers let the user choose between various methods to generate bins in which the values are spread. Extensions can define new binning methods, but writing an extension is still quite some work. It would be even better if users could simply provide an expression (GREL, Jython, Clojure…) which would compute the bin in which a given value falls in. That would potentially let users better adapt the binning strategy to their own uses cases. User-defined distances could also be used for kNN-based clustering.
+* **Expected outcomes:** A new clustering method which accepts a user-defined expression, either as a binning or kNN clusterer, potentially both.
+* **Skills required/preferred:** both the backend (Java) and frontend (HTML/CSS/JS) will need adapting
+* **Possible mentors:** [@wetneb](https://github.com/wetneb)
+* **Relevant issues:** [#4301](https://github.com/OpenRefine/OpenRefine/issues/4301)
+
 ## Project template
 
 * **Duration (90, 175 or 350 hours):**
