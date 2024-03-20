@@ -38,6 +38,15 @@ This might be a good opportunity to clean up our current reconciliation code so 
 * **Possible mentors:** [@wetneb](https://github.com/wetneb)
 * **Relevant issues:** (none yet)
 
+## Better test coverage for importers and exporters
+
+* **Duration (90, 175 or 350 hours):** 175 hours
+* **Description:** Importers are java classes which enable the creation of OpenRefine projects from various file formats. Similarly, exporters let users download their cleaned data in various formats. Our importer and exporter classes currently come with relatively few unit tests, reaching a test coverage of about 74%. In this project we would write more tests to cover more use cases of those components. In the process, we anticipate to find bugs or possible enhancements which we would also tackle.
+* **Expected outcomes:** the importer and exporter classes have a higher test coverage, aiming for 90% for instance
+* **Skills required/preferred:** familiarity with Java
+* **Possible mentors:** [@wetneb](https://github.com/wetneb)
+* **Relevant issues:** (none yet)
+
 ## Reconciliation server within OpenRefine
 
 * **Duration:** 350 hours
@@ -47,7 +56,6 @@ This requires implementing the [reconciliation API](https://reconciliation-api.g
 * **Skills required/preferred:** primarily backend-side, so familiarity with Java is important.
 * **Possible mentors:** [@wetneb](https://github.com/wetneb)
 * **Relevant issues:** [#2003](https://github.com/OpenRefine/OpenRefine/issues/2003), [#941](https://github.com/OpenRefine/OpenRefine/issues/941), [#176](https://github.com/OpenRefine/OpenRefine/issues/176)
-
 
 ## User-defined clustering
 
