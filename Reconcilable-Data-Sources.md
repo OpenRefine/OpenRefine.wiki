@@ -142,7 +142,7 @@ CSV file. It uses fuzzy matching to match entries in one dataset to
 entries in another dataset, helping to introduce unique IDs into the
 system - so they can be used to join your data painlessly.
 
-  - [Official Website](http://okfnlabs.org/reconcile-csv/)
+  - [Official Website](https://web.archive.org/web/20231002204405/https://okfnlabs.org/reconcile-csv/)
   - [GitHub Project](https://github.com/okfn/reconcile-csv)
 
 ### csv-reconcile
