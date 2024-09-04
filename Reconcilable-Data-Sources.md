@@ -70,8 +70,8 @@ reconciliation through their service.
 
 ### Taxonomic Databases
 
-Taxonomic databases (GBIF, NCBI,Global Names Index, uBio,
-[WoRMS](http://www.marinespecies.org/aphia.php?p=webservice), as
+Taxonomic databases (GBIF, NCBI, Global Names Index, uBio,
+[WoRMS](http://www.marinespecies.org/aphia.php?p=webservice)), as
 documented
 [here](http://iphylo.blogspot.com/2012/02/using-google-refine-and-taxonomic.html).
 
