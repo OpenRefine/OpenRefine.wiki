@@ -1,3 +1,5 @@
+If you were directed to this page while trying to sign-in to access Google Sheets or Google Drive, it means that your Google API OAuth credentials are missing or invalid. OpenRefine 3.8.3 and later are no longer distributed with default credentials included, so you will need to obtain your own if you would like to use this functionality.
+
 # Steps to obtain OAuth credentials:
 
 ### For the development version of OpenRefine only.
