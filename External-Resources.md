@@ -125,6 +125,7 @@ This page list tutorials and resources developed outside the OpenRefine wiki. It
 + [Free Your Metadata | Reconciliation with Google refine](http://freeyourmetadata.org/reconciliation/) (reconciliation), Description : 
 + [Free Your Metadata | Cleanup using google refine](http://freeyourmetadata.org/cleanup/) (introduction,video), Description : 
 + [Google refine basic: Full Tutorial by David Huynh](http://googlerefine.blogspot.com/2011/07/full-tutorial-by-david-huynh.html) (introduction), Description : A must read tutorial from the creator of google refine.
++ [How-to: Matching multilingual thesaurus concepts with OpenRefine](https://zbw.eu/labs/en/blog/how-to-matching-multilingual-thesaurus-concepts-with-openrefine.html) Mapping a thesaurus with multilingual preferred and alternative terms/labels to Wikidata
 
 # Spanish
 + [Chuleta / Guía / Tutorial de OpenRefine (Google Refine)](http://josepvalles.com/chuleta-guia-tutorial-open-refine-google-refine/)
