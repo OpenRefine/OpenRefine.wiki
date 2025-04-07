@@ -20,7 +20,7 @@ is maintained on [W3 Entity Reconciliation Community Group](https://www.w3.org/c
 ### Wikidata
 
 See our dedicated Wiki page:
-[Reconciliation with Wikidata](https://github.com/OpenRefine/OpenRefine/wiki/Reconciliation)
+[Reconciliation with Wikidata](https://openrefine.org/docs/manual/reconciling)
 
 ### VIAF
 
