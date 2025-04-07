@@ -15,7 +15,7 @@ These services can directly be added to OpenRefine using their URL by
 clicking Reconcile -\> Add Standard Service.
 
 A [more comprehensive list](https://reconciliation-api.github.io/testbench/)
-is maintained on Wikidata.
+is maintained on [W3 Entity Reconciliation Community Group](https://www.w3.org/community/reconciliation/).
 
 ### Wikidata
 
