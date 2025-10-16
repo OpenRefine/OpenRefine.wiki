@@ -1,1 +1,1 @@
-This page has [migrated to our technical reference](https://docs.openrefine.org/technical-reference/openrefine-api).
+OpenRefine doesn't have a supported REST API, but you can find a limited description of the internal protocol on the original [Refine-python wiki](https://github.com/max-mapper/refine-python/wiki/Refine-API). It was reverse engineered by the author of the client library and isn't supported by the OpenRefine team.
