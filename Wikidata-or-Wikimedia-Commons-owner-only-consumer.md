@@ -7,7 +7,6 @@ Here are the steps to register an owner-only consumer and use it in the OpenRefi
 1. Visit https://meta.wikimedia.org/wiki/Special:OAuthConsumerRegistration/propose. You need to login to Wikidata or Wikimedia Commons first to use that page. 
 1. Set  "Application name" to any name you like, such as "Foo's owner-only consumer".
 1. Set "Consumer version" to "1.0".
-1. Set the "OAuth protocol version" to "OAuth 1.0a".
 1. Set the "Application description" to any description you like, for example, you can still set it to "Foo's owner-only consumer".
 1. **DO** check "This consumer is for use only by Foo".
 1. Set "Applicable project" to "www.wikidata.org" (you can type "wikidatawiki" to find it quickly in the drop-down list).
