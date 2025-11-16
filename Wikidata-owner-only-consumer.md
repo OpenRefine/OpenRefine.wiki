@@ -2,9 +2,9 @@ For official introduction of owner-only consumers, see https://www.mediawiki.org
 
 > Owner-only consumers are a method to use OAuth for authentication and permission control while avoiding most of the complexity of the OAuth protocol (which is in the grant authorization process). 
 
-Here are the steps to register an owner-only consumer and use it in the OpenRefine Wikidata extension.
+Here are the steps to register an owner-only consumer and use it in the OpenRefine Wikidata or Wikimedia Commons extension.
 
-1. Visit https://meta.wikimedia.org/wiki/Special:OAuthConsumerRegistration/propose. You need to login to Wikidata first to use that page. 
+1. Visit https://meta.wikimedia.org/wiki/Special:OAuthConsumerRegistration/propose. You need to login to Wikidata or Wikimedia Commons first to use that page. 
 1. Set  "Application name" to any name you like, such as "Foo's owner-only consumer".
 1. Set "Consumer version" to "1.0".
 1. Set the "OAuth protocol version" to "OAuth 1.0a".
