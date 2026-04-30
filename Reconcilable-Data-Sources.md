@@ -1,7 +1,7 @@
 *Listing of Reconcilable Data Sources*
 
 With OpenRefine you can perform reconciliation against any web service
-supporting the [[Reconciliation Service Api]].
+supporting the [Reconciliation Service Api](https://openrefine.org/docs/technical-reference/reconciliation-api).
 
 The [Wikidata](https://www.wikidata.org) reconciliation service is
 available by default in OpenRefine.
