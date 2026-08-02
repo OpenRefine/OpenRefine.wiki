@@ -1,1 +1,1 @@
-This page has been [migrated to our technical reference](https://docs.openrefine.org/next/technical-reference/version-release-process).
+This page has been [migrated to our technical reference](https://openrefine.org/docs/technical-reference/version-release-process).
