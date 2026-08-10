@@ -130,6 +130,15 @@ lobid-gnd provides a search interface for exploring GND, an integration in OpenR
 
 Reconciliation endpoint with documentation: http://lobid.org/gnd/reconcile/
 
+### Registry of Type Design (RTD)
+
+The Registry of Type Design is a global registry of typefaces and the
+people who made them, digital and pre-digital, in any script.
+
+  - [Official website](https://rtd.theofdn.org/)
+  - [Documentation](https://rtd.theofdn.org/info/#reconciliation)
+  - [Endpoint](https://rtd.theofdn.org/reconcile)
+
 ## Local services
 
 You can run software alongside OpenRefine to provide other
