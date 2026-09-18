@@ -48,7 +48,7 @@ default "Code").
 ### If You Are a Developer, see
 
   - [[Documentation For Developers]] and the [Technical Reference in progress](https://openrefine.org/docs/technical-reference/introduction) 
-  - [Developer MailingList](http://groups.google.com/group/openrefine-dev/)
+  - [Current developer forum](https://forum.openrefine.org/c/dev/8) and the [archived Developer MailingList](http://groups.google.com/group/openrefine-dev/)
 
 ### Sponsorship
   - Project funding is available at https://openrefine.org/funding
