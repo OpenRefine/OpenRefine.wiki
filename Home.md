@@ -51,5 +51,4 @@ default "Code").
   - [Developer MailingList](http://groups.google.com/group/openrefine-dev/)
 
 ### Sponsorship
-  - OpenRefine is currently funded by [the Chan Zuckerberg Initiative (CZI)](https://openrefine.org/blog/2019/11/14/2019-11-14). [Development for Structured Data on Commons](https://github.com/OpenRefine/OpenRefine/projects/10) is funded by [a Wikimedia grant](https://meta.wikimedia.org/wiki/Grants:Project/CS%26S/Structured_Data_on_Wikimedia_Commons_functionalities_in_OpenRefine).
-  - OpenRefine was funded in 2018 by [Google News Initiative](https://newsinitiative.withgoogle.com)
+  - Project funding is available at https://openrefine.org/funding
