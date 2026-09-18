@@ -33,7 +33,7 @@
     * [Extension Points](Extension-Points)
     * [Sample Extension](Sample-Extension)
     * [Migrating older extensions to Maven and Jackson](Migration-guide-for-extension-and-fork-maintainers)
-* [Extensions already available](http://openrefine.org/download.html)
+* [Extensions already available](https://openrefine.org/extensions)
 
 ### i8n/Localisation
 
