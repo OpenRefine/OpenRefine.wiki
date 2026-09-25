@@ -14,7 +14,7 @@ This page list tutorials and resources developed outside the OpenRefine wiki. It
 + Prepare SQL query in OpenRefine [part1](http://googlerefine.blogspot.ca/2014/04/prepare-sql-query-using-openrefine.html) - [part 2](http://googlerefine.blogspot.ca/2014/04/prepare-sql-update-query-in-openrefine.html)
 + [CLEAN UP: DATES AND OPENREFINE](http://icantiemyownshoes.wordpress.com/2014/04/24/clean-up-dates-and-openrefine/)
 + [OPENREFINE AND MESSY LEGACY ACCESS POINTS IN AN ARCHIVISTS’ TOOLKIT DATABASE](http://icantiemyownshoes.wordpress.com/2014/04/15/openrefine-and-messy-legacy-access-points-in-an-archivists-toolkit-database/)
-+ [OpenRefine Cheat Sheets](http://t.co/pu7iz4xRHg)
++ [OpenRefine Cheat Sheets](http://t.co/pu7iz4xRHg) bad link
 + [Getting Started with Google Refine (now OpenRefine)](https://wikis.utexas.edu/pages/viewpage.action?pageId=46631837)
 + [SOCIAL NETWORK ANALYSIS AND VISUALISATION FOR #RDAPLENARY 3](http://hujo.deri.ie/rdaplenarysn/)
 + [Harvesting and Analyzing Tweets](http://schoolofdata.org/harvesting-and-analyzing-tweets)
